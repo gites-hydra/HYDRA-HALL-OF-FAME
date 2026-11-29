@@ -11,3 +11,4 @@ Human-directed AI-authored mathematical research. AI mathematical reviews were c
 
 ## BLO A8 — Exact Basin Interfaces
 [Exact Certificates for Local Basin Interfaces in 64-Dimensional Threshold Dynamics](papers/BLO-A8-EXACT-BASIN-INTERFACES/README.md) — human-directed, AI-authored research; see the package for qualifications and reproducibility. No global priority claim.
+[Exact Certificates for Local Basin Interfaces in 64-Dimensional Threshold Dynamics — v1.0.1](papers/BLO-A8-EXACT-BASIN-INTERFACES-v1.0.1/README.md) — versioned revised manuscript and source bundle; v1.0 remains unchanged.

@@ -1,0 +1,27 @@
+\appendix
+\section{Proofs of certificate statements}\label{app:proofs}
+\subsection{Symbolic cells and the strict trap}
+The prefix formula follows by induction: the hypothesis $h(T^t(v))=a_t$ gives $T^{t+1}(v)=\alpha(\alpha^t v+b_t)+\beta(u-Wa_t)$. Conversely, inequalities \eqref{eq:prefix} imply by the same induction that the prescribed activations actually occur. The finite intersection is coordinatewise with the stated strictness.
+
+For a period-$p$ word the composition over one period is
+\[\alpha^p v+\beta\sum_{k=0}^{p-1}\alpha^{p-1-k}(u-Wa_{(j+k)\bmod p}).\] Since $1-\alpha^p\ne0$, its fixed point is unique and has formula \eqref{eq:cycle}. Activation and cycle closure must be checked. If a realized primitive word had a smaller orbit period, the activation word would repeat with that period, a contradiction. When $\mu>0$, any $y$ with $\norm{y-c_j}<\mu$ has the same signs as $c_j$, and
+\[
+ T(y)-c_{j+1}=\alpha(y-c_j).
+\]
+Repeated application remains in the open phase balls and gives convergence. Conversely, convergence in distance to the finite cycle implies eventual membership of one of these balls. Thus the strict-cycle basin is the union of their finite preimages; no uniform entry horizon follows.
+
+\subsection{Proof of Proposition~\ref{prop:box}}
+For every $d$ satisfying the prefix constraints, identical activations give $T^t(x_0+d)=x_t+\alpha^t d$ for $0\leq t\leq J$ by induction. Terminal constraints are precisely $\norm{x_J+\alpha^J d-c_j}<\mu$. The strict trap implies convergence. The lower endpoint is the maximum of strict lower bounds; the upper endpoint is the minimum of weak or strict upper bounds. A strict constraint wins every tie. Distances of the center to the coordinate bounds yield \eqref{eq:radius}. At any larger radius a coordinate can exceed a closest bound; at that radius the open ball excludes the endpoint itself. If the center lies on a prefix threshold, no positive centered open ball is contained in $P$. No conclusion about full-basin size follows.
+
+\subsection{Proof of Proposition~\ref{prop:contact}}
+The closure intersection is the product of $\{q\}$ on axis $i$ and nondegenerate overlapping closed intervals on other axes. Each full-dimensional certificate closure is contained in the closure of its basin. Since the basins are disjoint, every point of their common closure is on both boundaries. Relative-interior points of the intersection satisfy all other bounds strictly, so the closed upper endpoint on axis $i$ assigns them to $A$. Choose a cube radius less than every distance to other ends and the exterior ends on axis $i$. Points of that cube on the two sides satisfy the appropriate box constraints. The closed side includes the wall. Face edges are not automatically assigned by the relative-interior argument.
+
+\subsection{Proof of Proposition~\ref{prop:domain}}
+The two inclusions and disjointness give the partition. At nonzero $L$, continuity of $L$ gives a relative neighborhood of constant sign and label. At $L=0$, convexity permits arbitrarily short segments towards fixed points of each strict sign in $D$. This proves both relative-boundary inclusions, including endpoints on the boundary of $D$. For the vertex test, an affine inequality holds weakly on every convex combination if it holds at all vertices. On the open side a point with $L>0$ is a combination with positive weight on at least one vertex with strict positive sign. An inequality strict at all such vertices and weak elsewhere is strict at that point. No exception is allowed on the closed side. This proves the complete certificate.
+
+\section{Continuity at switching intersections}\label{app:continuity}
+Let $Z(x)=\{i:x_i=0\}$. In the full domain $\R^n$, $T$ is continuous at $x$ if and only if $We_i=0$ for every $i\in Z(x)$. For necessity approach along $x+\varepsilon e_i$, $\varepsilon>0$; the difference is $\alpha\varepsilon e_i-\beta We_i$. For sufficiency, signs outside $Z(x)$ are locally constant; changes of $Wh(x)$ vanish when the indicated columns vanish, so $T$ is locally affine. In a restricted domain not all approach directions need be available.
+
+If $We_i=0$, only the switching contribution of bit $i$ vanishes. At an intersection other columns can produce jumps. With $u=0$, $W=\operatorname{diag}(0,1,0,\ldots,0)$ and $x=0$, the first column is zero but $T(\varepsilon e_2)\to-\beta e_2\ne T(0)$. A zero column also gives $T(x+ce_i)-T(x)=\alpha ce_i$ for every $c$; the difference after $t$ iterates is $\alpha^t ce_i$. This preserves convergence in distance to a given periodic orbit along that coordinate. It does not exclude boundaries associated with other coordinates or later iterations.
+
+Continuity at a point does not preclude a basin boundary there. Take $\alpha=7/10$, $\beta=3/10$, $u=(1,1/2)$, $W=\left(\begin{smallmatrix}0&0\\1&-1\end{smallmatrix}\right)$, and $x=(-1/10,-3/14)$. Neither coordinate is zero and $T(x)=(23/100,0)$. A small vertical perturbation $\delta$ gives first image $(23/100,\alpha\delta)$. Thereafter the first coordinate stays positive and converges to 1; the second obeys $y'=\alpha y+\beta(-1/2+h(y))$. Positive $y$ converges to $1/2$, nonpositive $y$ to $-1/2$. Thus the continuous point $x$ lies on a boundary of two basins. The example embeds into dimension 64 using independent contractions on remaining coordinates. The exact box and domain proofs do not invoke a global continuity criterion.

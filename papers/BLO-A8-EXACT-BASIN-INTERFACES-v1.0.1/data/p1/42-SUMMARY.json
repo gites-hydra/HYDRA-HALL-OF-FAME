@@ -1,0 +1,68 @@
+{
+ "execution_status": "A7_P1_COMPLETE",
+ "region_status": {
+  "MR_REGION_CERTIFIED": 126
+ },
+ "verifier_regions": {
+  "mode": "regions",
+  "region_file_sha256": "19dee1645d030371cbf7262a29cf0c07e72dceb697cafa2eb305e738c6da92bd",
+  "disjointness_file_sha256": "1bdcfe3520399851383ddef95eeffbb61a391be7461aabe4678e3a3a9bd50604",
+  "points": 126,
+  "pass": 126,
+  "fail": 0,
+  "updates": 2858,
+  "starts": 126,
+  "disjointness_agrees": true,
+  "different_label_intersections": 0,
+  "pairs_checked": 1187,
+  "elapsed_s": 2.838,
+  "peak_working_set_bytes": 64352256,
+  "numpy": "2.3.5"
+ },
+ "verifier_perturbations": {
+  "mode": "perturbations",
+  "plan_sha256": "2ffc32f2609f535c753f0e92b81f858d0b9babf3d2ed4efe911684f153c8d5b2",
+  "points": 126,
+  "pass": 126,
+  "fail": 0,
+  "updates": 0,
+  "starts": 0,
+  "elapsed_s": 0.131,
+  "peak_working_set_bytes": 43245568,
+  "numpy": "2.3.5"
+ },
+ "disjointness": {
+  "models": 12,
+  "pairs_total": 1187,
+  "different_label_pairs": 743,
+  "different_label_intersections": 0,
+  "baseline_pairs": 28,
+  "baseline_pairs_different_label": 28,
+  "same_label_pairs_intersecting": 385,
+  "touching_pairs": 802,
+  "note": "Full-space boxes x+P_J. Lower ends open, so equal endpoints never intersect. No intersection is not a wall location."
+ },
+ "perturbations": {
+  "planned": 504,
+  "status": {
+   "ACCEPTED": 504
+  },
+  "run_mr": 504,
+  "run_mf": 504,
+  "mr_same_label": 504,
+  "mf_same_label_sha": 504,
+  "mf_full_history_equal_new_mr": 504,
+  "mf_first_divergence_histogram": {},
+  "mr_zero_mask_any": 0,
+  "mf_zero_mask_any": 0
+ },
+ "pre": "175/175",
+ "post": "175/175",
+ "pre_equals_post": "175/175",
+ "stop_event": null,
+ "OWNER_ADOPTION": "PENDING",
+ "PUBLICATION": "HOLD",
+ "AUTOMATIC_SUCCESSOR": "NO",
+ "R_GEO": "NOT_STARTED",
+ "STOP": "YES"
+}

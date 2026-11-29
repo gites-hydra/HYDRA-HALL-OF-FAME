@@ -1,0 +1,8 @@
+{
+  "faces": 28,
+  "sections": 56,
+  "halves": 112,
+  "extrema": 14336,
+  "bitwise_points_and_labels": 45500,
+  "verified": "face relative interiors and cubes, exact section intervals, error enclosure, domains, strict facets and membership"
+}

@@ -1,0 +1,49 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=blue,urlcolor=blue,pdftitle={Exact Certificates for Local Basin Interfaces in 64-Dimensional Threshold Dynamics},pdfauthor={HYDRA Research Programme}}
+\newtheorem{proposition}{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\MR}{M_{\mathrm R}}
+\newcommand{\MF}{M_{\mathrm F}}
+\newcommand{\norm}[1]{\lVert #1\rVert_\infty}
+\title{Exact Certificates for Local Basin Interfaces\\in 64-Dimensional Threshold Dynamics}
+\author{HYDRA Research Programme}
+\date{Version 1.0.1 -- revision prepared \today\\Original publication: 29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study discrete-time threshold maps with a common scalar linear part. Building on symbolic partitions, strict periodic-orbit trapping neighborhoods, and backward reachability, we construct exact local basin certificates with explicit open and closed endpoints. For a retrospectively selected collection of frozen 64-dimensional maps, we certify 126 initial conditions and their associated boxes, and establish 28 codimension-one contacts between boxes assigned to distinct periodic orbits of the same map. Two sections per contact yield 56 closed planar domains in which one affine interface separates two certified basins, including the assignment of interface points. All 45,500 stored starting vectors are separately certified by exact box membership, with labels agreeing with historical numerical observations. Independent reconstruction supports these scoped certificates; finite binary64 replays do not establish asymptotic equivalence with the real-valued model. The contribution is a specialized, auditable certificate workflow and its high-dimensional instance evidence, rather than a general theorem about basin geometry or priority over existing reachability methods.
+\end{abstract}
+\noindent\textbf{Keywords:} piecewise-affine dynamics; basin certification; symbolic itinerary; exact arithmetic; threshold maps; reproducibility.
+
+\section{Introduction and scope}
+A numerical trajectory that appears periodic does not by itself prove convergence to a periodic orbit. A numerical change in the observed orbit label along a line also does not establish either the exact location of a basin interface or the label of a point lying on that interface. These distinctions are particularly important for discontinuous threshold systems, where small perturbations can change subsequent activation patterns.
+
+Piecewise-affine contracting regulatory-network models and symbolic partitions are established subjects \cite{coutinho,lima,cessac}. Strict periodic orbits separated from switching thresholds have contracting neighborhoods \cite{coutinho}. The relation between asymptotic behavior and discontinuity sets has been studied in broader classes of piecewise contractions \cite{catsigeras,jain,gaivao}. Polyhedral backward reachability and formal analysis of piecewise-affine models provide direct precedents for basin verification \cite{yordanov2007,yordanov2010,yordanov2013}; exact enumeration of neighboring activation regions and attraction-region preimages also occurs in work on learned control systems \cite{vincent}. Affine critical lines and their preimages have already been identified as basin boundaries in discontinuous planar models \cite{gardini}.
+
+Our objective is narrower. We retain the exact endpoint ownership induced by the strict threshold convention, carry local basin proofs from a finite word to a coordinate box, and certify the entire selected planar domain using two boxes whose closures meet. This proves membership on the interface as well as on its two sides. The common scalar linear part makes the coordinate inequalities separable. The workflow avoids enumerating every possible word for selected, already identified instances; it does not imply a complexity advantage over general reachability algorithms.
+
+The numerical evidence concerns the Binary Learning Observatory (BLO) frozen instances, not a population of all threshold maps. We neither claim a new general theory of piecewise contractions nor assert global priority for the ingredients. The propositions below state the conditions under which the certificate construction is valid. The instance results and reproducibility constitute the principal material of this article.
+
+\section{Model, labels, and exact semantics}
+Let $n$ be a positive integer, $0<\alpha<1$, $\beta>0$, $u\in\R^n$, and $W\in\R^{n\times n}$. Define
+\begin{equation}\label{eq:map}
+ T(v)=\alpha v+\beta(u-Wh(v)),\qquad
+ h_i(v)=\begin{cases}1&v_i>0,\\0&v_i\leq0.\end{cases}
+\end{equation}
+The value at the threshold is part of the model. No continuity across a switching hyperplane is presumed. Our exact model $\MR$ uses $n=64$, $\alpha=7/10$, $\beta=3/10$. For each frozen map indexed by a seed and a test-input index, $u=Fz/32-\theta$ and $W=G\odot C$, where $z$ is the stored input vector and $\odot$ is elementwise multiplication. Stored floating-point parameters are interpreted as exact dyadic values before these operations. The numerical model $\MF$ evaluates the expressions in binary64 with the implementation's operation order; it is a separate map.
+
+For a finite periodic orbit $\mathcal C$, write
+\[
+ \mathcal B(\mathcal C)=\{v:\operatorname{dist}_\infty(T^t(v),\mathcal C)\longrightarrow 0\}.
+\]
+Distinct periodic orbits of the same deterministic map are disjoint finite sets and have disjoint basins. We use a canonical SHA-256 identifier of the lexicographically least cyclic rotation of a primitive activation word (hexadecimal symbols separated by vertical bars). Within one map a realized periodic word uniquely determines its orbit by the contraction equation below. Hashes provide identifiers and practical custody checks; the mathematical proof uses words and exact coordinates, not a cryptographic assumption about dynamics. All comparisons of distinct orbit labels are within one map.
+
+\input{certificates.tex}
+\input{instances.tex}
+\input{appendices.tex}
+\input{references.tex}
+\end{document}

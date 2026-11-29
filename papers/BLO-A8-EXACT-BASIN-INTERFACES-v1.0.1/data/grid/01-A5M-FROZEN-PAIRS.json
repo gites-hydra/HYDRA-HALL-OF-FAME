@@ -1,0 +1,692 @@
+[
+  {
+    "pair_id": 1,
+    "seed": 25,
+    "test_index": 377,
+    "rare": {
+      "orbit_id": "2406d569e7be8424516b30fc2d54d193633569dd828c11660cfdee6c273420c2",
+      "period": 2,
+      "source_A5i_block": 11,
+      "source_A5i_start": 232,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.0008025033555577147
+    },
+    "common": {
+      "orbit_id": "cfd7eef7a9014ece8235c32ef30494351cef120638deb9b0a6c47d923bbd438c",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 17,
+      "A5i_count": 694
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 2,
+    "seed": 25,
+    "test_index": 377,
+    "rare": {
+      "orbit_id": "852a92f7a462d7d609440a652b03f29b1afa62e0ff7a2d2027b4605e9db277c8",
+      "period": 2,
+      "source_A5i_block": 1,
+      "source_A5i_start": 46,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 6.879284211033902e-06
+    },
+    "common": {
+      "orbit_id": "cfd7eef7a9014ece8235c32ef30494351cef120638deb9b0a6c47d923bbd438c",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 18,
+      "A5i_count": 694
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 3,
+    "seed": 25,
+    "test_index": 479,
+    "rare": {
+      "orbit_id": "40d6777721adc29f425705ce644878487f17c59b6afdc4794a56abef17fa662f",
+      "period": 1,
+      "source_A5i_block": 29,
+      "source_A5i_start": 47,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.015370350793264641
+    },
+    "common": {
+      "orbit_id": "5c3fa1b0baf7ee931f1f89e454c2d1747f2673785cdd519caff16d0b74732baa",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 4,
+      "A5i_count": 2996
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 4,
+    "seed": 26,
+    "test_index": 231,
+    "rare": {
+      "orbit_id": "97fc111b7802e4a8811f5b8fdde8519cfb199f6f7df1e547ccf686c57a6d4180",
+      "period": 3,
+      "source_A5i_block": 31,
+      "source_A5i_start": 86,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.0032890514507737867
+    },
+    "common": {
+      "orbit_id": "6351296407f05b0be8241db9c72fc99da391d5e703f97d616c98553c5e957d7e",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 4,
+      "A5i_count": 977
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 5,
+    "seed": 26,
+    "test_index": 231,
+    "rare": {
+      "orbit_id": "9c1b2c2637e60c6afc00e43782bf785eeedcfb1d82392167e4e847c8108e8e1c",
+      "period": 2,
+      "source_A5i_block": 4,
+      "source_A5i_start": 141,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.004579396858909697
+    },
+    "common": {
+      "orbit_id": "6351296407f05b0be8241db9c72fc99da391d5e703f97d616c98553c5e957d7e",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 6,
+      "A5i_count": 977
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 6,
+    "seed": 26,
+    "test_index": 379,
+    "rare": {
+      "orbit_id": "0a012231324685476e82d69833d891677ad318babb4fb61a282424c1e5f539a7",
+      "period": 1,
+      "source_A5i_block": 4,
+      "source_A5i_start": 79,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.006153653554891629
+    },
+    "common": {
+      "orbit_id": "725565df522c54ce86df3b4a9711895001f7a4a59fcdef8dd9f9e1fd312e1b03",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 6,
+      "A5i_count": 1967
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 7,
+    "seed": 27,
+    "test_index": 146,
+    "rare": {
+      "orbit_id": "00fb9ee92797495222a2660a530ff8dc571adf3719a61deb6971484f1fd90e6c",
+      "period": 2,
+      "source_A5i_block": 11,
+      "source_A5i_start": 202,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.0065199453519990775
+    },
+    "common": {
+      "orbit_id": "e196a947db94158fe9d552e66c1daef2c67fa88d7135bd3da6a0d4e09dfc06cc",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 4,
+      "A5i_count": 586
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 8,
+    "seed": 27,
+    "test_index": 146,
+    "rare": {
+      "orbit_id": "0dba726371791ba609c50c7f4e517f7b769c1e72b3fb4d87762674dae239c052",
+      "period": 3,
+      "source_A5i_block": 19,
+      "source_A5i_start": 223,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.008195799962719857
+    },
+    "common": {
+      "orbit_id": "e196a947db94158fe9d552e66c1daef2c67fa88d7135bd3da6a0d4e09dfc06cc",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 21,
+      "A5i_count": 586
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 9,
+    "seed": 27,
+    "test_index": 146,
+    "rare": {
+      "orbit_id": "2c31ad5bbe16742b3aeddd4266e6fef13eaceff9cedda2063b94a9b18d6fc2d3",
+      "period": 2,
+      "source_A5i_block": 16,
+      "source_A5i_start": 187,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.004684771001748983
+    },
+    "common": {
+      "orbit_id": "e196a947db94158fe9d552e66c1daef2c67fa88d7135bd3da6a0d4e09dfc06cc",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 48,
+      "A5i_count": 586
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 10,
+    "seed": 28,
+    "test_index": 56,
+    "rare": {
+      "orbit_id": "522058ea20a60e22e6beb95a82cdd5aa70b87d53b421351ad672cdc63e710ba5",
+      "period": 2,
+      "source_A5i_block": 19,
+      "source_A5i_start": 176,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.00022938810356988213
+    },
+    "common": {
+      "orbit_id": "06f8aec12a8928dc44baeef5c6101e3816ce6152cd1f99799f245e1c60d49147",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 9,
+      "A5i_count": 1327
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 11,
+    "seed": 28,
+    "test_index": 767,
+    "rare": {
+      "orbit_id": "07347767bd94a3bd7d1f95b7fecb54b40cec719ba1289f057573530de21df65b",
+      "period": 2,
+      "source_A5i_block": 0,
+      "source_A5i_start": 167,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.00471538620398712
+    },
+    "common": {
+      "orbit_id": "3da79624b2b406b26a56eb9aaa98817bb00dc88332fa8b02383845b084cbf2d0",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 18,
+      "A5i_count": 1089
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 12,
+    "seed": 28,
+    "test_index": 767,
+    "rare": {
+      "orbit_id": "efff0872a3ce811dc7e4079f8f183b68752c6daf73c015e5de5b144e77e9fa29",
+      "period": 7,
+      "source_A5i_block": 25,
+      "source_A5i_start": 15,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 2.105246390425389e-05
+    },
+    "common": {
+      "orbit_id": "3da79624b2b406b26a56eb9aaa98817bb00dc88332fa8b02383845b084cbf2d0",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 20,
+      "A5i_count": 1089
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 13,
+    "seed": 29,
+    "test_index": 21,
+    "rare": {
+      "orbit_id": "04560ca272a9b45b34e1255050d622e25b314e3d6e5edded5d24604b60c32a56",
+      "period": 2,
+      "source_A5i_block": 12,
+      "source_A5i_start": 176,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.002028973070754389
+    },
+    "common": {
+      "orbit_id": "e9e5bfb7fc04acbc1ed97cc4c989cff3e1f2e8a554a436e9c0f6cf818a9db3f8",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 0,
+      "A5i_count": 796
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 14,
+    "seed": 29,
+    "test_index": 21,
+    "rare": {
+      "orbit_id": "6575ec69539ccb14b8cc2330e5b82295c708215ac3fbe804901f5c8794452bef",
+      "period": 2,
+      "source_A5i_block": 3,
+      "source_A5i_start": 209,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.002603379870650071
+    },
+    "common": {
+      "orbit_id": "e9e5bfb7fc04acbc1ed97cc4c989cff3e1f2e8a554a436e9c0f6cf818a9db3f8",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 1,
+      "A5i_count": 796
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 15,
+    "seed": 29,
+    "test_index": 21,
+    "rare": {
+      "orbit_id": "ca89321da1fcbb9090ca00f38475067b5921b33f4720355f27f7960756307750",
+      "period": 5,
+      "source_A5i_block": 25,
+      "source_A5i_start": 107,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.001559189513800469
+    },
+    "common": {
+      "orbit_id": "e9e5bfb7fc04acbc1ed97cc4c989cff3e1f2e8a554a436e9c0f6cf818a9db3f8",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 3,
+      "A5i_count": 796
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 16,
+    "seed": 30,
+    "test_index": 651,
+    "rare": {
+      "orbit_id": "06bc2cc3fe8e956c06c5bb6610e76a4d14e2216ed5a3965ac19a0f8b1e4a326f",
+      "period": 3,
+      "source_A5i_block": 29,
+      "source_A5i_start": 114,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.00022301437245700776
+    },
+    "common": {
+      "orbit_id": "9819d370e00b3b42c7a0d9f8efb49c64e74f9ac97cdc59aaf579f3d329bc1add",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 22,
+      "A5i_count": 939
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 17,
+    "seed": 30,
+    "test_index": 651,
+    "rare": {
+      "orbit_id": "1a94b74aeb0d5f6e1e6ffb84677fb242d3af8f16b8056a407090d395ef5bfc20",
+      "period": 2,
+      "source_A5i_block": 8,
+      "source_A5i_start": 216,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.005108535864141524
+    },
+    "common": {
+      "orbit_id": "9819d370e00b3b42c7a0d9f8efb49c64e74f9ac97cdc59aaf579f3d329bc1add",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 32,
+      "A5i_count": 939
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 18,
+    "seed": 30,
+    "test_index": 651,
+    "rare": {
+      "orbit_id": "72fd5747a3fed7adbd99cb40706e2b3a2d05dc1e5ca6f0aa8115d9d1f8a840c2",
+      "period": 2,
+      "source_A5i_block": 4,
+      "source_A5i_start": 38,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.0002638167450220161
+    },
+    "common": {
+      "orbit_id": "9819d370e00b3b42c7a0d9f8efb49c64e74f9ac97cdc59aaf579f3d329bc1add",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 47,
+      "A5i_count": 939
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 19,
+    "seed": 31,
+    "test_index": 674,
+    "rare": {
+      "orbit_id": "156aaf1ed735f17ab971dd2ff64a1d4223ed05528f8733f6418624f6cda3aff9",
+      "period": 2,
+      "source_A5i_block": 2,
+      "source_A5i_start": 223,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.003959267688693575
+    },
+    "common": {
+      "orbit_id": "d984c236ee8239407323c30129e6538752fd127191f92135af8fb66445fe6c4f",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 34,
+      "A5i_count": 694
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 20,
+    "seed": 31,
+    "test_index": 674,
+    "rare": {
+      "orbit_id": "957ea4e5c0425693917d6d99db1b64aaa63acd441cf0e91d0797757ea957aeb0",
+      "period": 3,
+      "source_A5i_block": 31,
+      "source_A5i_start": 9,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.002476996799182661
+    },
+    "common": {
+      "orbit_id": "d984c236ee8239407323c30129e6538752fd127191f92135af8fb66445fe6c4f",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 46,
+      "A5i_count": 694
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 21,
+    "seed": 31,
+    "test_index": 674,
+    "rare": {
+      "orbit_id": "9f43394d70d26c49dacededeaa79d587d9cbafe0faeefb35b0ebbd0db4a49444",
+      "period": 2,
+      "source_A5i_block": 19,
+      "source_A5i_start": 154,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.001423507001618951
+    },
+    "common": {
+      "orbit_id": "d984c236ee8239407323c30129e6538752fd127191f92135af8fb66445fe6c4f",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 55,
+      "A5i_count": 694
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 22,
+    "seed": 32,
+    "test_index": 993,
+    "rare": {
+      "orbit_id": "069b1c8568c6008bedd79c2a912ba1cf0e005e30f37f9816436ca4a28fb3f96b",
+      "period": 5,
+      "source_A5i_block": 25,
+      "source_A5i_start": 38,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.0002587768202157889
+    },
+    "common": {
+      "orbit_id": "c1a63092274f3167a1950569155e1ab7f4b6582acce0d87b8c50b9e51cde0c73",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 3,
+      "A5i_count": 822
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 23,
+    "seed": 32,
+    "test_index": 993,
+    "rare": {
+      "orbit_id": "20ce7c333b485fcbc096d0833e68884eb45da784fbd81f1cdd8c0c51c95ba6e5",
+      "period": 1,
+      "source_A5i_block": 10,
+      "source_A5i_start": 104,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.00136072501804862
+    },
+    "common": {
+      "orbit_id": "c1a63092274f3167a1950569155e1ab7f4b6582acce0d87b8c50b9e51cde0c73",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 15,
+      "A5i_count": 822
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 24,
+    "seed": 32,
+    "test_index": 993,
+    "rare": {
+      "orbit_id": "52518377d022e8ee8a3781e06653b7bd48424bb4abacd44aa53068e63433f9be",
+      "period": 2,
+      "source_A5i_block": 13,
+      "source_A5i_start": 225,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.005674884660293215
+    },
+    "common": {
+      "orbit_id": "c1a63092274f3167a1950569155e1ab7f4b6582acce0d87b8c50b9e51cde0c73",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 25,
+      "A5i_count": 822
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 25,
+    "seed": 33,
+    "test_index": 338,
+    "rare": {
+      "orbit_id": "bccfa6e2c707d6c6433dd1df71dd4cb47d15d1c4be0970f9dd380dec1c3ec740",
+      "period": 1,
+      "source_A5i_block": 1,
+      "source_A5i_start": 2,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.0022755155847135325
+    },
+    "common": {
+      "orbit_id": "6659239549bfcb3c607aeaebb88ef24e0cafda520e531e579c597ec7550ac2e3",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 0,
+      "A5i_count": 794
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 26,
+    "seed": 33,
+    "test_index": 789,
+    "rare": {
+      "orbit_id": "538389ceedf60b2707aa6363854831527c4fa6fa5a8b3c4a94e20f7244ea996f",
+      "period": 1,
+      "source_A5i_block": 9,
+      "source_A5i_start": 115,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.00016908468493025797
+    },
+    "common": {
+      "orbit_id": "5d5a47a08cc4d7e638bc352585acefde1f0b7e604f07d14bfdb7861309e38310",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 2,
+      "A5i_count": 2899
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 27,
+    "seed": 33,
+    "test_index": 789,
+    "rare": {
+      "orbit_id": "f2d767f647f844f0fe98739267cb9a897be249212dc1846a2ce91f05e1d17d88",
+      "period": 3,
+      "source_A5i_block": 20,
+      "source_A5i_start": 21,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.0042469932433752446
+    },
+    "common": {
+      "orbit_id": "5d5a47a08cc4d7e638bc352585acefde1f0b7e604f07d14bfdb7861309e38310",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 3,
+      "A5i_count": 2899
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 28,
+    "seed": 34,
+    "test_index": 653,
+    "rare": {
+      "orbit_id": "415ea877c887f6702d79b3e8cc361b5d5bbd038e98d27c242bda7d9239667c7b",
+      "period": 4,
+      "source_A5i_block": 29,
+      "source_A5i_start": 211,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "LONGEST_PERIOD",
+      "exact_min_margin_A5k": 0.0030707728215652896
+    },
+    "common": {
+      "orbit_id": "a8d1577b0f16e4761cbb8c8c0812d234bb3807d530ee71565d2fa259e5664fc3",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 2,
+      "A5i_count": 653
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 29,
+    "seed": 34,
+    "test_index": 653,
+    "rare": {
+      "orbit_id": "4ba547ad2db225b2e3a40e387e729fd40823c3072d8df58801b3f85c081c3173",
+      "period": 1,
+      "source_A5i_block": 14,
+      "source_A5i_start": 176,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "SHORTEST_PERIOD",
+      "exact_min_margin_A5k": 0.009063616981791298
+    },
+    "common": {
+      "orbit_id": "a8d1577b0f16e4761cbb8c8c0812d234bb3807d530ee71565d2fa259e5664fc3",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 14,
+      "A5i_count": 653
+    },
+    "known_h": null
+  },
+  {
+    "pair_id": 30,
+    "seed": 34,
+    "test_index": 653,
+    "rare": {
+      "orbit_id": "978655753e03c099dee2591d699acea8c4012dc586107459c091697032060fbd",
+      "period": 4,
+      "source_A5i_block": 5,
+      "source_A5i_start": 244,
+      "A5i_count": 1,
+      "A5j_count": 0,
+      "selection_kind": "HASH_MEDIAN",
+      "exact_min_margin_A5k": 0.0009232258046787322
+    },
+    "common": {
+      "orbit_id": "a8d1577b0f16e4761cbb8c8c0812d234bb3807d530ee71565d2fa259e5664fc3",
+      "period": 1,
+      "source_A5i_block": 0,
+      "source_A5i_start": 15,
+      "A5i_count": 653
+    },
+    "known_h": null
+  }
+]

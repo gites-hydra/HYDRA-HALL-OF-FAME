@@ -1,0 +1,24 @@
+{
+  "sections": 56,
+  "patches": 28,
+  "historical_points_bitwise_reproduced": 45500,
+  "new_trajectories": 0,
+  "source_count": 212,
+  "positive_segments": 56,
+  "full_open_s_range_within_face": 48,
+  "span_min_approx": 1.8236580826950854,
+  "span_max_approx": 8.0,
+  "span_median_approx": [
+    8.0,
+    8.0
+  ],
+  "max_geometry_error_bound": "45964180934598528293245347210439832243326602497505607748760055275/2587552527271184459739479741609807873095469924591681154085202042640028332457984",
+  "max_geometry_error_bound_approx": 1.7763574053150543e-14,
+  "FACE_ADOPTION": "ACCEPTED_WITH_QUALIFICATIONS",
+  "FULL_PATCH_COVERAGE": "NOT_ESTABLISHED",
+  "M_F_TRANSFER": "NOT_ESTABLISHED",
+  "OWNER_ADOPTION": "PENDING",
+  "PUBLICATION": "HOLD",
+  "AUTOMATIC_SUCCESSOR": "NO",
+  "STOP": "YES"
+}
