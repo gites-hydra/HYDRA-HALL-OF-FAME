@@ -1,0 +1,22 @@
+{
+  "patches": 28,
+  "sections": 56,
+  "closed_domains_certified": 56,
+  "full_outer_rectangles_in_U1_and_t": 56,
+  "C0_C1_C2_local_patch_scope": "56/56",
+  "historical_points": {
+    "certified": 45500,
+    "historical_same": 45500,
+    "ideal_same": 45500,
+    "ideal_on_wall": 0
+  },
+  "new_trajectories": 0,
+  "source_count": 221,
+  "SECTION_EXTENT_ADOPTION": "ACCEPTED_WITH_QUALIFICATIONS",
+  "M_F_TRANSFER": "NOT_ESTABLISHED",
+  "GLOBAL_TOPOLOGY": "NOT_ESTABLISHED",
+  "OWNER_ADOPTION": "PENDING",
+  "PUBLICATION": "HOLD",
+  "AUTOMATIC_SUCCESSOR": "NO",
+  "STOP": "YES"
+}

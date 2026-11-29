@@ -1,0 +1,77 @@
+{
+  "schema": "BLO-test-index/1",
+  "rows": [
+    {
+      "seed": 25,
+      "test_index": 377,
+      "stored_row": 0,
+      "raw_sha256": "44cf0033a0869349c7d6c5db5f392ac03373de2074a1231645ab871cdd6981b7"
+    },
+    {
+      "seed": 25,
+      "test_index": 479,
+      "stored_row": 1,
+      "raw_sha256": "ede687a990c4600819b80840bf565c9f465178ce20a2f18b3de4cc00e7757614"
+    },
+    {
+      "seed": 26,
+      "test_index": 231,
+      "stored_row": 0,
+      "raw_sha256": "ca8ace225d0261700e6e88d6dbbdfd0d2fe712243a76fbdbe3a265f6b4af4c9a"
+    },
+    {
+      "seed": 27,
+      "test_index": 146,
+      "stored_row": 0,
+      "raw_sha256": "4421bb211cc56d95485f0fcf39c33f542038e08237fda207cbf0d1ba67d5a944"
+    },
+    {
+      "seed": 28,
+      "test_index": 56,
+      "stored_row": 0,
+      "raw_sha256": "4c48c40369f84e41add67e9975ee163bbd86cde847f7b7f38b493e0e709f6cd0"
+    },
+    {
+      "seed": 28,
+      "test_index": 767,
+      "stored_row": 1,
+      "raw_sha256": "342adfb11bc77cc9ca13fe631a7d37c1e85fcd99802a0d364df52de10a553c57"
+    },
+    {
+      "seed": 29,
+      "test_index": 21,
+      "stored_row": 0,
+      "raw_sha256": "cab328ec26e707a57b4016ab4f8dd7880d58b79723a834fc7a8d67254e9ded0d"
+    },
+    {
+      "seed": 30,
+      "test_index": 651,
+      "stored_row": 0,
+      "raw_sha256": "afc9345f00319237f17ba75c4b71e723cf6547cfb2e1a5bc8ff39c7586304ac7"
+    },
+    {
+      "seed": 31,
+      "test_index": 674,
+      "stored_row": 0,
+      "raw_sha256": "e003c180d0535fc4a2e1bf6cdce853fab62dc5cab44d35cd5b7c19c0694a9c22"
+    },
+    {
+      "seed": 32,
+      "test_index": 993,
+      "stored_row": 0,
+      "raw_sha256": "c44818d445e7ff70110ecabbe4c3e6ef925403b2189dff195c64e69e3d835716"
+    },
+    {
+      "seed": 33,
+      "test_index": 789,
+      "stored_row": 0,
+      "raw_sha256": "e8c202fbb0697f597f8352db8042395ab8a6cc59d3d0cbc7dd31c67dc4a28464"
+    },
+    {
+      "seed": 34,
+      "test_index": 653,
+      "stored_row": 0,
+      "raw_sha256": "abd645249353950dc23e73ab36074bb7e7620e9310b59e6746d2c9726891fe46"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Authorship and AI disclosure
+Formal AI authors in order: GPT-6.2 (OpenAI; development, integration and editorial preparation), then Claude Opus 5.5 (Anthropic; A7-P1 certified neighborhoods). A specific GPT-6.2 variant is not documented and is not asserted. Astra 6.2 is separately credited for integrated reconstruction and audit; that implementation was not a blind review, and portable adaptations and this replay are not additional independent reviews.
+
+Marcin Zwierzyński directed and funded the programme and is the corresponding human; this does not attribute authorship of the mathematical proofs to him. HYDRA Research Programme is project credit, not an institutional affiliation. No independent human mathematical review, proof-assistant certification or global priority is claimed. No email, ORCID, affiliation or conflict status is asserted.

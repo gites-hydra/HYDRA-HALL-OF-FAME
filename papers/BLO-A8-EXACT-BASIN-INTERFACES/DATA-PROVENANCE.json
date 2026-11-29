@@ -1,0 +1,779 @@
+{
+  "schema": "BLO-PUBLIC-CANDIDATE-PROVENANCE/2",
+  "entries": [
+    {
+      "public_path": "data/grid/00-A5O-POINTS.npy",
+      "source_name": "00-A5O-POINTS.npy",
+      "source_sha256": "2a106c8f6b67ab7aba86d755aa429fdb21a07c9d8c95493bb65bb0fd12c17747",
+      "public_sha256": "2a106c8f6b67ab7aba86d755aa429fdb21a07c9d8c95493bb65bb0fd12c17747",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/grid/01-A5O-POINT-LEDGER.csv.gz",
+      "source_name": "01-A5O-POINT-LEDGER.csv.gz",
+      "source_sha256": "760c6af236cdb2c4f594e8d769729a84ae6b893fe047b3aaf9c33842a2ecdd84",
+      "public_sha256": "760c6af236cdb2c4f594e8d769729a84ae6b893fe047b3aaf9c33842a2ecdd84",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/grid/01-A5M-FROZEN-PAIRS.json",
+      "source_name": "01-A5M-FROZEN-PAIRS.json",
+      "source_sha256": "6b66b0e0208fa7db87f2488671c8a020bc15c46c6794721d27c0669d9f0043f9",
+      "public_sha256": "6b66b0e0208fa7db87f2488671c8a020bc15c46c6794721d27c0669d9f0043f9",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/grid/03-A5O-FROZEN-PATCHES.json",
+      "source_name": "03-A5O-FROZEN-PATCHES.json",
+      "source_sha256": "d2b73ef42f3acfaa790253ccc589ae07d6dd42d923a8781af68015ff51a4cc33",
+      "public_sha256": "d2b73ef42f3acfaa790253ccc589ae07d6dd42d923a8781af68015ff51a4cc33",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p0/02-MR-WITNESSES.jsonl",
+      "source_name": "02-MR-WITNESSES.jsonl",
+      "source_sha256": "3a0157e406b343f43820b8ab7e927db82a30c47b7f5389c9324793d1cf5c8fb1",
+      "public_sha256": "3a0157e406b343f43820b8ab7e927db82a30c47b7f5389c9324793d1cf5c8fb1",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p0/04-MF-TRANSCRIPTS.jsonl",
+      "source_name": "04-MF-TRANSCRIPTS.jsonl",
+      "source_sha256": "9caab4fa376415554dd82cd62d776cf094698c65bf1ecec10668806b0b785381",
+      "public_sha256": "9caab4fa376415554dd82cd62d776cf094698c65bf1ecec10668806b0b785381",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p0/07-SUMMARY.json",
+      "source_name": "07-SUMMARY.json",
+      "source_sha256": "8286c1194bd79b391e3801060b3a8eeacc4a17bf521b15fbc8e269a56e138cda",
+      "public_sha256": "8286c1194bd79b391e3801060b3a8eeacc4a17bf521b15fbc8e269a56e138cda",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p1/10-MR-REGIONS.jsonl.gz",
+      "source_name": "10-MR-REGIONS.jsonl.gz",
+      "source_sha256": "19dee1645d030371cbf7262a29cf0c07e72dceb697cafa2eb305e738c6da92bd",
+      "public_sha256": "19dee1645d030371cbf7262a29cf0c07e72dceb697cafa2eb305e738c6da92bd",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p1/12-DISJOINTNESS.json",
+      "source_name": "12-DISJOINTNESS.json",
+      "source_sha256": "1bdcfe3520399851383ddef95eeffbb61a391be7461aabe4678e3a3a9bd50604",
+      "public_sha256": "1bdcfe3520399851383ddef95eeffbb61a391be7461aabe4678e3a3a9bd50604",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p1/30-PERTURBATION-PLAN.jsonl",
+      "source_name": "30-PERTURBATION-PLAN.jsonl",
+      "source_sha256": "2ffc32f2609f535c753f0e92b81f858d0b9babf3d2ed4efe911684f153c8d5b2",
+      "public_sha256": "2ffc32f2609f535c753f0e92b81f858d0b9babf3d2ed4efe911684f153c8d5b2",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p1/31-MR-PERTURBATION-REPLAYS.jsonl.gz",
+      "source_name": "31-MR-PERTURBATION-REPLAYS.jsonl.gz",
+      "source_sha256": "a0869a2e1e1de825cd3142e210a950dbdce4937446d2a6fda9004ccef2b4b01d",
+      "public_sha256": "a0869a2e1e1de825cd3142e210a950dbdce4937446d2a6fda9004ccef2b4b01d",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p1/32-MF-PERTURBATION-TRANSCRIPTS.jsonl.gz",
+      "source_name": "32-MF-PERTURBATION-TRANSCRIPTS.jsonl.gz",
+      "source_sha256": "cf3964babb2e267484741e722e7fd16fb53e3f2f517e732089e594b73cdca990",
+      "public_sha256": "cf3964babb2e267484741e722e7fd16fb53e3f2f517e732089e594b73cdca990",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/p1/42-SUMMARY.json",
+      "source_name": "42-SUMMARY.json",
+      "source_sha256": "15922f1334e8ff834d745c6f35b15c8238defee0bcd81f6760646f941456ae6b",
+      "public_sha256": "15922f1334e8ff834d745c6f35b15c8238defee0bcd81f6760646f941456ae6b",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/face/02-FACE-WITNESSES.json",
+      "source_name": "02-FACE-WITNESSES.json",
+      "source_sha256": "a51c2be91a3a124e6a24231f2aed8b1f287fac167dc4c532f5193e6e942506b6",
+      "public_sha256": "a51c2be91a3a124e6a24231f2aed8b1f287fac167dc4c532f5193e6e942506b6",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/face/04-SUMMARY.json",
+      "source_name": "04-SUMMARY.json",
+      "source_sha256": "b1887bda54d1d354dde7949e97ab4b7e3b726a30bafc269733a6e1ea84ba78c2",
+      "public_sha256": "b1887bda54d1d354dde7949e97ab4b7e3b726a30bafc269733a6e1ea84ba78c2",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/section/02-SECTION-WITNESSES.json",
+      "source_name": "02-SECTION-WITNESSES.json",
+      "source_sha256": "18660df9f49781058b5ce1a8a9b51cd44c607823d06376569cffcb9d97e8c1a4",
+      "public_sha256": "18660df9f49781058b5ce1a8a9b51cd44c607823d06376569cffcb9d97e8c1a4",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/section/04-SUMMARY.json",
+      "source_name": "04-SUMMARY.json",
+      "source_sha256": "c13ba731746ea6af279b14890b97f2cbfb2a9f21ad4061e77fe0ab539cc1a7c8",
+      "public_sha256": "c13ba731746ea6af279b14890b97f2cbfb2a9f21ad4061e77fe0ab539cc1a7c8",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/full/02-PATCH-COVERAGE-WITNESSES.json",
+      "source_name": "02-PATCH-COVERAGE-WITNESSES.json",
+      "source_sha256": "0f053fae0e3b3debc65199a4d934a67f5b8777d10380c63ccbb0c9e21ed2b26d",
+      "public_sha256": "0f053fae0e3b3debc65199a4d934a67f5b8777d10380c63ccbb0c9e21ed2b26d",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/full/03-HISTORICAL-POINT-CERTIFICATES.csv.gz",
+      "source_name": "03-HISTORICAL-POINT-CERTIFICATES.csv.gz",
+      "source_sha256": "99ea411bb4416c546b122a7fc4bf3f7adc0839d81c4ceb9ad7a78fa4ad8406bb",
+      "public_sha256": "99ea411bb4416c546b122a7fc4bf3f7adc0839d81c4ceb9ad7a78fa4ad8406bb",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/full/04-SUMMARY.json",
+      "source_name": "04-SUMMARY.json",
+      "source_sha256": "be998556613815659aa03b8645925cbd54f824be61f147446e849d7f21950f94",
+      "public_sha256": "be998556613815659aa03b8645925cbd54f824be61f147446e849d7f21950f94",
+      "kind": "byte_copy"
+    },
+    {
+      "public_path": "data/models/S25/STATE-100000.npz",
+      "source_name": "S25/STATE-100000.npz",
+      "source_sha256": "8220b0b1bdefd21cd1590c76f3f035e37c2f8c1076486dfa880dedf4dfe96e1d",
+      "public_sha256": "9d322a01756ebf9967176a3a6ae6f834a4330d90403d14da0396069e2a439551",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "39fce8ea0f2d653ff78756932c578fefe82e3554c165babb8f3ac4858bccd255"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "5b0146787e437dabaf1b277699bc5f733bc5e7e1002c3d4b795a432030a902e2"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "0a287e26f79da08db053b5f80e3e6915afd6f4a5a1e94ca7d87de14adca4e990"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S25/BANKS.npz",
+      "source_name": "S25/BANKS.npz",
+      "source_sha256": "94651c6d227da7e64a090fcb163d344d4cf03d8f698f9df2dc6f168a2039660a",
+      "public_sha256": "118f66868d576a671a05a874b49e746b5c87eeb75b21a5b90227f5ae0c447de2",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            2,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "f92b1eeb5eb58c6125fa8a49908d85398d65a87baab41480e61924f0a8ed1da7"
+        }
+      },
+      "prior_export_sha256": "b747351a3978eb5fc502fcba3614a03d22924f5918afdab38b5e4593211ac541",
+      "original_indices": [
+        377,
+        479
+      ]
+    },
+    {
+      "public_path": "data/models/S26/STATE-100000.npz",
+      "source_name": "S26/STATE-100000.npz",
+      "source_sha256": "e1742e688af751e64cc482eed6862817b7547cf3cbdaa1fc562013fe40cd57fe",
+      "public_sha256": "8146d3bc5a7539c2f43f5f952e13b0f669ad69c839cf01211e2dfa88ec6a4ebd",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "64fa04d09d25222364143eec8e802200abb0c7a545115d72e976d895e41a0057"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de590729dfcc87f58a54c42194c3b9936e2338e0abe587ae39248c265ae9ddd"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "46c5c857c4c5f3c904bd2569b2a21f8196c11006b7cfc5549a09b58190000149"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S26/BANKS.npz",
+      "source_name": "S26/BANKS.npz",
+      "source_sha256": "1796f6741521af38eb2ce58ea52f5eaf3d2fb9c442bf130771c21524e2f0eb1e",
+      "public_sha256": "9f7346b25833c5e084ab9935f233387e7bffd592d2e120c335988a33e558bce9",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "ca8ace225d0261700e6e88d6dbbdfd0d2fe712243a76fbdbe3a265f6b4af4c9a"
+        }
+      },
+      "prior_export_sha256": "846267f3e49639ce37ca95bd90f7ce3128bd267fdb57553dcf3afb725a2d6f4a",
+      "original_indices": [
+        231
+      ]
+    },
+    {
+      "public_path": "data/models/S27/STATE-100000.npz",
+      "source_name": "S27/STATE-100000.npz",
+      "source_sha256": "8f559377def996aad368f9fba3eddcf27d306479ea2078ea56aead74a8cbad72",
+      "public_sha256": "0f3dfd5dc052b9e8ede79132e66b3d54295871eba8674e48a5a56986fd4ff212",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "e455ba36925340ca81da1d11bb2e5a5832ccc22fcf9aee7ec04261ba5413ceef"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "9b4f6dbdad51d3f7d8c7bdd4dae208edbe49734f0112f7bb70be5a30db158e8a"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "338734a09e71cd000a5ca8329f241e838fc154e0b9baa2f1b3d399877be16f16"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S27/BANKS.npz",
+      "source_name": "S27/BANKS.npz",
+      "source_sha256": "84e9ed1397e75d4954ffbee761776beef4e5157a1eaac9a76f347b5dbd2eb7e9",
+      "public_sha256": "59222dfdc1c241045562d167f3bce3ac4604722d5599a47d1ed4344f8109801f",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "4421bb211cc56d95485f0fcf39c33f542038e08237fda207cbf0d1ba67d5a944"
+        }
+      },
+      "prior_export_sha256": "08b91b09e341bbb2548ec2fb14c2d4aa53184df71e565e32189dd76025682a09",
+      "original_indices": [
+        146
+      ]
+    },
+    {
+      "public_path": "data/models/S28/STATE-100000.npz",
+      "source_name": "S28/STATE-100000.npz",
+      "source_sha256": "b46deaebecd7e703be05823ab4bf309bdb12a84e05e85248994e727070614aa2",
+      "public_sha256": "e3e974f6406e2757c2fa38ec1e7985784ad03e8d7b8b0f2f6e302091d4f8cae8",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "d5edb4ec657ba416ef3150a94323f010b3ab1ca9d2a7e4dea146b24eac1ad52f"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "1ff6722f752b17dae47be1676963d8becd3fe34ec19a4458a0976472f6464c43"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "875479e048c0d97eb9d76be911e83d5b5e2d6f84df295c2e3a8f7d77658bc737"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S28/BANKS.npz",
+      "source_name": "S28/BANKS.npz",
+      "source_sha256": "4ed067ffa80745f83e7c159fa998ee61528bba646bac0c673969f0fc0823fe15",
+      "public_sha256": "1323c2652f64491736ac7d017113cf192b84c9d3100b6b646ffcf80907909548",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            2,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "9f70320e0bde97bd45c5cd30e3f23b0aa14117516b89b8ab4ef7299df7a5493f"
+        }
+      },
+      "prior_export_sha256": "3a8cbc5a828c80edd06a025122e9c870258a9db9fafd58a5e093c01dc38280ab",
+      "original_indices": [
+        56,
+        767
+      ]
+    },
+    {
+      "public_path": "data/models/S29/STATE-100000.npz",
+      "source_name": "S29/STATE-100000.npz",
+      "source_sha256": "ceb016404320bc2424305baf6ede3ac67c7ef5bfd0a2ba3b7ea8007092ac1568",
+      "public_sha256": "9456c1936c36509174d1d2513be7b675e09c1d6d3647db6c856c408c25c4ccfa",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "a8c0850d8b9b8babeafbf0e203ee94c71c96cbc07744c60056de0fde25ba6dc4"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "e5886296e2a7cfcfa218479f7df74d46d956d2f68073d238268375cdc6f667c5"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "988a623bf5da0f85d62ce1569b8ffb747a5811fcddb2aa31b9624298a980cf3a"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S29/BANKS.npz",
+      "source_name": "S29/BANKS.npz",
+      "source_sha256": "dda4e6f5830964c949313a4e6078c5244b0a51dc5b96e3c0b334947e41e127d4",
+      "public_sha256": "3a5dc1a16f2b811007f8e02f9444f07bcce2f84b03162f25f2c5ae7190cb2c8e",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "cab328ec26e707a57b4016ab4f8dd7880d58b79723a834fc7a8d67254e9ded0d"
+        }
+      },
+      "prior_export_sha256": "c2e2614713cb5c1334a717dafd72461e4ff2a9784891e0c2eedcb1ccec25e9b0",
+      "original_indices": [
+        21
+      ]
+    },
+    {
+      "public_path": "data/models/S30/STATE-100000.npz",
+      "source_name": "S30/STATE-100000.npz",
+      "source_sha256": "a243907c484d5043b22ff178a4194303449f6f561d6cf9d57be14db279d3a628",
+      "public_sha256": "5a5559759a672192b36a71d8d14897a5e6491dda2d5f75a94b52881bec22bf0f",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "2c4ee11ab3c99e8e879523a360389ca35dce6cea4272492cc0f88db3ce2935d2"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "06bbefeee51c57cb54052cc6bb3afd3d8f75c78833c6484fd9d5284be3d0baf8"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "877d718e0ed79a83fefa38af699b49d13602a1f565f45c3cc62a0e600521ccd8"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S30/BANKS.npz",
+      "source_name": "S30/BANKS.npz",
+      "source_sha256": "22991ed4f7c6e859c0aaa7681471b6a59e2eaaed50820754bdfb1674c758ee1d",
+      "public_sha256": "a2a1427b914fcb8304d0a2c35f836749f6b4a60fbb13496be19234a073dd961e",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "afc9345f00319237f17ba75c4b71e723cf6547cfb2e1a5bc8ff39c7586304ac7"
+        }
+      },
+      "prior_export_sha256": "1139877b78e99ef311f75bcb45830c0f70c8b55ab76e2ac291613e289317b2f3",
+      "original_indices": [
+        651
+      ]
+    },
+    {
+      "public_path": "data/models/S31/STATE-100000.npz",
+      "source_name": "S31/STATE-100000.npz",
+      "source_sha256": "e4f2a601ecfbb3193351b41d3b937b14d6b880579b86d2fec4594234e4f62865",
+      "public_sha256": "4b9a489fd7d66564e2a5b79a60a2462eafb2e8b68cd452be5c0bebc6b8190d67",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "b8ea7187a76e4ece40718f631d94108943e2ef1a789b4e5aa12d155a8eb8cdd0"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "2af589a85a1d1df81779ba1afec38c969d6053a86613da967cc844255ccbeb9e"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "e164fe1e435beb70a5be3763aae6ede1d11b10951ac32e726a2d92048648c4f6"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S31/BANKS.npz",
+      "source_name": "S31/BANKS.npz",
+      "source_sha256": "5fb64805fd9c9a0ed0680047bf2723e97805ee86e2b687eed29b4c6f3accad6b",
+      "public_sha256": "2acf22fdb6ca7afb053b0d4ded7c6c4ab2a38c4890ffd7f54c341cd49b791fd7",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "e003c180d0535fc4a2e1bf6cdce853fab62dc5cab44d35cd5b7c19c0694a9c22"
+        }
+      },
+      "prior_export_sha256": "0af91020402e1359ba522193c515c2c9ba36f51afa09bfdcce7f7fcb2b90c54a",
+      "original_indices": [
+        674
+      ]
+    },
+    {
+      "public_path": "data/models/S32/STATE-100000.npz",
+      "source_name": "S32/STATE-100000.npz",
+      "source_sha256": "3b059950b1c486444e3f73b104cc8274ba460a139438f43441f2e11923c0d697",
+      "public_sha256": "277e8b0cbe52e1b29af277785880d9eff2e1c5a4d3d54f376feccf6496d81a0c",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "31538d46126bc5a11fa368b8dbd7327ec574b327a1d814f6eb6442cf223cb76d"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "ee59e645bed57efa25e23b85bde18db80602d9299924f603846312430dd35fa3"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "37ac7b3f8f90d590ebbf6f80fd6669a8594b60438cd83e5660b612f0c235a6d2"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S32/BANKS.npz",
+      "source_name": "S32/BANKS.npz",
+      "source_sha256": "9a62662ddc80e3071483fc0d0a5aa4b1186bf24b5c2f7227417de8f4827318a8",
+      "public_sha256": "4babbac12e1e8dcff0d6b06c49fcc67da398dd8ef05211b1bc99442e8150e393",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "c44818d445e7ff70110ecabbe4c3e6ef925403b2189dff195c64e69e3d835716"
+        }
+      },
+      "prior_export_sha256": "2ce3284f9613f68b9caa5120de0cd77b4b1baf6fc96dd5c26b1c726a7009ed71",
+      "original_indices": [
+        993
+      ]
+    },
+    {
+      "public_path": "data/models/S33/STATE-100000.npz",
+      "source_name": "S33/STATE-100000.npz",
+      "source_sha256": "7e7c611d1ecbe38e71a5f78a31c0832c029585e8e86b1011def4ae60dc5d62a8",
+      "public_sha256": "3d90c962916383508b78e7708c79b0d16d7f1ed4c0799bfdc30f169c8ca79255",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6f3caaf4c5867459eef6af993b264edc9d4412dc2cafdf4b28c91dc1811f1cd3"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "cdb07ac73efc3d5b8c3037b3d8f59c5519811ebd2624e2ff6cebdee877386397"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "af5ef3c75794bae84c642273e39376ca5ba055b005b2f9e4ae1be20c67884dac"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S33/BANKS.npz",
+      "source_name": "S33/BANKS.npz",
+      "source_sha256": "ae78d7f03964c5ca07e55eecb365845f10ffd7786f1b774d244d19df22f47e67",
+      "public_sha256": "4bdbc8a7fa5ba1adc1eb17c9b982123af5a704881f6a49da2f3953639ccafef2",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "e8c202fbb0697f597f8352db8042395ab8a6cc59d3d0cbc7dd31c67dc4a28464"
+        }
+      },
+      "prior_export_sha256": "9173e49ad6c8d94f0a8af445567419e3849d7358e0dcebcd860a87ce227e9bfb",
+      "original_indices": [
+        789
+      ]
+    },
+    {
+      "public_path": "data/models/S34/STATE-100000.npz",
+      "source_name": "S34/STATE-100000.npz",
+      "source_sha256": "ee896e88bffe314c4f14115277a4eba022b2d5de66402d9302844c69519c0c30",
+      "public_sha256": "f3206b5fe7d3e29b7081e6ee2c4cdff196dfb34a9ef97dafb1948d706e605760",
+      "kind": "selected_arrays_bitwise",
+      "arrays": {
+        "F": {
+          "shape": [
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "raw_sha256": "2ab79827b1144efb8494a83ddc6a5ee9b67bf6f9e6a82b305f75c653993bf95d"
+        },
+        "theta": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "417b5127dda3306ad5d520d64b8790e830b9209f26ea8193ee36e974495ca153"
+        },
+        "G": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "6de0523fe369ff376f198c67b399d4354c702ca5c3ad490daa8d4825e9c12163"
+        },
+        "C": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64",
+          "raw_sha256": "1498b1b2cc88242cd67bf009ffac4f8cce073f45d333627992f8bba3b9d0e097"
+        }
+      }
+    },
+    {
+      "public_path": "data/models/S34/BANKS.npz",
+      "source_name": "S34/BANKS.npz",
+      "source_sha256": "bc708076fe71c612f02baa916a3f090d89c97cdd3c7d62687959bc0ee6718ee6",
+      "public_sha256": "05d029135db26fd7cc342bc05a02a8fa97bb523e351412177ec5c232c0bfa84e",
+      "kind": "selected_rows_bitwise",
+      "arrays": {
+        "test_x": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "int8",
+          "raw_sha256": "abd645249353950dc23e73ab36074bb7e7620e9310b59e6746d2c9726891fe46"
+        }
+      },
+      "prior_export_sha256": "8166631318da32e9ad332eb0381b2b221c56fc18a2a6d3beb9be247efbad5a45",
+      "original_indices": [
+        653
+      ]
+    },
+    {
+      "public_path": "data/p0/cohort.json",
+      "source_name": "03-A7-P0-FROZEN-PILOT-POINTS.json",
+      "source_sha256": "3012331223e62bb839afe0023e7c4d9c48a8e82ad17f38baa118ef166b65dc9f",
+      "public_sha256": "2155d88ece99ce6cbea291633acbb4ddf28c7e50ec40eb18468e02a38cc8cfc1",
+      "kind": "removed_absolute_source_directory"
+    },
+    {
+      "public_path": "code/audit_replay.py",
+      "source_name": "audit_replay.py",
+      "source_sha256": "a25a4053d6f143665c4f1fdcf329f9cb3d3d73be22f371ce004dcc4248d124fc",
+      "public_sha256": "82a764b1ee69d0d01feca1b9810c06d27258d4438e544e624efcd76e1193f975",
+      "kind": "adapted_relative_paths_guards_and_original_index_mapping"
+    },
+    {
+      "public_path": "code/audit_geometry.py",
+      "source_name": "audit_geometry.py",
+      "source_sha256": "d05ef225e582aaad75b3753f22b0dbac50f2be8c5529e415ed61fac2fa534a1b",
+      "public_sha256": "7a1a43b1be62bad1adc3979c4d74933a4d504e47d7009db64a2ea6d0cf9e12ae",
+      "kind": "adapted_relative_paths_and_extra_guards"
+    }
+  ],
+  "note": "Source hashes refer to immutable private originals. Selected arrays retain exact bytes; adapted code is not byte-identical. No publication authorization. Test banks are row selections, not byte-copy archives. Original map identifiers preserved."
+}

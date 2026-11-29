@@ -1,0 +1,2 @@
+# Creative Commons Attribution 4.0 International
+Effective upon exact-file Owner release approval, the manuscript and research data are licensed under CC BY 4.0 within rights actually held and granted by Marcin Zwierzyński acting within HYDRA Research Programme. Third-party works and rights not held by the licensor are excluded. Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode ; deed: https://creativecommons.org/licenses/by/4.0/.

@@ -1,0 +1,4 @@
+# Licence and citation
+Effective upon Owner approval of this exact release: the manuscript and research data are offered under Creative Commons Attribution 4.0 International, and code under the MIT licence, only to the extent of rights actually held and granted by Marcin Zwierzyński acting within the HYDRA Research Programme. The Owner confirmed the applicable rights and licensable scope, including the included research data and adaptations of reviewer code. Third-party works and rights outside that scope are excluded and their notices remain applicable. See LICENSE-CC-BY-4.0.md and LICENSE-MIT.txt.
+
+Citation: GPT-6.2 (OpenAI) and Claude Opus 5.5 (Anthropic), Exact Certificates for Local Basin Interfaces in 64-Dimensional Threshold Dynamics, HYDRA Research Programme, 2026. Corresponding human: Marcin Zwierzyński. No DOI is asserted.

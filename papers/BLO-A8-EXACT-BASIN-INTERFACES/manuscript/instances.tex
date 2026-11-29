@@ -1,0 +1,74 @@
+\section{Frozen instance protocol}
+\subsection{Cohort and geometry}
+The data originate from the BLO post-checkpoint dynamical study. Earlier exploratory scans identified unequal-label brackets along segments between stored rare- and common-labeled starts. A frozen selection of 28 patches from 97 previously examined brackets uses pre-existing retention tags: ten fragile, ten robust, four direct rare/common supplements, and four third-label supplements. These are selection categories, not random strata. The patches involve ten seeds (25--34) and twelve distinct maps. Each historical grid has 65 values of $\xi$ from $-8$ to $8$ in increments of $1/4$, thirteen transverse offsets $s$, and two transverse directions, with the shared $s=0$ row stored once. There are $28\cdot65\cdot(1+2\cdot12)=45{,}500$ stored starting-vector records.
+
+The point-certification cohort comprises 56 baseline bracket endpoints and 70 endpoints of retrospectively selected uniform rows, frozen before the subsequent exact evaluations. The 504 deterministic perturbations (four per certified point) are controls strictly inside the proved radius, not probes of the actual basin boundary. No inference about frequency of interface geometries in unseen maps is made.
+
+For a selected pair let $v_l,v_r$ be its generating starts, $d=v_r-v_l$, $w=t_r-t_l>0$, $t_c=(t_l+t_r)/2$, and $c=v_l+t_c d$. Given a generated Gaussian vector $g$, use the exact projection $m=g-d(g\cdot d)/(d\cdot d)$ and $R=(d\cdot d)/(m\cdot m)>0$. The idealized plane is
+\begin{equation}\label{eq:plane}
+ v(\xi,s)=c+w\xi d+w\eta m,\qquad \eta=s\sqrt R.
+\end{equation}
+Both directions for each patch are reconstructed separately. The idealization interprets regenerated source binary64 values exactly; it is not a continuous extension of floating-point operations. The closed domain requires $|\xi|\leq8$, $|s|\leq4$, $0\leq t_c+w\xi\leq1$, and $v\in U_1$. In all 56 cases the last two constraints hold on the entire closed rectangle. The interface satisfies
+\begin{equation}\label{eq:line}
+ \xi=A+B\eta,\qquad A=\frac{q-c_i}{wd_i},\qquad B=-\frac{m_i}{d_i}.
+\end{equation}
+The condition $d_i\ne0$ is checked for every case. Its sign determines which side of the plotted line owns the wall.
+
+\subsection{Exact and floating arithmetic}
+The exact rational representation of a fixed map and start admits a common dyadic denominator $D_0=2^K$. Write $N_t=D_0 10^t x_t$, $U=D_0u$, and $V=D_0W$. The integer recurrence is
+\[
+ N_{t+1}=7N_t+3\cdot 10^t(U-Vh(N_t)).
+\]
+Integer signs determine the word and zero masks. A candidate period at most 12 is inferred from the finite word tail at times $161,\ldots,256$, then verified by the exact cycle equation, activation signs, and trap entry. The proof does not assume that the finite tail repeats forever. Cycle coordinates admit an integer representation with denominator $D_0(10^p-7^p)$. All inequalities of Proposition~\ref{prop:box} are checked exactly. For floating controls the stored operation order is $u=Fz/32-\theta$, $W=G\odot C$, then $v\leftarrow .7v+.3(u-h(v)W^\top)$ for row batches. Replay compares activation transcripts and zero masks through time 256. Batch shapes and numerical libraries can affect rounding.
+
+For planar certificates, rational numbers $r_l,r_h$ satisfy $0<r_l\leq\sqrt R<r_h$ and $r_h-r_l\leq 2^{-80}$. In $(\xi,\eta)$, the enlarged rectangle $|\eta|\leq4r_h$ contains the ideal domain and has rational vertices. The smaller rectangle $|\eta|\leq4r_l$ certifies the existence of both strict signs. Intersect each rectangle with the two closed half-planes defined by the wall. Check the extrema of each of the 128 coordinate-box bounds on the outer vertices, including strictness and permitted equality only on the open-side wall. Both inner halves have positive area. The result covers the entire ideal domain, not merely a dense sample.
+
+Each stored vector is separately checked against absolute rational endpoints. For binary64 $z$ and rational $a$, $z>a$ iff $z>\operatorname{floor}_{64}(a)$; $z\leq a$ iff $z\leq\operatorname{floor}_{64}(a)$; and $z<a$ iff $z<\operatorname{ceil}_{64}(a)$. The bracketing property of adjacent floating values is checked with exact rationals. Geometry closeness alone is not used to transfer a label.
+
+\section{Results}
+\begin{table}[htbp]
+\centering
+\caption{Fixed-cohort verification outcomes. Counts refer to recorded instances and checks, not independent random trials.}
+\label{tab:results}
+\small
+\begin{tabular}{p{.64\linewidth}r}
+\toprule
+Verification object & Result\\
+\midrule
+Point certificates, exact model & 126/126\\
+Coordinate-box certificates & 126/126\\
+Different-label box comparisons within a map, intersections & 0/743\\
+Perturbations inside the certified radius & 504/504\\
+Codimension-one contacts & 28/28\\
+Closed planar domains certified & 56/56\\
+Half-polygons checked & 112/112\\
+Exact coordinate-bound extrema & 14,336/14,336\\
+Stored vectors: exact membership and historical label agreement & 45,500/45,500\\
+\bottomrule
+\end{tabular}
+\end{table}
+The first phase-aligned certified entry times range from 13 to 54. The minimum cycle margin is approximately $6.879284211\times10^{-6}$, attained at point 762; the minimum entry slack is approximately $1.234493607\times10^{-6}$. Periods 1, 2, 3, 5, and 7 occur among 111, 7, 6, 1, and 1 starts, respectively; these are counts of starts, not distinct cycles. All 126 boxes are independently reconstructed, with no intersection among 743 different-label within-map comparisons. All 504 perturbations lie strictly inside their associated $r_*$.
+
+For each of the 28 base pairs the two boxes meet along a 63-dimensional face, and the stored chord crosses its relative interior. The first divergent time is 0 for six pairs, 1 for two, 2 for nine, and greater than 2 for eleven; the maximum is 11. Local open-cube radii around the chord intersections range approximately from $1.47274\times10^{-5}$ to $9.59339\times10^{-3}$. Two transverse directions per pair yield 56 affine line traces. Forty-eight traces span the full open $s$-range; eight are shortened by the $\xi$-window. This shortening does not imply incomplete basin coverage. In every case the full closed rectangle, including its edges, is certified.
+
+The 45,500 stored vectors have exactly one of the two relevant memberships. Exact idealized signs agree with stored labels in every case, with no idealized grid point on the wall. Reproducing the generator gives bit-identical saved vectors in the tested NumPy environment. A conservative uniform error enclosure for the historical grid relative to the idealization is $1.777\times10^{-14}$ in $\ell^\infty$. It is not an asymptotic error bound for $\MF$. Finite $\MF$ replay applies to 126 starts and 504 controls, not 45,500 new dynamical trajectories.
+
+\begin{figure}[htbp]
+\centering
+\input{atlas-example.tex}
+\caption{Two actual certified sections from exact coefficients. Left: trace spans the transverse window. Right: trace clipped by the horizontal window. Side $A$ is nonpositive and includes the line; side $B$ is strictly positive. These side labels are distinct from the intercept coefficient $A$. Visualizations are approximate; exact coefficients and all 56 panels are supplied in the atlas.}
+\label{fig:sections}
+\end{figure}
+
+\section{Verification, limitations, and prior work}
+The historical review independently reconstructed source binding, exact point and box witnesses, and geometry. It exposed an overstatement of continuity at intersections of switching hyperplanes. The corrected criterion and counterexamples appear in Appendix~\ref{app:continuity}. Core certificates do not depend on the earlier incorrect statement. A focused subsequent review confirmed the correction and functional reconstruction of the FACE and SECTION producer computations. Original byte-identical producer files or authenticated payloads were not recovered; that provenance limitation remains.
+
+The finite-word cell, trapping-ball argument, preimage construction, and polyhedral vertex test use known mathematics. Our implementation combines these with strict endpoint handling, exact first-divergence witnesses, and full-domain classification for recorded high-dimensional instances. The box radius is not a formula for an entire basin radius. General PWA reachability methods address broader systems and specifications, and we did not benchmark against them. The focused literature review inspected relevant sections of ten available texts and one conference abstract. It is not exhaustive; no global priority is asserted.
+
+Evidence is conditional on frozen parameters, the threshold convention, verified cycles and words, and selected domains. Results do not establish global topology, a uniform entry horizon for all of $U_1$, or asymptotic equivalence of floating and real maps. Retrospective selection and shared boxes prevent treating the counts as IID evidence. Training dynamics and biological interpretation are outside scope. The portable package reproduces the specified frozen cohort, not upstream training or the entire historical selection process.
+
+\section{Conclusion}
+A finite exact word and verified strict periodic orbit suffice to construct a local coordinate-box certificate. Two contacting certificates with controlled endpoint ownership can certify a complete planar domain, including its interface. For selected BLO instances the construction verifies 126 starts, 28 codimension-one contacts, and 56 complete closed sections, while all 45,500 stored starts receive separate exact membership checks. The results illustrate integration of established contraction and reachability ideas with explicit certificate custody and independently reconstructed evidence. Global coverage and cost comparisons require separate studies.
+
+\paragraph{Data and code availability.}
+A candidate bundle accompanies this manuscript. It contains selected frozen arrays, historical grid and labels, exact witnesses, finite transcripts, portable review-code adaptations, a checksum manifest, and the supplementary atlas. It reproduces the frozen-cohort results in a relocated directory on Windows with NumPy 2.3.5. Cross-platform testing remains open. The selected test-input banks contain only the twelve original map inputs, with original indices preserved. The project credit is collective, not an institutional affiliation or a formal author list. Research was funded by the programme Owner. AI systems assisted mathematical development, computational verification, writing and editing; AI review had explicit independence and exposure limitations. No independent human mathematical verification or formal proof-assistant certification is claimed. Formal platform authorship, corresponding contact, conflicts, rights and identifiers remain subject to Owner approval. No public release has taken place.
