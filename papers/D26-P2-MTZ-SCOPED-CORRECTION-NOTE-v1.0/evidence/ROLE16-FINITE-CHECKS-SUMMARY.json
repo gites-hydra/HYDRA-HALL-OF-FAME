@@ -1,0 +1,38 @@
+{
+  "nature": "Curated results transcribed from adopted R1 review evidence. No reviewer script or private archive is bundled.",
+  "source_sha256": "497d563b3b535c04a7a3f65a80b1572501b0731593698c8ad7098183e6b62eac",
+  "reviewed_pdf_sha256": "c05e6e8593dfc83c3e8141b8a56f0a52c0b3723df927354f8ccb3599b4425e32",
+  "scope": "Independent finite checks within reviewer scope, including numerical high-precision quadrature where labeled. Analytic proofs support the general claims.",
+  "checks": {
+    "d3_projection_tail_and_q": "PASS",
+    "d4_projection_tail_and_q": "PASS",
+    "d6_projection_tail_and_q": "PASS",
+    "d8_projection_tail_and_q": "PASS",
+    "d3_first_moment_identity_quadrature": "PASS",
+    "d4_first_moment_identity_quadrature": "PASS",
+    "d6_first_moment_identity_quadrature": "PASS",
+    "d8_first_moment_identity_quadrature": "PASS",
+    "d4_even_closed_form_vs_direct_quadrature": "PASS",
+    "d6_even_closed_form_vs_direct_quadrature": "PASS",
+    "d8_even_closed_form_vs_direct_quadrature": "PASS",
+    "d4_even_endpoint_identity": "PASS",
+    "d6_even_endpoint_identity": "PASS",
+    "d8_even_endpoint_identity": "PASS",
+    "d3_falsifier_endpoint_and_mass": {
+      "printed_limit": "sqrt(3)*(1 - pi)",
+      "printed_mass": "3 - 2*pi",
+      "status": "PASS"
+    },
+    "kappa_sign_ranges": {
+      "above_2_to_12": "PASS",
+      "below_13_to_40": "PASS",
+      "even_tail_bound_to_60": "PASS",
+      "kappa_11": "64*pi^5/10395",
+      "kappa_12": "pi^6/720",
+      "kappa_13": "128*pi^6/135135",
+      "kappa_14": "pi^7/5040"
+    },
+    "printed_sum_constant_coefficient_obstruction_m1_to_12": "PASS"
+  },
+  "status": "PASS"
+}

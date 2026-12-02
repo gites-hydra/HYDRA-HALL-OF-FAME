@@ -1,0 +1,81 @@
+{
+  "reviewer": {
+    "role": "ROLE16 manuscript reviewer",
+    "display": "Amazon ERGO 1.0",
+    "harness": "DeepSeek Harness",
+    "declared_model_id": "global.amazon.ergo-1.0",
+    "build_and_deployment_route": "Unattested"
+  },
+  "adoption": "ADOPTED_WITH_QUALIFICATIONS",
+  "review_verdict": "READY_FOR_OWNER_PUBLICATION_DECISION_WITH_QUALIFICATIONS",
+  "mathematical_blockers": 0,
+  "reviewed_r1": {
+    "pdf_sha256": "c05e6e8593dfc83c3e8141b8a56f0a52c0b3723df927354f8ccb3599b4425e32",
+    "latex_sha256": "ce2243f626bb4b31ea8544c1ac0e5c1fb2192147fcbd55c2acff84ae5998df60",
+    "zip_sha256": "6d9b3e118434345f783fc70457e55a07b0a1fee4ac7a06737950775acc30d54a",
+    "review_manifest_sha256": "88cde1dc4c363f60787cb38a20986dd873385e3863bf251acdd65ba4b4426998"
+  },
+  "r2_derivative": {
+    "pdf_sha256": "ebfdcf750132495c53ecd8ab7cbbbb9a926c7ee8bd1b94e4c286d1972955a939",
+    "latex_sha256": "d6870d471bcc3a69f4554669862477f40d2deb0f1f91eddea0f1ef7507431734",
+    "scientific_body_sha256": "37e9d0907d3d97a306b838f4e497f618660c743919f5745d2e0eead02fc19dac",
+    "changes": "D-R16-001 navigation repair, review disclosure and publication metadata"
+  },
+  "independence": "Fresh context and reader-first order reported. Claim-visible HO exposure. Reader-first seal bytes verified; chronology not independently attested.",
+  "methods": [
+    "Read five proofs and their statements",
+    "Positioned PDF spans, fraction rules, and formulas in two 2020 editions",
+    "Independent finite exact and quadrature controls",
+    "Two isolated matches to sealed replay output"
+  ],
+  "limits": [
+    "Review applied to exact R1 only",
+    "The reviewer could rasterize pages but lacked image input for visual inspection",
+    "No formal proof kernel or independent human mathematical review",
+    "Springer 2022 text outside scope; erratum and priority unresolved"
+  ],
+  "claims": [
+    {
+      "id": "T1-CHORD-REPRESENTATION",
+      "role16_status": "VERIFIED",
+      "scope": "Ordered-pair/Stiefel disintegration, single-arc origin measure, survival differentiation, and independent Haar/Fubini first moment; empty/singleton sections; d>=3 only.",
+      "limits": "Analytic proof, not formal kernel; no d=2 extension"
+    },
+    {
+      "id": "T2-BOUNDARY-AREA-FORM",
+      "role16_status": "VERIFIED",
+      "scope": "Substitution of q=B/omega_{d-1} into the layer-cake identity; cited Crofton domain.",
+      "limits": "General nonsmooth K relies on the cited integral geometry; the null-boundary-only-incidence condition is explicit"
+    },
+    {
+      "id": "T3-CORRECTED-CAP-DENSITY",
+      "role16_status": "VERIFIED",
+      "scope": "Projection square Beta(1,(d-2)/2), continuous threshold, unconditional versus conditional tails, substitution into T1.",
+      "limits": "Cap projection argument independent of the general-K Crofton qualification"
+    },
+    {
+      "id": "T4-PRINTED-COEFFICIENT-FAILURE",
+      "role16_status": "VERIFIED",
+      "scope": "U(0)=0, U(2r)=1, positivity of U and int gU; sign of kappa_{d-1}-1 using recurrence and exact kappa values.",
+      "limits": "Negativity is not claimed for d>=14"
+    },
+    {
+      "id": "T5-EVEN-DIMENSIONAL-SUM",
+      "role16_status": "VERIFIED",
+      "scope": "Binomial expansion, J_n recurrence and induction; direct differentiation and quadrature for d=4,6,8; general-m proof.",
+      "limits": "Finite regressions are not the proof; no d=2 theorem"
+    },
+    {
+      "id": "SOURCE-NORMALIZATION-DEFECT",
+      "role16_status": "VERIFIED",
+      "scope": "Version-specific source text plus positioned fraction-rule geometry in both sources.",
+      "limits": "Springer VOR unverified and excluded"
+    },
+    {
+      "id": "SOURCE-EVEN-SUM-DEFECT",
+      "role16_status": "VERIFIED",
+      "scope": "Direct source display comparison and polynomial constant-coefficient obstruction independent of the inherited prefactor.",
+      "limits": "arXiv v1 and Russian POMI 495 only."
+    }
+  ]
+}

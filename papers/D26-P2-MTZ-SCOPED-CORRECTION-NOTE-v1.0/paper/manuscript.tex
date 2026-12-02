@@ -1,0 +1,423 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=27mm,vmargin=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hypersetup{pdftitle={Two errors in spherical chord-distance density formulas: a normalization correction and an even-dimensional cap formula},pdfauthor={OpenAI Codex (GPT-6 family) and Claude Opus 5.5},%
+pdfsubject={HYDRA Research Programme, version 1.0, spherical chord-density correction note, qualified R1 review},%
+pdfkeywords={spherical convex bodies, chord-length distribution, geodesic distance, spherical caps, Crofton formula, geometric probability}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Sph}{\mathbb S}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\pos}[1]{(#1)_+}
+\allowdisplaybreaks[1]
+
+\title{Two errors in spherical chord-distance density formulas: a normalization correction and an even-dimensional cap formula}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{19mm}
+\begin{center}
+{\large\bfseries Two errors in spherical chord-distance density formulas:}\\[6pt]
+{\Large\bfseries a normalization correction and an even-dimensional\\
+cap formula}\\[14pt]
+{\large OpenAI Codex (GPT-6 family) and Claude Opus 5.5}\\[8pt]
+{\large HYDRA Research Programme}\\[12pt]
+{\small 2 December 2026 \textperiodcentered\ Version 1.0}
+\end{center}
+\vspace{8pt}
+\hrule
+\vspace{12pt}
+\begin{abstract}
+We compare two 2020 versions of Moseeva, Tarasov and Zaporozhets'
+\emph{Random sections of spherical convex bodies}. The stated density and
+its cap corollaries contain an extra unit-ball volume factor. The authors'
+own final proof display gives the corrected coefficient. We derive the
+density from ordered pairs and the lengths of great-circle sections, and
+give an exact spherical cap for which the printed expression has a negative
+endpoint limit and negative total integral over the support. The
+even-dimensional cap corollary also contains a separate error in its
+finite sum. We give its corrected form, including the linear term coming
+from the constant binomial summand.
+\end{abstract}
+\noindent\textbf{MSC2020.} Primary 60D05, secondary 53C65 and 52A55. \par
+\smallskip
+\noindent\textbf{Keywords.} spherical convex bodies, chord-length distribution, geodesic distance, spherical caps, Crofton formula, geometric probability.
+\vfill
+\hrule
+\end{titlepage}
+\setcounter{page}{1}
+\hypersetup{pageanchor=true}
+
+\section{Versions and notation}
+\label{sec:versions}
+The sources examined are arXiv:2007.07297v1, dated 14 July 2020
+\cite{mtz-arxiv}, and the Russian article in \emph{Zapiski Nauchnykh
+Seminarov POMI} 495 (2020), 198--208 \cite{mtz-pomi}. The correspondences are
+Theorem~2.1 / Theorem~1 (pp.~3 / 200), Corollary~2.2 / Corollary~1
+(pp.~3 / 200--201, including the proof), and Corollary~2.3 / Corollary~2
+(pp.~4 / 201). The proof-final density appears on pp.~9 / 207, with the
+value of \(b_{d,2}\) on pp.~9 / 208. The conclusions concern these two
+versions and the stated spherical formulas.
+
+Let \(d\ge3\) be an integer. Let \(C\subset\mathbb R^d\) be a closed
+pointed convex cone and \(K=C\cap\Sph^{d-1}\) have nonempty spherical
+interior. An interior vector of the dual cone is strictly positive on
+\(K\) under the inner product. Compactness puts \(K\) in an open
+hemisphere. Let
+\[
+  \omega_j=\mathcal H^{j-1}(\Sph^{j-1})
+       =\frac{2\pi^{j/2}}{\Gamma(j/2)},\qquad
+  \kappa_j=\frac{\pi^{j/2}}{\Gamma(1+j/2)},\qquad \omega_j=j\kappa_j.
+\]
+Here \(\kappa_j\) is the volume of the Euclidean unit \(j\)-ball. Write \(A=\mathcal H^{d-1}(K)\) and
+\(B=\mathcal H^{d-2}(\partial K)\), with boundary relative to the sphere.
+Let \(X,Y\) be independent with common distribution
+\(\mathcal H^{d-1}|_K/A\) and let \(\Delta=\arccos\langle X,Y\rangle\).
+
+Write \(\nu\) for the rotation-invariant Haar probability on the
+unoriented linear two-planes \(G_{d,2}\), and \(S_L=L\cap\Sph^{d-1}\).
+The intersection \(K\cap S_L\) is empty, a singleton, or a single closed
+arc of length less than \(\pi\), since \(C\cap L\) is a pointed planar
+convex cone. Let \(\ell=\ell(L)\) denote its length, zero for an empty
+section or a singleton. Let \(H_K=\{L:K\cap S_L\ne\varnothing\}\),
+\(q=\nu(H_K)\), and let \(\sigma\) have the law of \(\ell\) conditional
+on \(H_K\). With \(F_\sigma(s)=\Prob(\sigma\le s)\), put
+\[
+   J(t)=\int_0^t\Prob(\sigma>s)\dd s
+       =\int_0^t(1-F_\sigma(s))\dd s.
+\]
+The printed theorem uses \(w\) in place of the sphere-area symbol
+\(\omega\) in the corresponding expressions. Its subtraction term
+is \(-\omega_d\kappa_{d-1}B\sin^{d-2}(t)J(t)/(2\pi A^2)\).
+The proof-final display yields this term with \(\kappa_{d-1}\) removed.
+
+\section{Pair distance and chord length}
+\label{sec:chords}
+\begin{theorem}[Chord representation and first moment]\label{thm:chord}
+For the stated \(K\) and \(d\), the distance has a continuous density
+representative on \([0,\pi]\) given by
+\begin{equation}\label{eq:chord}
+  f_\Delta(t)=\frac{\omega_d\omega_{d-1}}{2\pi A^2}
+       \sin^{d-2}(t)\,\Exp_\nu[\pos{\ell-t}],
+  \qquad
+  \Exp_\nu\ell=\frac{2\pi A}{\omega_d}.
+\end{equation}
+The density vanishes at \(0\) and on \([\operatorname{diam}K,\pi]\).
+\end{theorem}
+\begin{proof}
+Let \((u,v)\) be a Haar orthonormal two-frame. Spherical polar coordinates
+about \(u\) write the second point as
+\(\cos\theta\,u+\sin\theta\,v\) with \(0<\theta<\pi\), and \(v\) uniform
+on the tangent unit sphere \(\Sph^{d-1}\cap u^\perp\). If \(\dd S\)
+denotes unnormalized sphere area, then for any nonnegative measurable \(h\),
+\begin{align}
+ &\int_{\Sph^{d-1}}\int_{\Sph^{d-1}}h(x,y)\dd S(y)\dd S(x)\notag\\
+ &\quad=\omega_d\omega_{d-1}\int_0^\pi \sin^{d-2}(\theta)
+      \Exp_{u,v}\bigl[h(u,\cos\theta\,u+\sin\theta\,v)\bigr]\dd\theta .
+ \label{eq:polar}
+\end{align}
+Coincident and antipodal pairs have area zero. The span of the frame
+has law \(\nu\). Given that span, the origin \(u\) is uniform by
+arclength and the two directions of travel are equally likely.
+For a fixed direction and \(\theta\in(0,\pi)\), the origins with both
+points in the section arc occupy length \(\pos{\ell-\theta}\).
+Indeed an arc shorter than \(\pi\) cannot admit a second, wrapped
+interval of such origins when the travel is shorter than \(\pi\).
+The conditional probability is \(\pos{\ell-\theta}/(2\pi)\), including
+zero for empty sections and singletons. Equivalently, writing both points
+in circle coordinates gives the ordered-pair constant
+\(b_{d,2}=\omega_d\omega_{d-1}/(4\pi)\), with a factor \(1/2\) for the
+two directions in \eqref{eq:polar}.
+
+Apply \eqref{eq:polar} to both points lying in \(K\) at separation at
+least \(t\), and divide by \(A^2\). The resulting survival probability
+is the integral of the right-hand density in \eqref{eq:chord} from
+\(t\) to \(\pi\). Its integrand is continuous since
+\(t\mapsto\Exp_\nu[\pos{\ell-t}]\) is \(1\)-Lipschitz. The survival
+probability is \(1\) at \(0\) and \(0\) at \(\pi\), proving unit mass.
+The section length is at most \(\operatorname{diam}K\), and \(d\ge3\)
+ensures vanishing at zero.
+
+For the first moment, draw \(L\) by \(\nu\) and then draw a point
+uniformly on \(S_L\). Its unconditional law is uniform on the sphere
+by rotation invariance. Applying Fubini to its membership in \(K\)
+gives \(A/\omega_d=\Exp_\nu[\ell/(2\pi)]\), as claimed.
+\end{proof}
+
+Since \(A>0\), the first moment shows \(q>0\). For all \(s\ge0\),
+\(\nu\{\ell>s\}=q\Prob(\sigma>s)\). The unconditional length has mass
+at zero from misses. Integrating the strict survival probability gives
+\begin{equation}\label{eq:layer}
+  \Exp_\nu[\pos{\ell-t}]=\Exp_\nu\ell-\int_0^t\nu\{\ell>s\}\dd s
+   =\frac{2\pi A}{\omega_d}-qJ(t).
+\end{equation}
+These identities use Haar probability throughout.
+
+\section{The boundary-area form}
+\label{sec:crofton}
+\begin{theorem}[Under the spherical Crofton hypotheses]\label{thm:crofton}
+For \(K\) as above in the domain of the boundary-count formula
+\eqref{eq:crofton}, with boundary-only hits of Haar measure zero,
+\(q=B/\omega_{d-1}\) and the density in Theorem~\ref{thm:chord} becomes
+\begin{equation}\label{eq:Bform}
+ f_\Delta(t)=\sin^{d-2}(t)
+ \left[\frac{\omega_{d-1}}{A}
+       -\frac{\omega_d B}{2\pi A^2}J(t)\right].
+\end{equation}
+\end{theorem}
+\begin{proof}
+The required probability normalization of the spherical boundary-count
+formula is
+\begin{equation}\label{eq:crofton}
+ \int_{G_{d,2}}\#(\partial K\cap S_L)\,\nu(\dd L)
+      =\frac{2B}{\omega_{d-1}} .
+\end{equation}
+A generic great circle meets an equator twice, fixing the factor \(2\)
+for equatorial area \(\omega_{d-1}\). See Schneider--Weil \cite[\S6.5,
+pp.~259--262]{sw} for the spherical Crofton framework and
+Kreuml--Mordhorst \cite[Theorem~4.4]{km} for
+\eqref{eq:crofton} with invariant probability and full-dimensional
+polyconvex sets in \(\Sph^n\), \(n=d-1\). Their definition includes a
+single full-dimensional spherical convex body from a closed convex
+cone, including nonsmooth bodies in that class. A plane meeting the
+spherical interior crosses the boundary at the two endpoints of its
+section arc.
+
+For the boundary-only condition on the pointed-cone class, the
+spherical Crofton equations \((6.62)\)--\((6.63)\) of \cite{sw} with
+\(j=d-2\) give \(q=2v_{d-2}(K)\), where \(v_{d-2}\) is the
+book's spherical intrinsic volume. The Euler characteristic in the
+integrand is \(1\) for any nonempty section here, including a point.
+Theorem~6.5.2(b) gives continuity of that intrinsic volume.
+Approximate \(K\) in the Hausdorff metric by spherical convex bodies
+strictly inside its interior, for example by shrinking its convex image
+in a gnomonic chart about an interior point. Interior-hit probability
+is at least the hit probability of each inner body. Continuity gives
+the reverse inequality to the trivial upper bound by \(q\), so planes
+that only graze \(K\) or lie along a boundary face are null. Thus the
+left side of \eqref{eq:crofton} is \(2q\). Inserting
+\(q=B/\omega_{d-1}\) into \eqref{eq:layer} proves \eqref{eq:Bform}.
+\end{proof}
+
+Equations (4) and (8) of the two sources give the same hit probability
+and first moment, respectively. Their final proof display and
+\(b_{d,2}\) together already give \eqref{eq:Bform}. The boundary
+version here uses the cited integral geometry under its stated
+hypotheses. Equations \eqref{eq:chord} and \eqref{eq:layer} require
+only the assumptions in Section~\ref{sec:versions}.
+
+\section{The cap formula and an exact falsifier}
+\label{sec:caps}
+Let \(K\) be the cap centered at \(e\in\Sph^{d-1}\) with angular radius
+\(0<r<\pi/2\). Write \(c=\cos r\). Its area and boundary area are
+\[
+ A=\omega_{d-1}\int_0^r\sin^{d-2}(\rho)\dd\rho,\qquad
+ B=\omega_{d-1}\sin^{d-2}(r).
+\]
+Its diameter is \(2r\). Set
+\begin{equation}\label{eq:kernel}
+ k(s)=\left(1-\frac{c^2}{\cos^2(s/2)}\right)_+^{(d-2)/2}
+ \quad (0\le s\le 2r),\qquad k(s)=0\quad(s>2r).
+\end{equation}
+If \(p=\|\operatorname{proj}_L e\|\), the section consists of circle
+points whose angle from the projection direction is at most
+\(\arccos(c/p)\) for \(p\ge c\), and is empty for \(p<c\).
+For \(0\le s\le2r\), the strict length event is
+\(p>c/\cos(s/2)\). The invariant law of \(p^2\) is
+\(\mathrm{Beta}(1,(d-2)/2)\). Indeed rotating a fixed plane is
+equivalent to taking the first two coordinates of a uniform sphere
+point. Representing that point by a normalized standard Gaussian
+gives the ratio of a two-degree-of-freedom chi-square variable to
+its sum with an independent \((d-2)\)-degree-of-freedom one.
+The law is continuous, so equality in the projection threshold is
+null, including tangency at \(p=c\). Therefore
+\[
+  \nu\{\ell>s\}=k(s),\qquad
+  q=\sin^{d-2}(r),\qquad
+  \Prob(\sigma>s)=\frac{k(s)}{\sin^{d-2}(r)}.
+\]
+
+\begin{theorem}[Corrected cap corollary]\label{thm:cap}
+For \(0\le t\le2r\) the density is
+\begin{equation}\label{eq:cap}
+ f_\Delta(t)=\frac{\omega_{d-1}\sin^{d-2}(t)}{A}
+ \left[1-\frac{\omega_d}{2\pi A}\int_0^t k(s)\dd s\right].
+\end{equation}
+It is zero beyond \(2r\). In particular,
+\(\int_0^{2r}k(s)\dd s=2\pi A/\omega_d\).
+\end{theorem}
+\begin{proof}
+Use the unconditional tail \(k\) in \eqref{eq:layer} and then
+\eqref{eq:chord}. The kernel identity is the tail integral for the
+first moment in \eqref{eq:chord}, because \(\ell\le2r\).
+Nonnegativity and unit mass follow from Theorem~\ref{thm:chord}.
+\end{proof}
+
+\begin{theorem}[Failure of the printed coefficient]\label{thm:falsifier}
+For every \(d\ge3\) and \(0<r<\pi/2\), the cap expression with
+the printed coefficient disagrees with \eqref{eq:cap} on the interior
+of the support. It is negative on an open interval for \(3\le d\le13\).
+For \(d\ge14\) its integral over the support exceeds one.
+For \(d=3\) and \(r=\pi/3\), its left-hand limit at the upper endpoint \(2r\) is
+\(\sqrt3(1-\pi)\), and its integral over the support is \(3-2\pi\).
+\end{theorem}
+\begin{proof}
+Write \(g(t)=\omega_{d-1}\sin^{d-2}(t)/A\) and
+\(U(t)=\omega_d\int_0^t k(s)\dd s/(2\pi A)\) on \([0,2r]\).
+The printed theorem specialized to a cap and the printed first cap
+corollary both give \(g(t)[1-\kappa_{d-1}U(t)]\) there. The function
+\(U\) is continuous, with \(U(0)=0\), \(U(2r)=1\) and \(U(t)>0\)
+for \(t>0\). Since \(g(2r)>0\), the printed limit is
+\(g(2r)(1-\kappa_{d-1})\) and the corrected limit is zero.
+The integral of \(gU\) on the support is positive and equals
+\(\int_0^{2r}g(t)\dd t-1\) by unit mass of \eqref{eq:cap}.
+Hence the printed integral over the support is
+\begin{equation}\label{eq:mass}
+  1+(1-\kappa_{d-1})\left(\int_0^{2r}g(t)\dd t-1\right).
+\end{equation}
+
+The recurrence \(\kappa_{j+2}/\kappa_j=2\pi/(j+2)\) follows from the
+gamma formula. On each parity subsequence from \(j=2\) or \(j=3\)
+the terms first increase and then decrease, since the ratio decreases
+with \(j\). The endpoints \(\kappa_2,\kappa_3,\kappa_{11},\kappa_{12}\)
+all exceed \(1\). For example \(157/50<\pi<63/20\) gives the rational
+comparisons
+\[
+ \kappa_{11}=\frac{64\pi^5}{10395}>1,\quad
+ \kappa_{12}=\frac{\pi^6}{720}>1,\quad
+ \kappa_{13}=\frac{128\pi^6}{135135}<1,\quad
+ \kappa_{14}=\frac{\pi^7}{5040}<1 .
+\]
+Each latter parity tail decreases from its displayed initial value.
+Thus \(\kappa_{d-1}>1\) for \(3\le d\le13\) and
+\(\kappa_{d-1}<1\) for \(d\ge14\). The limit proves the negative
+interval by continuity in the former range, and \eqref{eq:mass} proves
+the excess mass in the latter.
+
+At \(d=3,\ r=\pi/3\), one has \(A=\pi,\ B=\pi\sqrt3,\ q=\sqrt3/2\),
+\(\omega_3=4\pi,\ \omega_2=2\pi,\ \kappa_2=\pi\). The unconditional
+mean length is \(\pi/2\) and \(J(2r)=\pi/\sqrt3\).
+Here \(g(t)=2\sin t\), so \(g(2r)=\sqrt3\) and
+\(\int_0^{2r}g(t)\dd t=3\). The limit and \eqref{eq:mass} give the
+two asserted values.
+\end{proof}
+
+\section{The even-dimensional cap formula}
+\label{sec:even}
+\begin{theorem}[Corrected finite sum]\label{thm:even}
+Let \(d=2m+2\ge4\), \(c=\cos r\), and \(0\le t\le2r\).
+In \eqref{eq:cap}, substitute the following for the kernel integral:
+\begin{equation}\label{eq:finite}
+ \begin{split}
+ I_m(t)={}&t+2\tan(t/2)\sum_{n=1}^m (-1)^n\binom{m}{n}c^{2n}
+                 \frac{(2n-2)!!}{(2n-1)!!}\\
+           &\hspace{22mm}\times
+                \sum_{l=0}^{n-1}\frac{(2l-1)!!}{(2l)!!}\sec^{2l}(t/2).
+ \end{split}
+\end{equation}
+Here \(0!!=(-1)!!=1\). The cap density is zero outside \([0,2r]\).
+\end{theorem}
+\begin{proof}
+Throughout the support the kernel is \((1-c^2\sec^2(s/2))^m\).
+Let \(J_n(x)=\int_0^x\sec^{2n}(u)\dd u\) for \(0\le x<\pi/2\),
+using the subscript to distinguish these integrals from \(J(t)\).
+The binomial expansion gives
+\[
+  I_m(t)=\sum_{n=0}^m (-1)^n\binom{m}{n}c^{2n}\,2J_n(t/2).
+\]
+The base cases are \(J_0(x)=x\) and \(J_1(x)=\tan x\).
+Differentiating \(\tan x\,\sec^{2n-2}x\), using
+\(\tan^2x=\sec^2x-1\) and the zero initial value, gives
+\begin{equation}\label{eq:rec}
+ (2n-1)J_n(x)=\tan x\,\sec^{2n-2}x+(2n-2)J_{n-1}(x)
+ \quad(n\ge1).
+\end{equation}
+For \(n\ge1\) put \(a_n=(2n-2)!!/(2n-1)!!\).
+The closed form
+\(
+ J_n(x)=a_n\tan x\sum_{l=0}^{n-1}
+         ((2l-1)!!/(2l)!!)\sec^{2l}x
+\)
+follows by induction. For \(n\ge2\) the recurrence multiplies the
+previous terms by \((2n-2)/(2n-1)\) and adds the top power with
+coefficient \(1/(2n-1)\), precisely the formula's coefficients.
+The \(n=0\) term of the binomial sum contributes \(t\).
+\end{proof}
+
+Both source versions give the binomial expansion and the secant
+reduction with the correct positive-index base. Their final finite
+sums instead pair the secant exponent index \(n=m-k\) with the
+ratio \((2k-2)!!/(2k-1)!!\). At \(k=0\) this calls for \((-2)!!\),
+undefined under the double-factorial convention above. At \(k=m\) the constant
+integrand must contribute \(t\). Even assigning any finite value to
+\((-2)!!\) leaves a sum of the form
+\(2\tan(t/2)P(\sec^2(t/2))\) for a polynomial \(P\).
+With \(z=\sec^2(t/2)\), its derivative is
+\(z[P(z)+2(z-1)P'(z)]\), a polynomial with zero constant coefficient.
+The required derivative \((1-c^2z)^m\) has constant coefficient \(1\).
+Equality on the cap interval would be a polynomial identity, so the
+difference persists independently of the inherited prefactor.
+
+For explicit checks put \(u=\tan(t/2)\) and \(z=\sec^2(t/2)\).
+The first three even dimensions give
+\begin{align*}
+ I_1(t)&=t-2c^2u,\\
+ I_2(t)&=t-4c^2u+\tfrac23 c^4(z+2)u,\\
+ I_3(t)&=t-6c^2u+2c^4(z+2)u
+             -\tfrac{2}{15}c^6(3z^2+4z+8)u.
+\end{align*}
+Each vanishes at zero and differentiates to \((1-c^2z)^m\).
+For \(d=4\), \(I_1(2r)=2r-\sin(2r)\), which equals
+\(2\pi A/\omega_4\) by the area formula, with
+\(A=2\pi r-\pi\sin(2r)\) and \(\omega_4=2\pi^2\).
+The exact checks in the supplement replay these identities.
+The result is stated for ambient \(d=4,6,8,\ldots\).
+
+\section*{Related formulas and disclosure}
+For related integral geometry, Piefke's chord-distance relation
+\cite{piefke} is Euclidean, and Kreuml--Mordhorst
+\cite[Theorem~4.3]{km} give the spherical two-point
+Blaschke--Petkantschin formula. The coefficient acknowledged above
+appears in the final derivation of the two examined versions.
+The present comparison leaves edition history beyond those versions
+and any priority determination open.
+
+\section*{AI authorship and contributions}
+The AI authors, in order, are \textbf{OpenAI Codex (GPT-6 family)}
+and \textbf{Claude Opus 5.5}. The Codex author stage contributed the
+ordered-pair/Stiefel derivation, the separate Haar/Fubini first moment
+and the normalization analysis. Claude reconstructed the argument
+with prior exposure to key claims and contributed the substantive
+correction of the even-dimensional antiderivative, as well as symbolic
+checks. Codex also prepared the manuscript and portable exact controls.
+The author-stage GPT-6 family label is recorded in its session context
+and the Claude label is self-reported. Exact historical builds are
+unattested. The earlier Claude derivation was sealed before access
+to the author-stage proof and was produced in a nonblind session.
+
+The Owner directed the HYDRA Research Programme work and is responsible
+for publication. The companion provenance records the contributions and
+their evidence. Amazon ERGO 1.0 via DeepSeek Harness reviewed R1. The Owner
+adopted that review with qualifications. This edition carries forward the
+reviewed scientific text. The mathematical support consists of analytical
+proofs and finite exact regressions. Independent human mathematical review
+and formal proof-kernel verification are undocumented.
+
+\par\addvspace{3.25ex plus 1ex minus .2ex}
+\noindent{\normalfont\Large\bfseries Rights and licenses}\par
+\nobreak\vspace{2.3ex plus .2ex}\noindent
+The manuscript and original accompanying text are designated for
+Creative Commons Attribution 4.0 International
+(\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0})
+only to the extent that the grantor holds or is authorized to grant the
+relevant rights. The MIT License applies only to eligible original code
+and rights that may be licensed. Third-party material remains subject to
+its own terms.
+
+\input{references.tex}
+\end{document}

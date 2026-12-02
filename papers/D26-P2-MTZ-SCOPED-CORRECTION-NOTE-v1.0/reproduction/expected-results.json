@@ -1,0 +1,95 @@
+{
+  "ball_volume_thresholds": {
+    "lower_bound_gt_one": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "subsequent_same_parity_ratios_lt_one": true,
+    "upper_bound_lt_one": [
+      13,
+      14
+    ]
+  },
+  "cap_witnesses": {
+    "d3_r_pi_over_3": {
+      "area": "pi",
+      "boundary": "sqrt(3)*pi",
+      "conditional_mean": "sqrt(3)*pi/3",
+      "corrected_endpoint": "0",
+      "hit_probability": "sqrt(3)/2",
+      "printed_left_endpoint_limit": "sqrt(3)*(1 - pi)",
+      "printed_support_integral": "3 - 2*pi",
+      "unconditional_mean": "pi/2"
+    },
+    "d4_kernel_integral_at_2r_matches_first_moment": true
+  },
+  "even_cap_integrals_d4_d6_d8": {
+    "4": {
+      "derivative": true,
+      "initial_value": true,
+      "printed_derivative_constant": "0",
+      "required_derivative_constant": "1"
+    },
+    "6": {
+      "derivative": true,
+      "initial_value": true,
+      "printed_derivative_constant": "0",
+      "required_derivative_constant": "1"
+    },
+    "8": {
+      "derivative": true,
+      "initial_value": true,
+      "printed_derivative_constant": "0",
+      "required_derivative_constant": "1"
+    }
+  },
+  "scope": "exact regressions accompanying the analytical proofs",
+  "secant_reduction_n0_to_8": {
+    "0": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "1": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "2": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "3": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "4": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "5": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "6": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "7": {
+      "derivative": true,
+      "initial_value": true
+    },
+    "8": {
+      "derivative": true,
+      "initial_value": true
+    }
+  },
+  "status": "PASS"
+}

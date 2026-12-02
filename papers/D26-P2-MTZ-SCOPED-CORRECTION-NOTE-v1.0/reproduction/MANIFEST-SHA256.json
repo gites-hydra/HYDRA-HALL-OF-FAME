@@ -1,0 +1,31 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "Relative to reproduction/, excluding this manifest",
+  "files": [
+    {
+      "file": "exact_checks.py",
+      "bytes": 5087,
+      "sha256": "4434c53b8fad1ae1bce40368ad5702d9eab0c18c37fad9fcd9ce02894cf3069b"
+    },
+    {
+      "file": "expected-results.json",
+      "bytes": 2071,
+      "sha256": "4bae1890f2865f412d00eb1e45d68bcd9f946251b12e9bbe1e4913e775ad1267"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2801,
+      "sha256": "8ce9e110675b60bd51f84949995d7c7daf54e20e89bdfae96388e52533f10a9d"
+    },
+    {
+      "file": "REPLAY-EVIDENCE.json",
+      "bytes": 899,
+      "sha256": "20b8e405c61782ca93d71ffed9f035453495a5e1be00bcd834a68dbd2bcfbc1e"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 29,
+      "sha256": "236d2fdb5851d99e1190b5318fdf5d7d1fff502de51ddc2019108147da8ae223"
+    }
+  ]
+}

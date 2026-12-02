@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "environment": {
+    "platform": "native Windows",
+    "python": "3.12.7",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "isolated": true,
+    "venv": true,
+    "dependency_source": "Locally installed exact versions copied to fresh venv. No dependency fetch."
+  },
+  "command": "python -I -B exact_checks.py",
+  "runs": [
+    {
+      "run": 1,
+      "seconds": 6.117,
+      "stdout_sha256": "4bae1890f2865f412d00eb1e45d68bcd9f946251b12e9bbe1e4913e775ad1267",
+      "exact_expected_bytes_match": true
+    },
+    {
+      "run": 2,
+      "seconds": 3.072,
+      "stdout_sha256": "4bae1890f2865f412d00eb1e45d68bcd9f946251b12e9bbe1e4913e775ad1267",
+      "exact_expected_bytes_match": true
+    }
+  ],
+  "overall_seconds": 10.424,
+  "script_sha256": "4434c53b8fad1ae1bce40368ad5702d9eab0c18c37fad9fcd9ce02894cf3069b",
+  "scope": "Replay of existing finite exact regressions"
+}

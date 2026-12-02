@@ -1,0 +1,138 @@
+{
+  "status": "READY_FOR_FINAL_EXACT_FILE_RELEASE_AUTHORIZATION",
+  "publication": "HOLD",
+  "version": "v1.0",
+  "archive": {
+    "file": "PUBLIC-PACKAGE-CANDIDATE.zip",
+    "bytes": 252862,
+    "sha256": "27f8398663c396e33df749d632d93f737adbf0ffc62e5f3a1ca0698f228ac871"
+  },
+  "member_count": 23,
+  "pdf": {
+    "file": "paper/manuscript.pdf",
+    "bytes": 246281,
+    "sha256": "e4dc643030530a7ed90b343e4f5af33f395db73617cb5bc2400c2796a3c6b242"
+  },
+  "content_checksums": {
+    "file": "SHA256SUMS.txt",
+    "bytes": 2040,
+    "sha256": "423fc08cb075d95830e993aeb66568a91218efdb5c1e3ff4873462cf64e72208"
+  },
+  "members": [
+    {
+      "file": "AUTHORSHIP-AND-AI-DISCLOSURE.md",
+      "bytes": 1424,
+      "sha256": "c6fe7eeca86e85157576cb676b533c37835a5889f79b3172dc17645862f427ab"
+    },
+    {
+      "file": "CHANGELOG.md",
+      "bytes": 1422,
+      "sha256": "feadff79c804cbfdf261551ecf8e7e225fd7ee05bcd4b1698ceadf5318cc7308"
+    },
+    {
+      "file": "evidence/AI-PROVENANCE-AND-HISTORY.md",
+      "bytes": 5845,
+      "sha256": "5fff67cef5083e3526a1bed4948ee7c2ba611d9e5fc4e86fbf7a74a67f0b3f19"
+    },
+    {
+      "file": "evidence/ROLE16-FINITE-CHECKS-SUMMARY.json",
+      "bytes": 1654,
+      "sha256": "65b420c31a10cb2ba9d536e972588f985c7d3462d36b9017bc9559bb62fc4b6b"
+    },
+    {
+      "file": "evidence/ROLE16-REVIEW-RECORD.json",
+      "bytes": 3958,
+      "sha256": "d15d0cf60da87e2dd261b4819bebe7cc991f86affca12119a1e67b8de6047131"
+    },
+    {
+      "file": "evidence/ROLE16-REVIEW-SUMMARY.md",
+      "bytes": 2431,
+      "sha256": "7f5dd285b7c53fb05033d972ccd178d98387aa285872887a5f19d43a2ac95d4a"
+    },
+    {
+      "file": "evidence/SCOPE-AND-QUALIFICATIONS.md",
+      "bytes": 1600,
+      "sha256": "ae069705e8b55583594d24a8803ce9cfb3d782120f0a302f4162f85f54d6bb2b"
+    },
+    {
+      "file": "LICENSE-CC-BY-4.0.md",
+      "bytes": 1415,
+      "sha256": "dfe3814c5820cca41792ebd715460f0ff3fe8468484b01f8163491cd09af5077"
+    },
+    {
+      "file": "LICENSE-MIT.md",
+      "bytes": 1148,
+      "sha256": "708b6c8f4e366f13afb64269dfaa5feefa03779c572f8c49a8c880d8a6862bbd"
+    },
+    {
+      "file": "LICENSES.md",
+      "bytes": 1174,
+      "sha256": "bc0aee8a540a72bf88f67972f8052a39b78e33e2b7f785b56804f9c5e8d85f9c"
+    },
+    {
+      "file": "paper/manuscript.pdf",
+      "bytes": 246281,
+      "sha256": "e4dc643030530a7ed90b343e4f5af33f395db73617cb5bc2400c2796a3c6b242"
+    },
+    {
+      "file": "paper/manuscript.tex",
+      "bytes": 20033,
+      "sha256": "7a618352371cb7ea5a2634b10dc9e29e415d89a3a2133a59a50ccdfd81e03005"
+    },
+    {
+      "file": "paper/references.tex",
+      "bytes": 1332,
+      "sha256": "ccc7c28b0363f8f66522f13a62da41054004da9f8407d651ebfea5074df7117a"
+    },
+    {
+      "file": "PUBLICATION-METADATA.json",
+      "bytes": 4450,
+      "sha256": "62e57de7be455aa4a13cf0913fa7740c34a7e8722766cae5f1e93fbfdc7004e6"
+    },
+    {
+      "file": "PUBLICATION-METADATA.md",
+      "bytes": 4302,
+      "sha256": "91c1bea5fe438cfcd1b10a2561635df50891db9a497ec93313bbd3d5749cca3d"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5045,
+      "sha256": "3368c1b9a7a9c185c74bd4ee60197c87cd5cff542a815b30abfe9dcc391f5e3c"
+    },
+    {
+      "file": "reproduction/exact_checks.py",
+      "bytes": 5087,
+      "sha256": "4434c53b8fad1ae1bce40368ad5702d9eab0c18c37fad9fcd9ce02894cf3069b"
+    },
+    {
+      "file": "reproduction/expected-results.json",
+      "bytes": 2071,
+      "sha256": "4bae1890f2865f412d00eb1e45d68bcd9f946251b12e9bbe1e4913e775ad1267"
+    },
+    {
+      "file": "reproduction/MANIFEST-SHA256.json",
+      "bytes": 864,
+      "sha256": "06e8b45fb67889aadb4dcd259dd3359e5c87df52a44f5506096ac18f813277e1"
+    },
+    {
+      "file": "reproduction/README.md",
+      "bytes": 2801,
+      "sha256": "8ce9e110675b60bd51f84949995d7c7daf54e20e89bdfae96388e52533f10a9d"
+    },
+    {
+      "file": "reproduction/REPLAY-EVIDENCE.json",
+      "bytes": 899,
+      "sha256": "20b8e405c61782ca93d71ffed9f035453495a5e1be00bcd834a68dbd2bcfbc1e"
+    },
+    {
+      "file": "reproduction/requirements.txt",
+      "bytes": 29,
+      "sha256": "236d2fdb5851d99e1190b5318fdf5d7d1fff502de51ddc2019108147da8ae223"
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "bytes": 2040,
+      "sha256": "423fc08cb075d95830e993aeb66568a91218efdb5c1e3ff4873462cf64e72208"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Two errors in spherical chord-distance density formulas: a normalization correction and an even-dimensional cap formula",
+  "version": "v1.0",
+  "candidate_date": "2 December 2026",
+  "programme": "HYDRA Research Programme",
+  "authors": [
+    "OpenAI Codex (GPT-6 family)",
+    "Claude Opus 5.5"
+  ],
+  "authorship_status": "Author labels and order adopted by the Owner",
+  "msc": "Primary 60D05, secondary 53C65 and 52A55",
+  "keywords": [
+    "spherical convex bodies",
+    "chord-length distribution",
+    "geodesic distance",
+    "spherical caps",
+    "Crofton formula",
+    "geometric probability"
+  ],
+  "scope": "Full-dimensional closed pointed-cone spherical bodies in an open hemisphere, ambient integer d ≥ 3. The chord law and first moment follow from ordered-pair and Haar/Fubini arguments. The boundary-measure form retains the cited Crofton applicability and null boundary-only incidence conditions. The cap witness applies for 0 < r < π/2 and the finite cap formula for even ambient d ≥ 4. Both corrections and the original authors’ proof-final coefficient are credited.",
+  "sources": "Moseeva–Tarasov–Zaporozhets, arXiv:2007.07297v1 and Russian POMI 495 (2020), 198–208. Springer 2022 Version of Record content is unverified and outside the note.",
+  "text_license": "CC BY 4.0 for original manuscript and accompanying text within rights held or authorized by the Owner.",
+  "code_license": "MIT for eligible original code in reproduction/exact_checks.py within rights held or authorized by the Owner.",
+  "review": "Amazon ERGO 1.0 reviewed R1. The Owner adopted the review with qualifications. The v1.0 candidate retains the reviewed scientific text. Independent human mathematical review and formal proof-kernel verification are undocumented.",
+  "priority": "Priority and the status of any erratum remain unresolved.",
+  "publication": "HOLD",
+  "human_role": "Owner directed the programme and is responsible for publication. Public credit is role-only.",
+  "abstract": "We compare two 2020 versions of Moseeva, Tarasov and Zaporozhets' Random sections of spherical convex bodies. The stated density and its cap corollaries contain an extra unit-ball volume factor. The authors' own final proof display gives the corrected coefficient. We derive the density from ordered pairs and the lengths of great-circle sections, and give an exact spherical cap for which the printed expression has a negative endpoint limit and negative total integral over the support. The even-dimensional cap corollary also contains a separate error in its finite sum. We give its corrected form, including the linear term coming from the constant binomial summand.",
+  "pdf": {
+    "file": "paper/manuscript.pdf",
+    "bytes": 246281,
+    "sha256": "e4dc643030530a7ed90b343e4f5af33f395db73617cb5bc2400c2796a3c6b242",
+    "pages": 6
+  },
+  "candidate_status": "READY_FOR_FINAL_EXACT_FILE_RELEASE_AUTHORIZATION",
+  "programme_treatment": "Programme credit. Public personal identity, contact, identifier and institutional affiliation are omitted.",
+  "exact_checks": "Finite symbolic and rational regressions. Formal proof kernel not run.",
+  "author_evidence": [
+    "A01 Codex/GPT-6 family recorded in session context, exact build unattested",
+    "Claude Opus 5.5 self-reported in the nonblind ROLE16 record, exact build unattested"
+  ],
+  "adopted_review": {
+    "record": "evidence/ROLE16-REVIEW-RECORD.json",
+    "reviewer": "Amazon ERGO 1.0 via DeepSeek Harness",
+    "role": "Manuscript reviewer on R1",
+    "adoption": "ADOPTED_WITH_QUALIFICATIONS",
+    "reviewed_pdf_sha256": "c05e6e8593dfc83c3e8141b8a56f0a52c0b3723df927354f8ccb3599b4425e32",
+    "reviewed_zip_sha256": "6d9b3e118434345f783fc70457e55a07b0a1fee4ac7a06737950775acc30d54a"
+  },
+  "reproducibility_output_treatment": "Synthetic exact regression values and review evidence are included in the approved distribution set. Applicable rights govern reuse. There is no separate blanket reuse grant for these materials.",
+  "license_attribution": "Two errors in spherical chord-distance density formulas: a normalization correction and an even-dimensional cap formula. OpenAI Codex (GPT-6 family) and Claude Opus 5.5. HYDRA Research Programme, v1.0.",
+  "license_source": "paper/manuscript.pdf and paper/manuscript.tex in this v1.0 package",
+  "distribution": "The Owner approved the full 23-member public set. Exact-file release authorization is separate."
+}
