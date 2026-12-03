@@ -1,3 +1,3 @@
-# Scope of manuscript licence
+# Scope of archive licences
 
-The Owner approved Creative Commons Attribution 4.0 International for the GOLD and SILVER manuscripts, to the extent of copyright and similar rights the licensor may grant: https://creativecommons.org/licenses/by/4.0/legalcode . This does not confer rights in uncopyrightable material, rights held by others, or the third-party works cited in the bibliographies. No research code is included or licensed here. See each manuscript package's licence and citation notice. PUBLICATION=RELEASED.
+Licence terms are package-specific. CC BY 4.0 applies to original manuscript and accompanying text only within rights the licensor can grant, as specified in each package. Eligible original code is MIT-licensed where the package expressly states that grant. This index does not grant additional rights in code, data, review materials, third-party works or material outside copyright. Consult the package-specific licence notices and [publication status register](PUBLICATION-STATUS.md).

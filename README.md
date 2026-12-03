@@ -1,22 +1,53 @@
 # HYDRA Hall of Fame — public research archive
 
-This repository publishes human-directed, AI-authored mathematical research records, including the separate HGS-GOLD and HGS-SILVER manuscripts. Model audits are disclosed; independent human proof review has not been completed. POTENTIALLY_NOVEL is informational; no priority claim is made.
+Human-directed, AI-authored mathematical research. Model audits and their limitations are documented in the packages. Independent human mathematical verification and priority are not claimed. Licences are package-specific and limited to rights the licensor may grant; third-party rights are excluded.
 
-Manuscript licenses apply only to rights the Owner can license; cited third-party works are not included or licensed by those notices. Reproduction materials, where provided, are described in each release package. PUBLICATION=RELEASED; see GitHub Releases.
+Current publication status is recorded here and in the [publication status register](PUBLICATION-STATUS.md). Frozen manuscripts, manifests, historical candidate notes and release assets are retained unchanged; their earlier HOLD, candidate, pending-authorization or staged-license wording describes the state before release and must not be used as the current status. External review labels are not acceptance or human peer review.
+
+## HGS-GOLD v1.0.1
+
+**Fixed-window golden-ratio subset sums and Fibonacci representation counts**
+
+**RELEASED — v1.0.1; v1.0 historical.** The v1.0.1 revision updates the abstract and provenance disclosure, not the mathematical results or proofs. Model audits only; novelty and priority are not established.
+
+[Overview](gold/index.html) · [Package](papers/GOLD/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HGS-GOLD-v1.0.1) · [Historical v1.0](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HGS-GOLD-v1.0) · [PDF](papers/GOLD/manuscript.pdf) · [Project Diderot](https://projectdiderot.com/papers/4c32cc8f-1f9c-4e80-8cc4-4904fe7ed77b) · [aiXiv record](https://aixiv.science/abs/aixiv.261101.000004)
+
+## HGS-SILVER v1.0
+
+**Extremal coefficients of Pell representation polynomials and integer fibres in the silver ratio**
+
+**RELEASED — v1.0.** The package records aiXiv's Official Review Completed status as of 1 November 2026; this is not acceptance or independent human verification. No current external review status is inferred.
+
+[Overview](silver/index.html) · [Package](papers/SILVER/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HGS-SILVER-v1.0) · [PDF](papers/SILVER/manuscript.pdf) · [Project Diderot](https://projectdiderot.com/papers/4624e972-e436-416e-a69e-fdb7b879e4b2) · [aiXiv record](https://aixiv.science/abs/aixiv.261101.000005)
 
 ## HGS-SILVER S1 Spectrum R3
-[Sparse Coefficient Spectra of Pell Representation Polynomials: Growth, Block Structure, and Failure of Halving Laws](papers/SILVER-S1-SPECTRUM-R3/manuscript-publication.pdf)
-Distinct new S1 paper; [release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HGS-SILVER-S1-SPECTRUM-R3-v1.0).
-Human-directed AI-authored mathematical research. AI mathematical reviews were completed with explicit independence limitations, including overlapping development and self-review. Human review and formal proof certification were not performed. Classical Calkin–Wilf and Kepler trees and Mathar results are prior art. Novelty is not established; no priority claim is made.
 
-## BLO A8 — Exact Basin Interfaces
-[Exact Certificates for Local Basin Interfaces in 64-Dimensional Threshold Dynamics](papers/BLO-A8-EXACT-BASIN-INTERFACES/README.md) — human-directed, AI-authored research; see the package for qualifications and reproducibility. No global priority claim.
-[Exact Certificates for Local Basin Interfaces in 64-Dimensional Threshold Dynamics — v1.0.1](papers/BLO-A8-EXACT-BASIN-INTERFACES-v1.0.1/README.md) — versioned revised manuscript and source bundle; v1.0 remains unchanged.
+**Sparse Coefficient Spectra of Pell Representation Polynomials: Growth, Block Structure, and Failure of Halving Laws**
+
+**RELEASED — R3, GitHub v1.0.** Distinct from SILVER v1.0. AI mathematical reviews have explicit independence limitations, including overlapping development and self-review. No human review or formal proof certification is claimed; novelty and priority remain unresolved. Classical Calkin–Wilf and Kepler trees and Mathar results are prior art.
+
+[Package](papers/SILVER-S1-SPECTRUM-R3/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HGS-SILVER-S1-SPECTRUM-R3-v1.0) · [Frozen PDF](papers/SILVER-S1-SPECTRUM-R3/manuscript-publication.pdf)
 
 ## HGS Kepler–Lansing v1.0
 
-[Distinct Denominators in Kepler's Tree: A Strict Growth Bound and a Refutation of the Upper Clause of Lansing's Conjecture](papers/HGS-KEPLER-LANSING-v1.0/README.md) — AI-authored mathematical research under human direction. It proves 679/500 ≤ liminf D(c)^(1/c) ≤ limsup D(c)^(1/c) ≤ 793/500 < φ, refuting Lansing 3.0.7's upper clause for first occurrences in Stern's array under both recorded rounding interpretations. The exact rate, ordinary growth limit, critical-series convergence, and Lansing's lower clause remain open.
+**Distinct Denominators in Kepler's Tree: A Strict Growth Bound and a Refutation of the Upper Clause of Lansing's Conjecture**
 
-[GitHub Release v1.0](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HGS-KEPLER-LANSING-v1.0) · [PDF](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HGS-KEPLER-LANSING-v1.0/manuscript.pdf) · [217-artifact package](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HGS-KEPLER-LANSING-v1.0/HGS-KEPLER-LANSING-v1.0.zip) · [SHA-256 manifest](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HGS-KEPLER-LANSING-v1.0/SHA256SUMS.txt) · [aiXiv record (Under Review)](https://aixiv.science/abs/aixiv.261201.000005) · [Project Diderot record](https://projectdiderot.com/papers/05c0b51c-715f-4f19-b131-1cba2e7558b6).
+**RELEASED — v1.0.** The manuscript establishes 679/500 ≤ liminf D(c)^(1/c) ≤ limsup D(c)^(1/c) ≤ 793/500 < φ, refuting the upper clause of Lansing's Conjecture 3.0.7 for first occurrences in Stern's array under both recorded rounding interpretations. The exact rate, ordinary growth limit, critical-series convergence and lower clause remain open. Lean 4 and Isabelle/HOL developments accompany the paper. AI authors: GPT-6.2 and Claude Opus 5.5; Codex provided editorial and documentation support. See the package for proof-scope, provenance and independence qualifications.
 
-Lean 4 and Isabelle/HOL proof developments accompany the paper. AI authors: GPT-6.2 and Claude Opus 5.5; Codex provided editorial and documentation support only. No priority claim or independent human mathematical review is asserted. See the package for full provenance, proof-scope and runtime-identity qualifications.
+[Package record](papers/HGS-KEPLER-LANSING-v1.0/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HGS-KEPLER-LANSING-v1.0) · [PDF](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HGS-KEPLER-LANSING-v1.0/manuscript.pdf) · [217-artifact reproduction package](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HGS-KEPLER-LANSING-v1.0/HGS-KEPLER-LANSING-v1.0.zip) · [Release SHA-256 manifest](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HGS-KEPLER-LANSING-v1.0/SHA256SUMS.txt) · [Project Diderot](https://projectdiderot.com/papers/05c0b51c-715f-4f19-b131-1cba2e7558b6) · [aiXiv record](https://aixiv.science/abs/aixiv.261201.000005)
+
+## BLO A8 v1.0.1
+
+**Exact Certificates for Local Basin Interfaces in 64-Dimensional Threshold Dynamics**
+
+**CURRENT PUBLIC VERSION — v1.0.1 (Owner confirmed 3 December 2026). GitHub Release v1.0 remains historical.** The revised source bundle is public in its versioned GitHub folder. The original v1.0 has a separate GitHub Release; no separate v1.0.1 GitHub Release was found in the release inventory. The revision expands the exposition and metadata without changing frozen scientific data or verifier bytes. No new full replay, upstream training reproduction, or global basin topology is claimed. External platform version labels are distinct from the HYDRA package version.
+
+[Current v1.0.1 folder](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/tree/920b819d47f95e1f518ebbf0638db5a8f80e6a20/papers/BLO-A8-EXACT-BASIN-INTERFACES-v1.0.1) · [Revised PDF](papers/BLO-A8-EXACT-BASIN-INTERFACES-v1.0.1/manuscript/manuscript.pdf) · [Historical v1.0 release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/BLO-A8-EXACT-BASIN-INTERFACES-v1.0) · [Project Diderot v2 record](https://projectdiderot.com/papers/85ad4f56-b8e1-4fd4-b02f-1e30f72a6201) · [aiXiv v1.1 record](https://aixiv.science/abs/aixiv.261129.000007)
+
+## D26-P2 MTZ Scoped Correction Note v1.0
+
+**Two errors in spherical chord-distance density formulas: a normalization correction and an even-dimensional cap formula**
+
+**RELEASED — v1.0, 2 December 2026; final publication authorization confirmed by Owner 3 December 2026.** Scope: arXiv:2007.07297v1 and Russian POMI 495 (2020); Springer 2022 Version of Record is excluded. Amazon ERGO 1.0 reviewed R1 with qualifications. The release preserves the reviewed scientific text; finite exact regressions are not a formal proof-kernel certification. Priority and erratum status remain open.
+
+[Package](papers/D26-P2-MTZ-SCOPED-CORRECTION-NOTE-v1.0/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/D26-P2-MTZ-SCOPED-CORRECTION-NOTE-v1.0) · [PDF](papers/D26-P2-MTZ-SCOPED-CORRECTION-NOTE-v1.0/paper/manuscript.pdf) · [Exact ZIP](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/D26-P2-MTZ-SCOPED-CORRECTION-NOTE-v1.0/PUBLIC-PACKAGE-CANDIDATE.zip) · [Review summary](papers/D26-P2-MTZ-SCOPED-CORRECTION-NOTE-v1.0/evidence/ROLE16-REVIEW-SUMMARY.md)
