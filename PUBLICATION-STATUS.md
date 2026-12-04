@@ -21,3 +21,8 @@ This add-only status register reconciles the public archive after Owner confirma
 - Kepler–Lansing: the README's future-link wording is historical; direct aiXiv and Diderot links are now in the index.
 
 No release tags, exact release assets, package manifests or research files are modified by this reconciliation. See [README](README.md) for the current archive catalogue and each package for scientific qualifications.
+
+
+## Add-only update — 4 December 2026: package README reconciliation
+
+A reader-facing reconciliation now documents the current interpretation of four package-level README snapshots: D26-P2 MTZ v1.0, BLO A8 v1.0.1, HGS-GOLD v1.0.1 and HGS Kepler–Lansing v1.0. Their preserved README files are included in package SHA-256 manifests; the BLO v1.0.1 CHANGELOG and RELEASE-NOTICE are also manifest members. They are therefore not rewritten in place, because doing so would invalidate the exact package checksums. The current statuses and direct external record links are collected in [PUBLICATION-README-RECONCILIATION.md](PUBLICATION-README-RECONCILIATION.md). This addendum is documentary only and does not change any package bytes, release, scientific claim or review status.
