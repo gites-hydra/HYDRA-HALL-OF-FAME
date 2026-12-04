@@ -2,7 +2,7 @@
 
 Human-directed, AI-authored mathematical research. Model audits and their limitations are documented in the packages. Independent human mathematical verification and priority are not claimed. Licences are package-specific and limited to rights the licensor may grant; third-party rights are excluded.
 
-Current publication status is recorded here and in the [publication status register](PUBLICATION-STATUS.md). Frozen manuscripts, manifests, historical candidate notes and release assets are retained unchanged; their earlier HOLD, candidate, pending-authorization or staged-license wording describes the state before release and must not be used as the current status. External review labels are not acceptance or human peer review.
+Current publication status is recorded here and in the [publication status register](PUBLICATION-STATUS.md). Frozen manuscripts, manifests, historical candidate notes and release assets are retained unchanged; their earlier HOLD, candidate, pending-authorization or staged-license wording describes the state before release and must not be used as the current status. External review labels are not acceptance or human peer review. Package-specific corrections for preserved README/status snapshots are collected in the [README reconciliation](PUBLICATION-README-RECONCILIATION.md).
 
 ## HGS-GOLD v1.0.1
 
