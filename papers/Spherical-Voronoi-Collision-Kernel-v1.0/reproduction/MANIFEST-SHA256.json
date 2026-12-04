@@ -1,0 +1,117 @@
+[
+  {
+    "path": "boundary_replay.py",
+    "bytes": 8825,
+    "sha256": "01792cb6e8ca8983ee33b38bd23745fcbc08127786df76a1ac9a7ae7bc3863bd"
+  },
+  {
+    "path": "check_moments.py",
+    "bytes": 4204,
+    "sha256": "72edb4feddb23f0433c97a91f8a3dca7bb22dffef6c9383df70fd92b6af4e8b0"
+  },
+  {
+    "path": "coefficient_minpolys.py",
+    "bytes": 1555,
+    "sha256": "79b3379d6fe3175fdadee921ebff963367c00875834ca916b0998047cd4b110c"
+  },
+  {
+    "path": "data/comparison-moments.json",
+    "bytes": 469,
+    "sha256": "9f7e08232ed84fb483b11857e54d3cd6310d85df681159095f76c7ebe537df93"
+  },
+  {
+    "path": "data/exact-expressions.json",
+    "bytes": 49447,
+    "sha256": "7e30e371c74cdba22f951678905022217fb82c4ffafb77f67ca3fa72d058053d"
+  },
+  {
+    "path": "data/generator-packet.json",
+    "bytes": 7462,
+    "sha256": "9a2c89ef2707f6e02635f192025153a132be61c8853536504e5a4fbced857ff8"
+  },
+  {
+    "path": "data/interval-controls.json",
+    "bytes": 6536,
+    "sha256": "2002b2fd704c25aa8660d68121dc820238831215a33140f04ce6ee278e96b69f"
+  },
+  {
+    "path": "data/negative-controls.json",
+    "bytes": 5285,
+    "sha256": "8e91f26052dbf3e90361f653fae4ec6a929d789a027414f502d8a94c6d12c92a"
+  },
+  {
+    "path": "diameter_replay.py",
+    "bytes": 28997,
+    "sha256": "d6c49c42811837454a828ee15215cf97ddfab7f425d2f71bb04952287fb78e71"
+  },
+  {
+    "path": "dyadic.py",
+    "bytes": 3595,
+    "sha256": "dc055cfc864b1e26f7bd9832816ddc75f97c991cac728f75d8b92c001f5fa14e"
+  },
+  {
+    "path": "expected/boundary.txt",
+    "bytes": 22156,
+    "sha256": "81f6ebd919f84eedb5b03e96fc82583dddc6724c61d3ea1805baa13948cbd27f"
+  },
+  {
+    "path": "expected/coefficient-minpolys.json",
+    "bytes": 1003,
+    "sha256": "d0934364bc6be3de6abd9abe2d354273922909810335c90703462c62dee35f86"
+  },
+  {
+    "path": "expected/diameter.json",
+    "bytes": 3255,
+    "sha256": "1fb0b710634b8693ffc03ca66cb395be09455962ad7e594f5a81d4452b225890"
+  },
+  {
+    "path": "expected/edge-ledger.json",
+    "bytes": 19749,
+    "sha256": "441220afb940695a843885b15e741f882e67a17db13f0ccb9e51f26b0a4ee555"
+  },
+  {
+    "path": "expected/moment-controls.json",
+    "bytes": 2762,
+    "sha256": "6f71c93346a0fa0af039d1a6c530bab4d7bdf5c988fefa3051243deb1cda3377"
+  },
+  {
+    "path": "expected/sign-and-contraction.json",
+    "bytes": 1202,
+    "sha256": "6ce36166c86df93ce1a40cdd49496fd3280227bdf2f2c401d4c7f6370dea7b63"
+  },
+  {
+    "path": "geometry.py",
+    "bytes": 4875,
+    "sha256": "1524c771eccb86ca1ea71d35351de2523ffdcf392db21915560d8c30bdf34634"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3230,
+    "sha256": "ef9abac28358f6a500a28a7e280aababb943507c5b9413dcb88636fe4c52c37f"
+  },
+  {
+    "path": "reconstruct_moments.py",
+    "bytes": 2965,
+    "sha256": "559f9445d925abef4be1cf6c5ff130864d09b4ca1ae382cb057123d7258bf409"
+  },
+  {
+    "path": "REPLAY-EVIDENCE.json",
+    "bytes": 1020,
+    "sha256": "9b0955b7c33f46d9b86741bf6b2f056f66e91ed761765027e1fbf77035b658f7"
+  },
+  {
+    "path": "replay.py",
+    "bytes": 4138,
+    "sha256": "289258c76aca495aaff8196fabc55ed3ceebc4948399dce3a5845d441d85a94d"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 28,
+    "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f"
+  },
+  {
+    "path": "sign_and_contraction.py",
+    "bytes": 2460,
+    "sha256": "406e7e09833a0b0d29eeca5e577df6db96029ae58cca216d5a6f83f6d9e3579b"
+  }
+]

@@ -1,0 +1,446 @@
+{
+  "vectors": [
+    {
+      "id": "F1",
+      "family": "F",
+      "raw": [
+        1,
+        0,
+        0
+      ],
+      "support_count": 1,
+      "raw_norm_sq": 1,
+      "normalized": [
+        "1",
+        "0",
+        "0"
+      ],
+      "normalized_form": "(1,0,0)"
+    },
+    {
+      "id": "F2",
+      "family": "F",
+      "raw": [
+        -1,
+        0,
+        0
+      ],
+      "support_count": 1,
+      "raw_norm_sq": 1,
+      "normalized": [
+        "-1",
+        "0",
+        "0"
+      ],
+      "normalized_form": "(-1,0,0)"
+    },
+    {
+      "id": "F3",
+      "family": "F",
+      "raw": [
+        0,
+        1,
+        0
+      ],
+      "support_count": 1,
+      "raw_norm_sq": 1,
+      "normalized": [
+        "0",
+        "1",
+        "0"
+      ],
+      "normalized_form": "(0,1,0)"
+    },
+    {
+      "id": "F4",
+      "family": "F",
+      "raw": [
+        0,
+        -1,
+        0
+      ],
+      "support_count": 1,
+      "raw_norm_sq": 1,
+      "normalized": [
+        "0",
+        "-1",
+        "0"
+      ],
+      "normalized_form": "(0,-1,0)"
+    },
+    {
+      "id": "F5",
+      "family": "F",
+      "raw": [
+        0,
+        0,
+        1
+      ],
+      "support_count": 1,
+      "raw_norm_sq": 1,
+      "normalized": [
+        "0",
+        "0",
+        "1"
+      ],
+      "normalized_form": "(0,0,1)"
+    },
+    {
+      "id": "F6",
+      "family": "F",
+      "raw": [
+        0,
+        0,
+        -1
+      ],
+      "support_count": 1,
+      "raw_norm_sq": 1,
+      "normalized": [
+        "0",
+        "0",
+        "-1"
+      ],
+      "normalized_form": "(0,0,-1)"
+    },
+    {
+      "id": "E1",
+      "family": "E",
+      "raw": [
+        1,
+        1,
+        0
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "1/sqrt(2)",
+        "1/sqrt(2)",
+        "0"
+      ],
+      "normalized_form": "(1,1,0)/sqrt(2)"
+    },
+    {
+      "id": "E2",
+      "family": "E",
+      "raw": [
+        1,
+        -1,
+        0
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "1/sqrt(2)",
+        "-1/sqrt(2)",
+        "0"
+      ],
+      "normalized_form": "(1,-1,0)/sqrt(2)"
+    },
+    {
+      "id": "E3",
+      "family": "E",
+      "raw": [
+        -1,
+        1,
+        0
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "-1/sqrt(2)",
+        "1/sqrt(2)",
+        "0"
+      ],
+      "normalized_form": "(-1,1,0)/sqrt(2)"
+    },
+    {
+      "id": "E4",
+      "family": "E",
+      "raw": [
+        -1,
+        -1,
+        0
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "-1/sqrt(2)",
+        "-1/sqrt(2)",
+        "0"
+      ],
+      "normalized_form": "(-1,-1,0)/sqrt(2)"
+    },
+    {
+      "id": "E5",
+      "family": "E",
+      "raw": [
+        1,
+        0,
+        1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "1/sqrt(2)",
+        "0",
+        "1/sqrt(2)"
+      ],
+      "normalized_form": "(1,0,1)/sqrt(2)"
+    },
+    {
+      "id": "E6",
+      "family": "E",
+      "raw": [
+        1,
+        0,
+        -1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "1/sqrt(2)",
+        "0",
+        "-1/sqrt(2)"
+      ],
+      "normalized_form": "(1,0,-1)/sqrt(2)"
+    },
+    {
+      "id": "E7",
+      "family": "E",
+      "raw": [
+        -1,
+        0,
+        1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "-1/sqrt(2)",
+        "0",
+        "1/sqrt(2)"
+      ],
+      "normalized_form": "(-1,0,1)/sqrt(2)"
+    },
+    {
+      "id": "E8",
+      "family": "E",
+      "raw": [
+        -1,
+        0,
+        -1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "-1/sqrt(2)",
+        "0",
+        "-1/sqrt(2)"
+      ],
+      "normalized_form": "(-1,0,-1)/sqrt(2)"
+    },
+    {
+      "id": "E9",
+      "family": "E",
+      "raw": [
+        0,
+        1,
+        1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "0",
+        "1/sqrt(2)",
+        "1/sqrt(2)"
+      ],
+      "normalized_form": "(0,1,1)/sqrt(2)"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "raw": [
+        0,
+        1,
+        -1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "0",
+        "1/sqrt(2)",
+        "-1/sqrt(2)"
+      ],
+      "normalized_form": "(0,1,-1)/sqrt(2)"
+    },
+    {
+      "id": "E11",
+      "family": "E",
+      "raw": [
+        0,
+        -1,
+        1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "0",
+        "-1/sqrt(2)",
+        "1/sqrt(2)"
+      ],
+      "normalized_form": "(0,-1,1)/sqrt(2)"
+    },
+    {
+      "id": "E12",
+      "family": "E",
+      "raw": [
+        0,
+        -1,
+        -1
+      ],
+      "support_count": 2,
+      "raw_norm_sq": 2,
+      "normalized": [
+        "0",
+        "-1/sqrt(2)",
+        "-1/sqrt(2)"
+      ],
+      "normalized_form": "(0,-1,-1)/sqrt(2)"
+    },
+    {
+      "id": "C1",
+      "family": "C",
+      "raw": [
+        1,
+        1,
+        1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "1/sqrt(3)",
+        "1/sqrt(3)",
+        "1/sqrt(3)"
+      ],
+      "normalized_form": "(1,1,1)/sqrt(3)"
+    },
+    {
+      "id": "C2",
+      "family": "C",
+      "raw": [
+        1,
+        1,
+        -1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "1/sqrt(3)",
+        "1/sqrt(3)",
+        "-1/sqrt(3)"
+      ],
+      "normalized_form": "(1,1,-1)/sqrt(3)"
+    },
+    {
+      "id": "C3",
+      "family": "C",
+      "raw": [
+        1,
+        -1,
+        1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "1/sqrt(3)",
+        "-1/sqrt(3)",
+        "1/sqrt(3)"
+      ],
+      "normalized_form": "(1,-1,1)/sqrt(3)"
+    },
+    {
+      "id": "C4",
+      "family": "C",
+      "raw": [
+        1,
+        -1,
+        -1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "1/sqrt(3)",
+        "-1/sqrt(3)",
+        "-1/sqrt(3)"
+      ],
+      "normalized_form": "(1,-1,-1)/sqrt(3)"
+    },
+    {
+      "id": "C5",
+      "family": "C",
+      "raw": [
+        -1,
+        1,
+        1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "-1/sqrt(3)",
+        "1/sqrt(3)",
+        "1/sqrt(3)"
+      ],
+      "normalized_form": "(-1,1,1)/sqrt(3)"
+    },
+    {
+      "id": "C6",
+      "family": "C",
+      "raw": [
+        -1,
+        1,
+        -1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "-1/sqrt(3)",
+        "1/sqrt(3)",
+        "-1/sqrt(3)"
+      ],
+      "normalized_form": "(-1,1,-1)/sqrt(3)"
+    },
+    {
+      "id": "C7",
+      "family": "C",
+      "raw": [
+        -1,
+        -1,
+        1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "-1/sqrt(3)",
+        "-1/sqrt(3)",
+        "1/sqrt(3)"
+      ],
+      "normalized_form": "(-1,-1,1)/sqrt(3)"
+    },
+    {
+      "id": "C8",
+      "family": "C",
+      "raw": [
+        -1,
+        -1,
+        -1
+      ],
+      "support_count": 3,
+      "raw_norm_sq": 3,
+      "normalized": [
+        "-1/sqrt(3)",
+        "-1/sqrt(3)",
+        "-1/sqrt(3)"
+      ],
+      "normalized_form": "(-1,-1,-1)/sqrt(3)"
+    }
+  ]
+}

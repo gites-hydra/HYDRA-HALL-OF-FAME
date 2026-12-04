@@ -1,0 +1,36 @@
+{
+  "pdf_sha256": "51d63b62d440f82efdf11557e781d66815df0f81821ee06a026fa2835241183b",
+  "page_labels": [
+    "i",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "all_pages_reviewed_visually": true,
+  "font_resources_embedded_with_Tounicode": true,
+  "vector_outputs": 6,
+  "reproduced_byte_for_byte": true,
+  "browser": "Chrome/158.0.8127.89",
+  "browser_checks": [
+    "Counts, initial F diameter and section in radians and degrees",
+    "Voronoi edge visibility toggle",
+    "Cell type filter and site labels",
+    "Rotatable with pointer drag",
+    "Keyboard rotation and zoom",
+    "Cell selection, C diameter, supporting tangent, misses and central cut",
+    "Interactive section display toggle and native selects for all 26 sites",
+    "Responsive viewport without horizontal scrolling",
+    "Zero remote page requests and zero browser script errors"
+  ],
+  "app_remote_requests": 0,
+  "method": "Final editorial inspection of the PDF and offline Explorer. Geometric checks apply to the unchanged display geometry.",
+  "previous_section_tests": 504,
+  "previously_observed_max_section_difference_rad": 4.560706458366089e-16
+}

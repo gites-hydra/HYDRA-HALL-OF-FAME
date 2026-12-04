@@ -1,0 +1,7 @@
+{
+  "mu_par": {
+    "F": "(alpha_m*sqrt(2 - sqrt(2))*sqrt(3 - sqrt(3)) - sqrt(2)*alpha_s + sqrt(6)*alpha_s)/sqrt(3 - sqrt(3))",
+    "E": "(-alpha_l*sqrt(2 - sqrt(2)) + alpha_l*sqrt(12 - 6*sqrt(2))/2 - alpha_m*sqrt(6 - 2*sqrt(6))/2 + alpha_m*sqrt(3 - sqrt(6)))/(sqrt(2 - sqrt(2))*sqrt(3 - sqrt(6)))",
+    "C": "sqrt(3)*(alpha_l*sqrt(3 - sqrt(3))*(-2*sqrt(3) + 3*sqrt(2)) + alpha_s*sqrt(3 - sqrt(6))*(-sqrt(6) + 3*sqrt(2)))/(4*sqrt(3 - sqrt(3))*sqrt(3 - sqrt(6)))"
+  }
+}

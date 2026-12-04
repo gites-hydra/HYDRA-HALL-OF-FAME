@@ -1,0 +1,84 @@
+\section{Positive lengths, regularity and the initial slope}\label{sec:derivatives}
+
+\begin{lemma}[Pole measure and short sections]\label{lem:poles}
+In pole charts the measure \(\nu\) has a smooth strictly positive density. The poles of great circles that pass through a vertex, contain a cell side, or touch only the boundary form a null set. Every section of positive length is a single short arc.
+\end{lemma}
+\begin{proof}
+Uniform area measure on \(\Sph^2\) pushes forward under the two-to-one map \(n\mapsto[n]\) to \(\nu\), by rotation invariance and uniqueness of invariant probability. The quotient is locally smooth with a smooth positive density. For each vertex \(p\), the condition \(n\cdot p=0\) gives a projective line and hence a null set. A circle containing a side passes through its vertices. In the gnomonic chart a tangency to a polygon occurs at a vertex or along a supporting side. The single-arc statement was proved in Theorem~\ref{thm:chord}.
+\end{proof}
+
+\begin{lemma}[Analytic section formula]\label{lem:strata}
+Excluding poles of great circles that pass through vertices divides pole space into finitely many open connected chambers. In each chamber the circles either miss the cell or intersect sides on two fixed planes with nonparallel unit normals \(u,v\) and the length is locally analytic, with formula
+\[
+ \ell(n)=\arccos\!\left(
+  \varepsilon\frac{(n\times u)\cdot(n\times v)}
+  {\norm{n\times u}\,\norm{n\times v}}\right)
+\]
+for a constant sign \(\varepsilon\).
+\end{lemma}
+\begin{proof}
+Lift the arrangement of the finitely many projective lines \(n\cdot p=0\) to the sphere. The signs of the vertex evaluations are constant in any sign chamber, which is an intersection of open hemispheres and hence connected if nonempty. Opposite sign chambers descend together. A side is cut in its relative interior exactly when the two endpoint signs differ. An interior-cutting circle therefore meets two distinct fixed sides. Their planes are distinct because a supporting line of the convex chart polygon contains only one maximal side. The unit normals are thus nonparallel. The endpoint on each plane is one of the normalized cross products, with the branch locally fixed by its location on the side. Under \(n\mapsto-n\) both branch signs reverse, so their product \(\varepsilon\) is fixed on each chamber. Endpoint collisions and zero cross products are excluded by the vertex arrangement. The cosine lies in \((-1,1)\) for positive short lengths, proving analyticity.
+\end{proof}
+
+\begin{lemma}[Absence of atoms at positive section lengths]\label{lem:atoms}
+For each \(T\) and \(t>0\), \(\nu\{\ell_T=t\}=0\).
+\end{lemma}
+\begin{proof}
+Square the cosine expression from Lemma~\ref{lem:strata}. The resulting homogeneous rational function \(J(n)\) has denominator \(\norm{n\times u}^2\norm{n\times v}^2\). At the pole parallel to \(u\times v\) its value is \((u\cdot v)^2<1\). At the pole parallel to \(u+v\) the two cross products are collinear and \(J=1\). Both poles are in the rational function's domain. If \(J\) were constant on an open subset, clearing denominators would give a homogeneous polynomial vanishing on an open cone in \(\mathbb R^3\), hence identically. The two evaluations rule this out. On each positive chamber, therefore, \(\ell_T-t\) is a nontrivial real analytic function. Its zero set has local Lebesgue measure zero by the analytic zero-set theorem. Here the measure-zero conclusion also follows directly by clearing denominators for \(J=\cos^2t\). In each affine projective chart this gives a nonzero polynomial, whose zero set is null by the one-variable root bound and Fubini applied to its coefficient polynomials. Positive-level sets are covered by these chamber sets and the null exceptional arrangement. Misses at length zero are outside the conclusion.
+\end{proof}
+
+\begin{theorem}[First derivatives and endpoints]\label{thm:derivative}
+The kernel is \(C^1((0,\pi))\), with
+\[
+ P'(\theta)=-\frac{1}{2\pi}\sum_T n_T\,\nu\{\ell_T>\theta\}.
+\]
+It has \(P'(D)=0\), \(P'(\pi-)=0\), and
+\[
+ P'(0+)=-\frac{L_{\rm net}}{2\pi^2},\qquad
+ L_{\rm net}=24(\alpha_s+\alpha_m+\alpha_l),
+\]
+where \(L_{\rm net}\) counts each Voronoi edge once and angular lengths are in radians.
+\end{theorem}
+
+\begin{proof}
+Each hinge has one-sided difference quotients bounded by one, approaching \(-\mathbf1_{\{\ell_T>\theta\}}\) from the right and \(-\mathbf1_{\{\ell_T\ge\theta\}}\) from the left. Bounded convergence gives the corresponding one-sided tails. They coincide for positive interior \(\theta\) by Lemma~\ref{lem:atoms}, which also gives continuity there. In particular at \(d_C\) the \(C\) contribution and its derivative reach zero, while a positive \(F\) tail persists. At \(D\) all strict tails vanish. The kernel is identically zero near \(\pi\), so its left derivative there vanishes.
+
+A fixed Voronoi edge of length \(s\) is crossed when the random pole separates its endpoints, apart from a null exceptional set. The two spherical lunes for opposite signs have total area \(4s\), so the probability is \(s/\pi\). Except on the null set in Lemma~\ref{lem:poles}, a positive-length section crosses the boundary twice. Summing crossing probabilities gives \(\nu\{\ell_T>0\}=\operatorname{Per}(V_T)/(2\pi)\). The right derivative at zero uses this strict tail and hence excludes empty sections. Summing perimeters counts each Voronoi edge twice. The short, medium and long classes have \(6\cdot4+8\cdot3\), \(6\cdot4+12\cdot2\) and \(12\cdot2+8\cdot3\) directed incidences, respectively. Each total is 48, giving 24 unoriented edges of each length class and the stated slope.
+\end{proof}
+
+\begin{placedfigure}
+\centering
+\includegraphics[width=\linewidth]{figures/kernel.pdf}
+\caption{The collision kernel and its support. The left panel shows the support at the scale of the full angular domain. The right panel shows constraints from Theorems~\ref{thm:shape} and~\ref{thm:derivative}: the exact endpoint values, the initial tangent, and the horizontal segment on which the kernel vanishes from \(D\). The shaded region is bounded by the secant and the larger of zero and the initial tangent. The kernel lies strictly between those bounds on \((0,D)\). No interior values of \(P\) are plotted.}
+\label{fig:kernel}
+\end{placedfigure}
+
+\section{Scope, reproducibility and review}\label{sec:scope}
+
+The results concern the collision kernel \(P\) for a fixed pair under Haar rotation. The derivative at zero is one-sided and follows from the section-length distribution. The regularity result is first order. The unnormalized area-pair density \(G_{\rm raw}\) has its own normalization and shape.
+
+A partition into hemispheres gives a linear kernel. An atomless length distribution with a gap, such as an equal mixture of the uniform distributions on \([0,1]\) and \([2,3]\), gives an affine mean of the hinge functions on the gap. A union of two antipodal small caps can meet a great circle in two arcs. Almost equatorial circles miss the northern octagon on an open set. These examples distinguish the hypotheses used for the section representation, strict convexity and the derivative at zero. The results here do not assert second-order differentiability or justify termwise differentiation of the Legendre expansion.
+
+The accompanying reproducibility package contains the exact geometric input data, boundary and diameter calculations, all 18 oriented edge contributions, and computational checks of the coefficients of degrees one and two. It provides scripts for generating the vector figures and an offline interactive application, Scientific Geometry Explorer. Figure~\ref{fig:kernel} displays the exact support and bounds on the kernel using the initial slope and endpoint values. The finite computations verify the stated identities and inequalities and compare previously stored numerical intervals.
+
+An independent AI-assisted mathematical review examined the mathematical statements and proofs in an earlier version of this article. Those statements and arguments are retained here. The reviewer had access to the claims and used direct numerical surface integration in gnomonic coordinates as a separate check of \(c_1,c_2\) and \(L_{\rm net}\). That calculation numerically corroborates the exact formulas. The general conclusions follow from the analytical proofs presented here. The review did not include the revised figures, formal proof-assistant verification or independent human mathematical peer review. The supplement documents the computational methods, scope of review and AI contributions.
+
+\clearpage
+\appendix
+\section{Finite geometry and boundary checks}\label{sec:finite}
+
+Use the biquadratic basis \(1,\sqrt2,\sqrt3,\sqrt6\) over \(\mathbb Q\). The unnormalized ray set is the signed-permutation orbit of \((1,a,b)\). For each representative \(u\) form \((u-g)\times(u-h)\) for all \(\binom{25}{2}=300\) competitor pairs. Omit the zero vector and retain each signed ray satisfying every competitor inequality. An extreme point in the bounded affine chart has two independent active constraints, so this is exhaustive. For comparisons one may scale all sites by \(6\), yielding integral basis coefficients. With \(S=2^{160}\) and \(M_k=\lfloor\sqrt{kS^2}\rfloor\) computed by integer square root, the radical bounds are \(M_k/S<\sqrt{k}<(M_k+1)/S\) for \(k=2,3,6\). A field element is zero exactly when all basis coefficients vanish. For a nonzero field element sum the lower and upper bounds with interval endpoints exchanged for negative coefficients. The geometry calculation certifies each nonzero sign with a strictly positive lower bound or a strictly negative upper bound. This yields exactly the following representatives, with all rays divided by \(\sqrt R\) on the sphere.
+\[
+\begin{array}{c|l|c|c|c}
+T & \text{representative rays} & s & m & l\\\hline
+F & (\pm a,\pm b,1),(\pm b,\pm a,1) &4&4&0\\
+E & (1,a,\pm b),(a,1,\pm b) &0&2&2\\
+C & \text{all permutations of }(1,a,b) &3&0&3
+\end{array}
+\]
+Two vertices sharing the same active competitor in a cell bound a side. Order them so that the scalar triple product with \(u\) is positive. Each cycle closes and the partner cycle uses the reversed pair. At a vertex the tying scores equal 1 before unit normalization, and the three sites tied at that vertex have distinct numbers of nonzero coordinates. Thus the 48 distinct vertices account for \(3\cdot48=144\) vertex incidences and \(144/2=72\) Voronoi edges. The table counts oriented sides.
+
+For the diameter calculation it suffices to compare unnormalized pair products. The octagon has minimum \(1-a^2-b^2\), from simultaneous change of both horizontal signs. In the case of interchanged horizontal magnitudes, the lowest product is \(1-2ab>1-a^2-b^2\). For the quadrilateral the distinct pair products are \(1+a^2-b^2\), \(2a+b^2\), and \(2a-b^2\). The last equals \(1-a^2-b^2\) since \(a^2+2a=1\). For the hexagon, fixing one vertex by symmetry leaves the three transpositions and the two three-cycles. A transposition reduces the squared norm product by the square of the difference of the exchanged coordinates. The largest difference is \(1-b\), giving product \(a^2+2b\). The three-cycles have product \(a+b+ab\), exceeding \(a^2+2b\) by \((1-a)(a-b)>0\). There are \(4,2,3\) minimizing unordered pairs of the \(28,6,15\) pairs respectively. The exact gap between the \(C\) and \(F\) minima is \(10-6\sqrt2+2\sqrt3-2\sqrt6>0\), since the squares of the positive sides of \(10+2\sqrt3>6\sqrt2+2\sqrt6\) differ by \(16-8\sqrt3>0\). Division by \(R\) gives the cosines in Theorem~\ref{thm:geom}. The cap bound used there follows from \(R<2\), for example using \(0<b<a<1/2\).
+
+The file \texttt{reproduction/expected/edge-ledger.json} gives each of the 18 oriented \((r,s)\) pairs, the competitor's ternary coordinates, its edge class, contribution per unit \(x_j\), and matrix in \eqref{eq:tensorpiece}. The three per-class side cosines come from the dot products of those rays. The exact geometry comparison includes active planes for every representative and all 26 cycles. The reproducible moment calculation matches each contribution by its ordered endpoints. This detects an orientation reversal even when the final squared norm would hide it. The comparison of all six degree-one coefficients uses minimal polynomials of the algebraic differences. The squared norm for degree two includes both off-diagonal entries in every symmetric pair. The supplement describes the exact calculations and numerical checks.
+

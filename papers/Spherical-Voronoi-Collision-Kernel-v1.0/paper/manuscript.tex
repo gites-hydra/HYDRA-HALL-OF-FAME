@@ -1,0 +1,239 @@
+\pdfminorversion=7
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=27mm,vmargin=20mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\DoNotLoadEpstopdf}{}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\makeatletter
+\newenvironment{placedfigure}
+  {\par\addvspace{\intextsep}\noindent\begin{minipage}{\linewidth}\def\@captype{figure}}
+  {\end{minipage}\par\addvspace{\intextsep}}
+\newenvironment{placedtable}
+  {\par\addvspace{\intextsep}\noindent\begin{minipage}{\linewidth}\def\@captype{table}}
+  {\end{minipage}\par\addvspace{\intextsep}}
+\makeatother
+\setlength{\emergencystretch}{1.5em}
+\usepackage[hidelinks,pdfpagelabels]{hyperref}
+\input{glyphtounicode}
+\pdfglyphtounicode{Omega}{03A9}
+\pdfglyphtounicode{parenlefttp}{239B}
+\pdfglyphtounicode{parenleftex}{239C}
+\pdfglyphtounicode{parenleftbt}{239D}
+\pdfglyphtounicode{parenrighttp}{239E}
+\pdfglyphtounicode{parenrightex}{239F}
+\pdfglyphtounicode{parenrightbt}{23A0}
+\pdfgentounicode=1
+\hypersetup{pdftitle={Exact geometry, spectral representation and strict convexity of a spherical Voronoi collision kernel},pdfauthor={HYDRA Research Programme},pdfsubject={Spherical Voronoi geometry, fixed-pair Haar collision probabilities and Legendre coefficients},pdfkeywords={spherical Voronoi cells, Haar rotation, Legendre coefficients, great-circle sections, integral geometry, convexity}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Sph}{\mathbb S}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\allowdisplaybreaks[1]
+\begin{document}
+\pagenumbering{roman}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{19mm}
+\begin{center}
+{\Large\bfseries Exact geometry, spectral representation and\\[3pt]
+strict convexity of a spherical Voronoi collision kernel}\\[14pt]
+{\large HYDRA Research Programme}\\[12pt]
+{\small 3 December 2026}
+\end{center}
+\vspace{8pt}
+\hrule
+\vspace{12pt}
+\begin{abstract}
+We study the probability that a Haar rotation of a fixed ordered pair on the unit sphere places both points in the same Voronoi cell for 26 sites, obtained by normalizing the nonzero vectors of the ternary cube. We determine the exact diameters of the three cell types and derive an absolutely and uniformly convergent Legendre expansion with nonnegative coefficients and explicit formulas for degrees one and two. A second representation averages the positive part of the section length minus the pair separation over unoriented great circles. A pencil of great circles through the octagonal cell and nearby circles give positive probability to every open interval of section lengths below the maximum diameter. The kernel is strictly decreasing and strictly convex up to that diameter and vanishes thereafter. The section-length distribution has no atoms at positive lengths. The kernel is continuously differentiable in the interior, and its right derivative at zero is proportional to the total length of the Voronoi edges.
+\end{abstract}
+\noindent\textbf{MSC2020} \quad 60D05 (primary), 53C65, 52A55 (secondary).
+
+\smallskip
+\noindent\textbf{Keywords} \quad spherical Voronoi cells, Haar rotation, Legendre coefficients, great-circle sections, integral geometry, convexity.
+\vfill
+\hrule
+\end{titlepage}
+\pagenumbering{arabic}
+
+\section{Introduction}
+
+Take two points at angular separation \(\theta\) and rotate them together by a Haar-distributed element of \(\mathrm{SO}(3)\). The collision probability \(P(\theta)\) is the probability that both rotated points lie in the same Voronoi cell. Spherical harmonics give the spectral weights and allow exact evaluation at degrees one and two. Great-circle sections characterize the endpoint of the support and explain strict convexity. A section of length \(\ell\) contributes the hinge function \(\pos{\ell-\theta}=\max\{\ell-\theta,0\}\). The averaged hinge is strictly convex on the support because every open subinterval has positive probability of containing the kink at \(\theta=\ell\).
+
+Kiderlen and Meschenmoser~\cite{km} use the cubic directions and their spherical Voronoi area weights in surface-area quadrature. The partition has the incidence structure of a truncated cuboctahedron. The spectral representation uses harmonic orthogonality and the addition theorem, within the classical theory of positive-definite spherical functions~\cite{gneiting}. Analytic boundary evaluation of spherical polygon harmonics has been studied previously~\cite{belcour,wang}. The section representation is related to spherical pair-distance and integral geometry formulas~\cite{kreuml,mtz}. The published correction note~\cite{related} establishes and corrects two errors in the 2020 versions of~\cite{mtz}, in the normalization of the chord-distance density and the even-dimensional cap formula. The great-circle representation used here is derived without relying on the erroneous density formulas in~\cite{mtz}. Gaussian-projected angular hashing~\cite{laarhoven} uses a different sampling law.
+
+The results for the fixed-pair Haar model are the exact diameter comparison, explicit formulas for the first two nonconstant Legendre coefficients, and the characterization of the support, strict monotonicity, strict convexity and first-order regularity. Priority of the particular coefficient formulas remains unresolved.
+
+\paragraph{Notation.}
+The cell types \(F,E,C\) have sites directed toward faces, edges and corners of a cube. The multiplicity \(n_T\) counts cells of type \(T\). A Voronoi edge is a shared boundary arc of two cells. The separation angle \(\theta\), section length \(\ell_T\) and diameter \(d_T\) are in radians, with \(D=\max_T d_T\). The measure \(\nu\) is the probability law of an unoriented great circle. The symbol \(P_\ell\) denotes a Legendre polynomial, \(c_\ell\) its weight, and \(G_{\rm raw}\) the unnormalized same-cell ordered-pair density.
+
+\section{The cubic spherical partition}\label{sec:geometry}
+
+Write \(d(x,y)=\arccos(x\cdot y)\) on the unit sphere and use surface area \(\dd\Omega\) of mass \(4\pi\). Put
+\[
+ U=\left\{\frac{q}{\norm q}:q\in\{-1,0,1\}^3\setminus\{0\}\right\},
+ \qquad V_u=\{x\in\Sph^2:(u-g)\cdot x\ge0\ \text{for all }g\in U\}.
+\]
+Ties lie on finitely many great circles, a set of area zero. Any fixed measurable tie rule yields the same integrals. Signed coordinate permutations give the three cell types \(F,E,C\), of sizes \(6,12,8\), represented by \(u_F=(0,0,1)\), \(u_E=(1,1,0)/\sqrt2\) and \(u_C=(1,1,1)/\sqrt3\). We write \(V_T=V_{u_T}\) and \(n_T\) for the number of cells of type \(T\). Figure~\ref{fig:partition} shows the partition and a gnomonic chart for each type.
+
+\begin{theorem}[Exact geometry and diameters]\label{thm:geom}
+Let \(a=\sqrt2-1\), \(b=\sqrt3-\sqrt2\) and \(R=1+a^2+b^2\). The partition has 48 vertices, 72 edges and 144 cell-side incidences. The vertices are the signed permutations of \((1,a,b)/\sqrt R\). The three cell types have \(8,4,6\) sides respectively and diameters
+\[
+ d_F=d_E=D=2\arctan\sqrt{8-2\sqrt2-2\sqrt6},\qquad
+ d_C=\arccos\!\left(\frac{3-4\sqrt2+2\sqrt3}{9-2\sqrt2-2\sqrt6}\right)<D.
+\]
+Every cell lies in an open hemisphere and is geodesically convex.
+\end{theorem}
+
+\begin{proof}
+Since the Voronoi site \(u\) maximizes the inner product, \(u\cdot x\ge\max_j |x_j|\ge1/\sqrt3\). Thus the cone defined by the Voronoi half-space inequalities has a bounded polygonal section in the chart \(u\cdot x=1\), with \(u\) strictly inside. Its inverse map is radial normalization and takes line segments to short great-circle arcs. In the chamber \(X\ge Y\ge Z\ge0\), the maximum inner products for the three cell types are \(X,(X+Y)/\sqrt2,(X+Y+Z)/\sqrt3\). Equating those three values gives a ray proportional to \((1,a,b)\). Appendix~\ref{sec:finite} checks all extreme rays using the active planes and verifies the orientations of adjacent cell boundaries. There are exactly three incident cells at each vertex and two opposite orientations of each edge in its incident cell boundaries.
+
+All vertices of \(V_u\) have inner product with the site equal to \(1/\sqrt R\). In the chart, every vertex has norm \(\sqrt R\), so convexity of the norm bounds every point of the polygon by \(\sqrt R\). Consequently the spherical cell has radius at most \(\arccos(1/\sqrt R)<\pi/4\) about \(u\) and diameter \(<\pi/2\). To reduce the diameter to pairs of vertices, fix \(y\in V_u\). The function \(r(x)=d(x,y)\) is geodesically convex there. Along unit-speed great circles, differentiating \(\cos r=x\cdot y\) gives \(r''=\cot r\,[1-(r')^2]\ge0\) away from \(y\), and at a passage through \(y\) the distance is locally an absolute value. Every point is the normalization of a nonnegative linear combination of the vertex rays. Normalize successive partial sums, each on the short segment joining the previous normalized partial sum to the next vertex. Convexity yields \(r(x)\le\max_v r(v)\) over vertices \(v\). Apply the same argument to the other variable. The finite minima of the vertex-pair cosines in Appendix~\ref{sec:finite} give the formulas and the strict comparison.
+\end{proof}
+
+
+\begin{placedfigure}
+\centering
+\includegraphics[width=\linewidth]{figures/partition.pdf}
+\caption{The 26-site spherical Voronoi partition and its three cell types. The two orthographic views are from antipodal directions. Black lines show the visible portions of the Voronoi edges, which are minor great-circle arcs. Circles, squares and triangles mark the face, edge and corner sites. The bottom row shows gnomonic representatives at a common planar scale. Each dashed segment joins a diametral pair. The labels \(d_T\) give its spherical length in radians.}
+\label{fig:partition}
+\end{placedfigure}
+
+\section{Fixed-pair Haar sampling and the Legendre expansion}\label{sec:haar}
+
+For \(0\le\theta\le\pi\) fix \(x_0,y_0\in\Sph^2\) with \(x_0\cdot y_0=\cos\theta\). Let \(g\) have Haar probability on \(\mathrm{SO}(3)\) and let \(P(\theta)\) be the probability that \(gx_0,gy_0\) are in the same cell. The action is transitive on the ordered pairs of that separation, also when \(\theta=0,\pi\). The law depends only on \(\theta\) and each marginal is \(\dd\Omega/(4\pi)\), so tie events are null for every \(\theta\).
+
+\begin{theorem}[Spectral representation]\label{thm:spectrum}
+For spherical harmonics \(Y_{\ell m}\) orthonormal in \(\dd\Omega\), with \(\widehat I_{u,\ell m}=\int_{V_u}\overline{Y_{\ell m}}\,\dd\Omega\), one has
+\[
+ P(\theta)=\sum_{\ell=0}^\infty c_\ell P_\ell(\cos\theta),\qquad
+ c_\ell=\frac{1}{4\pi}\sum_{u\in U}\sum_{m=-\ell}^{\ell}|\widehat I_{u,\ell m}|^2 .
+\]
+Here \(P_\ell(1)=1\), \(c_\ell\ge0\), \(\sum_\ell c_\ell=1\) and the series converges absolutely and uniformly on \([0,\pi]\).
+\end{theorem}
+
+\begin{proof}
+For a finite-degree spherical harmonic projection \(h\) of a cell indicator \(I\), Haar averaging \(h(gx_0)\overline{h(gy_0)}\) annihilates cross terms of inequivalent degrees. Schur orthogonality within degree \(\ell\) gives \(\sum_m|\widehat I_{\ell m}|^2/(2\ell+1)\) times the addition kernel \(\sum_m Y_{\ell m}(x_0)\overline{Y_{\ell m}(y_0)}=(2\ell+1)P_\ell(\cos\theta)/(4\pi)\). By the uniform marginals and Cauchy--Schwarz, replacing \(h\) by \(I\) changes the average by at most
+\(\norm{h-I}_2(\norm h_2+\norm I_2)/(4\pi)\), uniformly in \(\theta\). Parseval and the a.e. partition give \(\sum_{u,\ell,m}|\widehat I_{u,\ell m}|^2=4\pi\). The bound \(|P_\ell(t)|\le1\) on \([-1,1]\) then gives absolute and uniform convergence. This passage uses \(L^2\) approximation with the two uniform marginals.
+\end{proof}
+
+\section{Exact coefficients of degrees one and two}\label{sec:moments}
+
+For reference, Table~\ref{tab:constants} collects the angular and spectral scales used below. The exact radical diameter formulas are in Theorem~\ref{thm:geom}. The rounded values in the right column are provided for numerical reference.
+
+\begin{placedtable}
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Quantity & Exact value or expression & Rounded value and unit\\
+\midrule
+\(d_F=d_E=D\) & \(2\arctan\sqrt{8-2\sqrt2-2\sqrt6}\) & \(0.962349\) rad\\
+\(d_C\) & Theorem~\ref{thm:geom} (radical cosine) & \(0.883652\) rad\\
+\(L_{\rm net}\) & \(24(\alpha_s+\alpha_m+\alpha_l)\) & \(34.657810\) rad\\
+\(P'(0+)\) & \(-L_{\rm net}/(2\pi^2)\) & \(-1.755785\) rad\(^{-1}\)\\
+\(c_1,\ c_2\) & Theorem~\ref{thm:coeff} & \(0.107151,\ 0.150134\) (unitless)\\
+\bottomrule
+\end{tabular}
+\caption{Exact expressions and rounded values for the unit sphere. \(L_{\rm net}\) sums the lengths of the distinct Voronoi edges.}
+\label{tab:constants}
+\end{placedtable}
+
+Let \((d_s,d_m,d_l)=(1+2ab,1+a^2-b^2,2a+b^2)/R\) denote the three \emph{edge endpoint cosines}, with subscripts \(s,m,l\) for short, medium and long. In this section the subscripted edge cosines are distinct from the cell diameters \(d_F,d_E,d_C\). The corresponding adjacent-site dot products are \((\gamma_s,\gamma_m,\gamma_l)=(1/\sqrt3,1/\sqrt2,\sqrt6/3)\). Set \(t_j=(1-\gamma_j)/2>0\), \(\alpha_j=\arccos d_j\in(0,\pi)\) and \(x_j=\sqrt{t_j}\alpha_j\) with the positive root.
+
+\begin{theorem}[Exact low-degree coefficients]\label{thm:coeff}
+The coefficients \(c_1,c_2\) are positive and equal to
+\begin{align*}
+ c_1&=\frac{3}{16\pi^2}
+ (42x_s^2+36x_m^2+30x_l^2+48x_sx_m+36x_sx_l+24x_mx_l),\\
+ c_2&=\frac{507835-94830\sqrt2-12140\sqrt3-120280\sqrt6}{39192\pi^2}.
+\end{align*}
+\end{theorem}
+
+\begin{proof}
+For a cell let \(\mu=\int_V x\,\dd\Omega\) and \(Q=\int_V(xx^\top-I_3/3)\,\dd\Omega\). Applying the addition theorem to the coefficient in Theorem~\ref{thm:spectrum} gives the cell contribution \((2\ell+1)/(16\pi^2)\) times \(\int_{V\times V}P_\ell(x\cdot y)\,\dd\Omega_x\dd\Omega_y\). For \(\ell=1,2\) these integrals are \(\norm\mu^2\) and \(3\norm Q_{\rm Frob}^2/2\), from \(P_1(t)=t\) and \(P_2(t)=(3t^2-1)/2\). Thus
+\[
+ c_1=\frac{3}{16\pi^2}\sum_T n_T\norm{\mu_T}^2,\qquad
+ c_2=\frac{15}{32\pi^2}\sum_T n_T\norm{Q_T}_{\rm Frob}^2 .
+\]
+The integrands are restrictions of homogeneous harmonic polynomials of degrees one and two. The spherical Laplacian acts on them by \(-2,-6\), respectively. Green's formula integrates the Laplacian as an outward conormal flux along the sides. For a side with adjacent site \(g\), write \(\eta=(g-u)/\norm{g-u}\), its outward unit conormal. Let \(p,q\) be the ordered unit endpoints of the minor arc and orient them so that \(u\cdot(p\times q)>0\). Put \(\alpha=d(p,q)\). The integral of the position vector along this arc is
+\[
+ B=(p+q)\frac{\sin\alpha}{1+p\cdot q},
+\]
+by integrating \((\sin(\alpha-v)p+\sin(v)q)/\sin\alpha\) for \(0\le v\le\alpha\). The corresponding increments are \(-\alpha\eta/2\) for \(\mu\), and \(-(\eta B^\top+B\eta^\top)/6\) for \(Q\).
+
+The vector contribution per unit \(x_j\) is \((u-g)/\norm{u-g}^2\), with axial projection \(1/2\). Each edge class is invariant under the stabilizer of its cell and the only fixed line is the site axis. The side counts in Appendix~\ref{sec:finite} therefore give
+\(\mu_F=2(x_s+x_m)u_F\), \(\mu_E=(x_m+x_l)u_E\) and \(\mu_C=3(x_s+x_l)u_C/2\). Squaring and summing gives the six coefficients of the quadratic expression for the degree-one weight. For \(Q\), write \(p=r/\sqrt R\), \(q=s/\sqrt R\), \(w=r\times s\). Because \(-\eta=(p\times q)/\sin\alpha\), the increment of \(\sqrt R\,Q\) is
+\begin{equation}\label{eq:tensorpiece}
+ \frac{w(r+s)^\top+(r+s)w^\top}{6(R+r\cdot s)} .
+\end{equation}
+All denominators are positive. In Cartesian coordinates, the sums are
+\[
+ \sqrt R\,Q_F=\operatorname{diag}(-f/2,-f/2,f),\quad
+ \sqrt R\,Q_E=\begin{pmatrix}h&k&0\\ k&h&0\\ 0&0&-2h\end{pmatrix},\quad
+ \sqrt R\,Q_C=\begin{pmatrix}0&m&m\\ m&0&m\\ m&m&0\end{pmatrix},
+\]
+where
+\[
+ f=\frac{-24-4\sqrt3+14\sqrt6}{9},\quad
+ h=\frac{\sqrt6-\sqrt3}{9},\quad
+ k=\frac{-6-\sqrt3+4\sqrt6}{9},\quad
+ m=\frac{-3-2\sqrt3+3\sqrt6}{6}.
+\]
+The \(E\) axis eigenvalue is \(h+k\), while its \(zz\)-component in Cartesian coordinates is \(-2h\). Trace zero and the full squared norm both use the displayed matrices. Substitution gives \(\pi^2 c_2=15[6(3f^2/2)+12(6h^2+2k^2)+8(6m^2)]/(32R)\). Reducing in the basis \(1,\sqrt2,\sqrt3,\sqrt6\) gives the claimed expression. The positive branches give \(c_1>0\), and \(h>0\) gives \(c_2>0\).
+\end{proof}
+
+\section{Great-circle representation and unnormalized density}\label{sec:chords}
+
+Let \(\nu\) denote Haar probability on the set of unoriented great circles, identified with the pole space \(\mathbb{RP}^2\) via the unit normal up to sign. Write \(\ell_T(L)\) for the angular length of \(V_T\cap L\), with length zero for an empty section or a singleton.
+
+\begin{theorem}[Chord hinges and pair-density normalization]\label{thm:chord}
+For \(0\le\theta\le\pi\),
+\[
+ P(\theta)=\frac{1}{2\pi}\sum_T n_T\,\Exp_\nu[\pos{\ell_T-\theta}].
+\]
+The push-forward of the area product on same-cell ordered pairs under geodesic distance has density representative
+\[
+ G_{\rm raw}(\theta)=8\pi^2\sin\theta\,P(\theta).
+\]
+\end{theorem}
+
+\begin{proof}
+If a section contains a point \(p\), all its points lie within distance \(<\pi/2\) of \(p\), so it fits in one open semicircle about \(p\). Within that angular chart any two section points contain their intervening short arc by geodesic convexity, making the closed section one arc (including the singleton case). Its length is the endpoint distance and at most \(d_T\). For a diametral pair the short arc lies in the section of its great circle and attains \(d_T\).
+
+Choose a Haar orthonormal two-frame. Its plane is an unoriented Haar circle with a uniform starting phase and, conditionally, the two orientations equiprobable. The associated ordered pair at phase separation \(\theta\) has the fixed-pair law, including the endpoints by the same construction. For either orientation the measure of starting phases that place both endpoints in a single arc of length \(\ell_T<\pi\) is \(\pos{\ell_T-\theta}\). The other possible gap around the circle is \(2\pi-\theta\ge\pi\), so produces no additional starts. Sum over the disjoint events up to null ties. For the area push-forward, polar coordinates about the first point give the unrestricted product surface-area measure \((4\pi)(2\pi)\sin\theta\,\dd\theta\) with the same conditional frame law. Restricting to the same-cell event multiplies by \(P(\theta)\). The density has mass \(\sum_u |V_u|^2\) and value zero at \(\theta=0\) in the displayed representative.
+\end{proof}
+
+\section{Strict decrease and strict convexity}\label{sec:shape}
+
+Figure~\ref{fig:pencil} shows the pencil through a diametral pair in the northern \(F\) chart. The parallel planar cuts lift to arcs of distinct great circles. The proof uses two parameters, the angle and offset of a chart line, to obtain a set of positive Haar measure from a one-parameter pencil.
+
+\begin{placedfigure}
+\centering
+\includegraphics[width=\linewidth]{figures/pencil.pdf}
+\caption{Sections of the northern \(F\) cell. Left, three clipped lines from the pencil \(n\cdot z=t\) in the gnomonic chart. Right, lengths of the lifted arcs along that pencil, with \(H\) the supporting offset. At \(t=0\) the endpoints realize the diameter \(D\). At \(t=H\) the cut is a singleton. The proof uses continuity and an open neighborhood in the two-dimensional pole space to give every open interval of section lengths below the diameter positive measure.}
+\label{fig:pencil}
+\end{placedfigure}
+
+\begin{theorem}[Shape on the support]\label{thm:shape}
+\(P(0)=1\), \(P>0\) on \([0,D)\), and \(P=0\) on \([D,\pi]\). The kernel is strictly decreasing and strictly convex on \([0,D]\) and convex on \([0,\pi]\).
+\end{theorem}
+\begin{proof}
+Use the northern gnomonic chart \(N(X,Y)=(X,Y,1)/\sqrt{1+X^2+Y^2}\). The \(F\) polygon is precisely \(K=\{|X|\le a,\ |Y|\le a,\ |X|+|Y|\le a+b\}\). The competitors with positive vertical component give these bounds. Horizontal axes score at most \(a<1\), horizontal two-coordinate sites at most \((a+b)/\sqrt2<1\), and negative vertical components cannot improve the corresponding reflected score.
+
+Let \(v=(a,b)/\sqrt{a^2+b^2}\), \(n=(-b,a)/\sqrt{a^2+b^2}\). The line \(n\cdot z=0\) cuts \(K\) from \(-(a,b)\) to \((a,b)\) and maps to a section of length \(D\). Put \(H=\max_{z\in K}n\cdot z>0\). The support line at \(H\) exposes one vertex, because \(v\) is parallel to none of the sides. For \(0\le t<H\), the pencil \(n\cdot z=t\) cuts the interior. Parameterize it by \(z=tn+sv\), with side inequalities \(A_i\cdot z\le B_i\). Then the endpoints are \(s_-=\max_{A_i\cdot v<0}(B_i-tA_i\cdot n)/(A_i\cdot v)\) and \(s_+=\min_{A_i\cdot v>0}(B_i-tA_i\cdot n)/(A_i\cdot v)\). The denominators are nonzero and stay nonzero under a small rotation of the normal and direction. Finite maxima and minima of continuous functions are continuous, including at a change of active side. Together with \(N\) and the angular distance, this gives joint continuity in angle and offset on the open set of nearby interior cuts, including vertex crossings. Along the fixed pencil as \(t\uparrow H\), the endpoints converge to the unique exposed vertex and the length tends to zero.
+
+For every \(0\le A<B\le D\), some interior cut has length \((A+B)/2\). Joint continuity gives a two-dimensional open neighborhood with lengths in \((A,B)\). The pole of the great circle is proportional to \((n_x,n_y,-t)\). Modulo sign this is locally a chart (normalize the horizontal part of the pole and recover its angle and the signed offset). Haar pole measure has positive density in the chart. Thus \((A,B)\) has positive probability under the \(F\) section-length distribution, and \(D\) is its essential supremum.
+
+Now \(P(0)=1\) by the a.e. partition. The hinge formula and the diameter bounds give the interval on which the kernel vanishes, and intervals ending at \(D\) give positivity below \(D\). For \(A<B\le D\), the \(F\) hinges with lengths in \((A,B)\) strictly decrease between \(A\) and \(B\). All others are nonincreasing. Every hinge is convex and its secant inequality at any strict interior convex combination of \(A,B\) is strict when its kink lies in \((A,B)\). Integrating gives strict convexity on \([0,D]\). The interval of identically zero values precludes strict convexity on the full domain. The argument uses the positive probability of length intervals and requires no assumption about atoms.
+\end{proof}
+\input{derivatives}
+\clearpage
+\input{references}
+\end{document}

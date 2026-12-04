@@ -1,0 +1,43 @@
+{
+  "title": "Exact geometry, spectral representation and strict convexity of a spherical Voronoi collision kernel",
+  "abstract": "We study the probability that a Haar rotation of a fixed ordered pair on the unit sphere places both points in the same Voronoi cell for 26 sites, obtained by normalizing the nonzero vectors of the ternary cube. We determine the exact diameters of the three cell types and derive an absolutely and uniformly convergent Legendre expansion with nonnegative coefficients and explicit formulas for degrees one and two. A second representation averages the positive part of the section length minus the pair separation over unoriented great circles. A pencil of great circles through the octagonal cell and nearby circles give positive probability to every open interval of section lengths below the maximum diameter. The kernel is strictly decreasing and strictly convex up to that diameter and vanishes thereafter. The section-length distribution has no atoms at positive lengths. The kernel is continuously differentiable in the interior, and its right derivative at zero is proportional to the total length of the Voronoi edges.",
+  "programme": "HYDRA Research Programme",
+  "keywords": [
+    "spherical Voronoi cells",
+    "Haar rotation",
+    "Legendre coefficients",
+    "great-circle sections",
+    "integral geometry",
+    "convexity"
+  ],
+  "msc2020": {
+    "primary": "60D05",
+    "secondary": [
+      "53C65",
+      "52A55"
+    ]
+  },
+  "human_credit": "Human programme lead, credited by role",
+  "authorship": "OpenAI Codex (GPT-6 family); documented additional AI contributions acknowledged separately",
+  "review": "An independent AI-assisted mathematical review examined the statements and proofs in an earlier manuscript version.",
+  "supplement": "README.md",
+  "explorer": "visualization/explorer.html",
+  "pdf": {
+    "path": "paper/manuscript.pdf",
+    "bytes": 561527,
+    "sha256": "51d63b62d440f82efdf11557e781d66815df0f81821ee06a026fa2835241183b"
+  },
+  "explorer_file": {
+    "bytes": 54667,
+    "sha256": "4af0f1c3d6771b6c2ff9ae3429ec27fd75cdfc7df4f3026a1450e53dfae81389"
+  },
+  "manuscript_date": "2026-12-03",
+  "version": "1.0",
+  "publication_direction": "OPEN",
+  "release_status": "Open release; channel execution recorded separately",
+  "text_license": "CC BY 4.0 for eligible original content and figure artwork within lawfully grantable rights",
+  "code_license": "MIT for eligible original source within lawfully grantable rights",
+  "rights_holder_and_attribution": "Human programme lead, solely for rights held or lawfully grantable",
+  "data_and_evidence_reuse": "CC BY 4.0 for eligible original data, outputs and evidence to the extent rights are held or lawfully grantable; no additional restrictions on mathematical facts or third-party rights.",
+  "lead_ai_author": "OpenAI Codex (GPT-6 family)"
+}

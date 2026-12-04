@@ -1,0 +1,42 @@
+{
+  "dependencies": {
+    "SymPy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "setup": "Separate clean Windows virtual environments with pinned distributions, relocated reproduction trees, no optimization.",
+  "runs": [
+    {
+      "run": 1,
+      "python": "3.12.7",
+      "system": "Windows",
+      "assertions_enabled": true,
+      "strict_sign_decisions": 42008,
+      "case_output_hashes_lf": {
+        "boundary_replay.py": "2445595a3c2d98d65cde47e7efbb14949790a07cd5b630ca414452321066cdf2",
+        "diameter_replay.py": "46c3c1746ec0d2d86f3d40de985f91d441ed0558b516637707de1a9caec868b5",
+        "reconstruct_moments.py": "88104d28a708c765f5b23d76fc334f6b617cdf306e77b6a9ed9b3f1926505063",
+        "check_moments.py": "a601c48627848916a93fc1b5f0a34c2d0b79d1a975da3182e0c380b4c5a837ef",
+        "coefficient_minpolys.py": "96f9a806e7535e04071b7eb10cd1aa4be4fe9fa247e521927a338705e14b42c0",
+        "sign_and_contraction.py": "7de65e1739162dcba767178a4824556efb6ab9647be7941f854a1584027fa258"
+      },
+      "result": "PASS"
+    },
+    {
+      "run": 2,
+      "python": "3.12.7",
+      "system": "Windows",
+      "assertions_enabled": true,
+      "strict_sign_decisions": 42008,
+      "case_output_hashes_lf": {
+        "boundary_replay.py": "2445595a3c2d98d65cde47e7efbb14949790a07cd5b630ca414452321066cdf2",
+        "diameter_replay.py": "46c3c1746ec0d2d86f3d40de985f91d441ed0558b516637707de1a9caec868b5",
+        "reconstruct_moments.py": "88104d28a708c765f5b23d76fc334f6b617cdf306e77b6a9ed9b3f1926505063",
+        "check_moments.py": "a601c48627848916a93fc1b5f0a34c2d0b79d1a975da3182e0c380b4c5a837ef",
+        "coefficient_minpolys.py": "96f9a806e7535e04071b7eb10cd1aa4be4fe9fa247e521927a338705e14b42c0",
+        "sign_and_contraction.py": "7de65e1739162dcba767178a4824556efb6ab9647be7941f854a1584027fa258"
+      },
+      "result": "PASS"
+    }
+  ],
+  "archived_warning": "Non-fatal invalid escape in diameter_replay.py docstring."
+}
