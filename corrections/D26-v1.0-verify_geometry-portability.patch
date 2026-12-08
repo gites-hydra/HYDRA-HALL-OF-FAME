@@ -1,0 +1,51 @@
+--- a/visualization/verify_geometry.py
++++ b/visualization/verify_geometry.py
+@@ -7,6 +7,39 @@
+ 
+ from geometry_data import HERE, EPS, angle, build, cross, dot, near, section, section_length, unit
+ 
++def check_regeneration(reference, rebuilt, path=()):
++    """Require exact JSON except for the displayed pencil section lengths."""
++    def mismatch():
++        location = "/".join(map(str, path)) or "<root>"
++        raise AssertionError(f"regeneration differs at {location}")
++
++    if type(reference) is not type(rebuilt):
++        mismatch()
++    if isinstance(reference, dict):
++        if reference.keys() != rebuilt.keys():
++            mismatch()
++        for key in reference:
++            check_regeneration(reference[key], rebuilt[key], (*path, key))
++        return
++    if isinstance(reference, list):
++        if len(reference) != len(rebuilt):
++            mismatch()
++        for index, (expected, actual) in enumerate(zip(reference, rebuilt)):
++            check_regeneration(expected, actual, (*path, index))
++        return
++    if isinstance(reference, float):
++        if not (math.isfinite(reference) and math.isfinite(rebuilt)):
++            mismatch()
++        if len(path) == 4 and path[:2] == ("pencil", "series") and path[3] == 1:
++            # At either side of a power of two, adjacent spacings differ.
++            lo = math.nextafter(reference, -math.inf)
++            hi = math.nextafter(reference, math.inf)
++            if lo <= rebuilt <= hi:
++                return
++    if reference != rebuilt:
++        mismatch()
++
++
+ def independent_cut(polygon, direction, offset):
+     """Intersect the pole plane against spherical cell-side planes."""
+     rays = [unit((*p,1.)) for p in polygon]
+@@ -25,7 +58,7 @@
+ 
+ def verify():
+     data = json.loads((HERE/"geometry.json").read_bytes())
+-    assert data == json.loads(json.dumps(build())), "regeneration differs"
++    check_regeneration(data, json.loads(json.dumps(build())))
+     vertices=data["vertices"]
+     coverage=Counter()
+     tests=0
