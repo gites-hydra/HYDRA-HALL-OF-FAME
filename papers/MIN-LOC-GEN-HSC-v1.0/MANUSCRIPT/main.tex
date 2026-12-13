@@ -1,0 +1,260 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pdfinfoomitdate=1
+\pdfinfo{
+  /Title <FEFF004500780061006300740020005300630061006C0065201300540069006D00650020004F00620073006500720076006100620069006C0069007400790020005400680072006500730068006F006C0064007300200069006E0020004C006F00630061006C002000440079006E0061006D006900630061006C002000530079007300740065006D0073>
+  /Author (HYDRA Research Programme)
+  /Subject (A short-cycle orientation-contrast theorem)
+}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=28mm]{geometry}
+\usepackage{url}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{example}{Example}
+\newcommand{\Full}{\mathrm{Full}}
+\newcommand{\Sym}{\mathrm{Sym}}
+\newcommand{\off}{\mathrm{off}}
+\newcommand{\Fwd}{\operatorname{fwd}}
+\newcommand{\Nmin}{N_{\min}}
+\newcommand{\Nev}{N_{\mathrm{eventual}}}
+\title{Exact Scale--Time Observability Thresholds in Local Dynamical Systems\\[0.4em]\large A short-cycle orientation-contrast theorem}
+\author{HYDRA Research Programme}
+\date{Version 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study two synchronous local dynamical rules on a labelled periodic ring that share a fixed-point-free successor map and differ only in the orientation of a single symbol. A sensor counts departures from a designated symbol, without recording their positions. In the short-cycle class, the changed symbol reaches the observed symbol for the first time after \(k\geq3\) active successor edges, and the observed symbol lies on an active cycle of minimal length at most \(k\). We prove that every common initial configuration gives identical sensor readings for all positive times on rings of size \(N<k+2\). For every \(N\geq k+2\), the earliest possible distinction is transition \(k+1\), attained by a reflection-symmetric seed whose two readings are \(N-k-1\) and \(N-k-2\). Thus the first visible scale and the beginning of the eventual visible scales coincide at \(k+2\), for both unrestricted and reflection-symmetric initial configurations. The lower bound uses the capacity of fixed sets of initial positions associated with ancestor classes; it permits arbitrary additional branches feeding into the successor orbit. An analytical proof is accompanied by a Lean formalization.
+\end{abstract}
+\noindent\textbf{Keywords:} local dynamical systems; cellular automata; model discrimination; finite-size thresholds; aggregate observation; formal verification.
+
+\section{Introduction}
+A local dynamical system may change its internal configuration without revealing that change through a given measurement. We consider a particularly restrictive measurement: the number of sites that leave a specified symbol in one synchronous transition. The two possible rules are known, the initial configuration is common to both, and the sensor does not identify the sites contributing to its count. The question is whether a common experiment can distinguish the rules, how small the ring can be, and how soon a difference can occur.
+
+For each fixed finite ring this is a finite-state discrimination problem. An exact computation can follow pairs of configurations until a difference appears or a pair repeats. Such a computation does not, by itself, explain why all smaller rings remain indistinguishable forever, or why one uniform formula holds at every larger size. This distinction is especially relevant when the successor graph is non-injective: a later departure from an observed symbol may have a causal history entirely within a short cycle, even though the original orientation change was made in the tail leading to that cycle.
+
+Our result concerns a specified short-cycle class and an aggregate departure sensor. It does not assert global state observability, recovery of an arbitrary unknown rule, or discrimination under every observation channel. We establish the exact joint scale--time threshold, an explicit symmetric experiment attaining it, and the position-capacity argument which resolves the short-cycle obstruction. Section~\ref{sec:model} defines the class and the result; Sections~\ref{sec:prelim}--\ref{sec:attain} give the analytical proof. Sections~\ref{sec:related} and~\ref{sec:lean} relate the result to existing methods and its formal verification.
+
+\section{Model and result}\label{sec:model}
+Let \(A\) be a finite alphabet of size \(q\geq3\), and let \(f:A\to A\) satisfy \(f(j)\ne j\) for every \(j\in A\). We do not assume injectivity. For \(N\geq1\), write \(V_N=\mathbb Z/N\mathbb Z\) and regard a configuration as a function \(s:V_N\to A\), with labelled positions. A mask \(d:A\to\{-1,+1,\off\}\) specifies left, right, or inactive orientation for each symbol. A symbol is active when its mask is not \(\off\).
+
+Define \(M_j^d(s)\), the departure set of \(j\), by
+\[
+ M_j^d(s)=
+ \begin{cases}
+ \{v\in V_N:s(v)=j,\ s(v+d(j))=j\},&d(j)\ne\off,\\
+ \varnothing,&d(j)=\off .
+ \end{cases}
+\]
+The synchronous map \(F_d\) updates a site carrying \(j\) to \(f(j)\) if it is in \(M_j^d(s)\), and leaves it unchanged otherwise. All decisions use the old configuration. The two rules \(x,y\) share \(f\) and the ring, and have masks \(d_x,d_y\) with \(d_x(a)=-1,\ d_y(a)=+1\) and \(d_x(j)=d_y(j)\) for \(j\ne a\). The reverse convention is obtained by exchanging the rule names. For a common seed \(s\), put \(s_z^e=F_{d_z}^e(s)\), where \(e\geq0\) counts completed transitions and \(z\in\{x,y\}\). The observation at positive transition \(t\) is
+\[
+ C_j^z(s,t)=|M_j^{d_z}(s_z^{t-1})|.
+\]
+It counts departures from the old symbol, not the population of that symbol after the update. For an active symbol, it counts equal-symbol cyclic edges with the multiplicity specified by the positions; reversing the orientation does not change this count on one fixed configuration. In particular, the convention includes \(N=1,2\).
+
+\begin{definition}[Short-cycle class (SC)]\label{def:sc}
+Write \(a_i=f^i(a)\) and \(c=a_k\). Assume \(k\geq3\), the first occurrence of \(c\) in the forward orbit of \(a\) is at index \(k\), all symbols along \(a_0,\ldots,a_k\) are active, and \(c\) belongs to an active cycle of minimal length \(L\leq k\). Activity is common to the masks. Equivalently, there is a tail length \(\tau\geq1\) such that
+\[
+ a_0,\ldots,a_{\tau+L-1}\text{ are pairwise distinct},\quad
+ f(a_{\tau+L-1})=a_\tau,\quad
+ \tau\leq k<\tau+L ,
+\]
+with \(2\leq L\leq k\), the entire path and cycle active.
+\end{definition}
+Indeed, the first repetition in the finite forward orbit determines a tail and a cycle. The first occurrence of \(c\) is within that simple prefix; if the tail were empty, \(k<L\) would contradict \(L\leq k\). The no-fixed-point condition implies \(L\geq2\). Conversely, the displayed distinctness and closure ensure first occurrence at \(k\) and minimal cycle length \(L\). No condition restricts other letters or branches entering the orbit. Under SC the letters \(a_0,\ldots,a_{\tau+L-1}\) are distinct, so necessarily \(q\geq k+1\geq4\); the bound \(q\geq3\) is retained only as part of the stated contract.
+
+The seed panels are \(\Full(N)=A^{V_N}\) and
+\[
+ \Sym(N)=\{s:\exists b\in V_N\ \forall v\in V_N,\ s(v)=s(b-v)\}.
+\]
+Both panels are nonempty; the reflection condition restricts only the initial configuration, not the subsequent dynamics. For a fixed admissible pair and \(P\in\{\Full,\Sym\}\), let
+\[
+ T_P(N)=\min\{t\geq1:\exists s\in P(N),\
+           C_c^x(s,t)\ne C_c^y(s,t)\},\qquad \min\varnothing=\infty .
+\]
+Call a scale visible if \(T_P(N)<\infty\). Define \(\Nmin\) as its least positive visible scale and \(\Nev\) as the least positive \(M\) for which every \(N\geq M\) is visible (with infinity if the corresponding minimum does not exist).
+
+\begin{theorem}[Exact scale--time threshold]\label{thm:main}
+For every SC pair and each \(P\in\{\Full,\Sym\}\),
+\[
+ T_P(N)=
+ \begin{cases}
+ \infty,&1\leq N<k+2,\\
+ k+1,&N\geq k+2.
+ \end{cases}
+ \qquad \Nmin=\Nev=k+2 .
+\]
+For \(N<k+2\), equality of the readings holds for every labelled common seed and every positive transition. On every scale, no seed distinguishes before transition \(k+1\). For every \(N\geq k+2\), the seed \(s(0)=a_2,\ s(v)=a_0\) for \(v\ne0\) belongs to \(\Sym(N)\) and has readings \(N-k-1\) and \(N-k-2\) at transition \(k+1\); the larger reading belongs to the rule whose orientation at \(a\) agrees with the common orientation at \(a_1\).
+\end{theorem}
+
+\begin{example}[A boundary instance]
+Take \(A=\{0,1,2,3\}\), \(f=(1,2,3,1)\) in index order, \(a=0,\ c=3,\ k=L=3,\ \tau=1\), and masks \((-1,-1,-1,-1)\) and \((+1,-1,-1,-1)\). The theorem gives perpetual equality at \(N=4\), and the seed \(20000\) at \(N=5\) gives readings \(1,0\) at transition 4. At \(N=7\) the same seed pattern gives \(3,2\). The assertion at large \(N\) is existential, not a claim that every seed distinguishes: a constant seed never distinguishes.
+\end{example}
+
+\section{Preliminary dynamics}\label{sec:prelim}
+Write \(I_j^z(e)=\{v:s_z^e(v)=j\}\) and \(M_j^z(t)=M_j^{d_z}(s_z^{t-1})\), suppressing the common seed. The exact support balance is
+\begin{equation}\label{eq:balance}
+ I_j^z(e+1)=
+ (I_j^z(e)\setminus M_j^z(e+1))
+ \cup\bigcup_{f(b)=j}M_b^z(e+1).
+\end{equation}
+The union on the right is disjoint: old letters at a position are unique and \(f(j)\ne j\). The corresponding population equation follows by cardinality. A departure set depends only on the support of its old symbol and its orientation.
+
+\begin{lemma}[Persistence, and backward positive walks]\label{lem:persist}
+In a nonconstant seed orbit each present symbol remains present at all later times. If \(C_j^z(t)>0\) for \(t\geq2\), some \(b\) with \(f(b)=j\) satisfies \(C_b^z(t-1)>0\). Consequently if \(C_c^z(t)>0\) and \(t\geq k+1\), there is a walk \(b_0,\ldots,b_k=c\), with \(f(b_r)=b_{r+1}\) and \(C_{b_r}^z(t-k+r)>0\) for \(0\leq r\leq k\). Every symbol on this walk is present at time \(t-1\).
+\end{lemma}
+\begin{proof}
+A proper maximal cyclic block of an active letter leaves exactly one old letter, at the end whose selected neighbour lies outside the block. The other sites depart. Inactive blocks remain. Every letter of a nonconstant configuration therefore persists, so at least two letters remain. If \(v\) departs from \(j\) at transition \(t\), its selected neighbour \(w\) also carries \(j\) at time \(t-1\). If neither \(v\) nor \(w\) acquired \(j\) at transition \(t-1\), both carried \(j\) at time \(t-2\). The orientation at \(j\) is fixed, so \(v\) would have departed at transition \(t-1\), contradicting its still carrying \(j\) (since \(f(j)\ne j\)). Hence a predecessor of \(j\) departed at transition \(t-1\). Iterating it yields the stated walk, and persistence yields simultaneous presence at \(t-1\). A positive departure of an active letter in a nonconstant configuration uses two distinct neighbouring positions. Constant seeds need separate treatment: both masks have equal activity on every symbol, so the two constant configurations evolve together, including their counts.
+\end{proof}
+
+\begin{lemma}[Isolation and causal delay]\label{lem:causal}
+The support and departure set of every symbol outside \(O=\Fwd(a)=\{a_i:i\geq0\}\) agree in both orbits at all times. No observation difference at \(c=a_k\) can occur before transition \(k+1\). If a nonconstant seed has a state discrepancy by time \(e\), both orbits contain \(a_0\) and \(a_1\) at time \(e\).
+\end{lemma}
+\begin{proof}
+The forward orbit \(O\) is closed under \(f\); hence every predecessor of a symbol outside \(O\) is outside \(O\). The masks agree there. Induction using \eqref{eq:balance} gives the first assertion, including identical external arrivals into \(O\). Notice that the converse closure statement is not valid: an external branch may enter \(O\).
+
+For the causal assertion, let \(D(e)\) denote the letters whose supports differ after \(e\) transitions. Initially \(D(0)=\varnothing\). Since departure sets agree whenever the old supports and directions agree, \eqref{eq:balance} implies
+\[
+ D(e+1)\subseteq D(e)\cup f(D(e))\cup\{a,f(a)\}.
+\]
+Induction yields \(D(e)\subseteq\{a_0,\ldots,a_e\}\). By first occurrence, \(c\notin D(e)\) when \(e<k\), and the direction at \(c\ne a\) is common. Thus the count at \(t=e+1\) agrees.
+
+At the first state discrepancy, the old states are identical and only the departure sets of \(a\) can differ. The discrepancy requires at least one pair of adjacent \(a\)'s. Left and right count the same number of such edges in that old configuration, so both rules have a positive departure of \(a\) and both obtain \(a_1\). The mixed-seed persistence argument retains \(a_0,a_1\) in both from then on.
+\end{proof}
+
+\begin{lemma}[Crossing a tail cut]\label{lem:cut}
+For \(0\leq p<\tau\), let \(D_p=\{a_j:j\geq p+1\}\). If some support on \(D_p\) differs after \(e\) transitions, then for a positive \(r\leq e\), the two departure sets of \(a_p\) at transition \(r\) differ.
+\end{lemma}
+\begin{proof}
+The only edge from \(O\setminus D_p\) into \(D_p\) is \(a_p\to a_{p+1}\); this holds also for \(p=\tau-1\) because the entire cycle is in \(D_p\). The external arrivals agree by Lemma~\ref{lem:causal}, and the directions agree on \(D_p\), which excludes \(a\). If the departure sets of \(a_p\) agreed in every transition up to \(e\), induction in \eqref{eq:balance} would give equality of every support on \(D_p\) up to \(e\), a contradiction. This is an existence statement conditioned on a reached discrepancy; it does not assert the existence of first-difference times at unreached levels.
+\end{proof}
+
+\section{A capacity lemma for missing tail symbols}\label{sec:capacity}
+For \(0\leq m<\tau\), define the ancestor class \(U_m=\{b\in A:\exists r\geq0,\ f^r(b)=a_m\}\). It includes inactive and external ancestors. For \(1\leq i<\tau\) set
+\begin{equation}\label{eq:W}
+ W(i)=\{v\in V_N:s(v)\in U_{i-1}\},\qquad w(i)=|W(i)|.
+\end{equation}
+These are fixed sets of labelled \emph{initial positions}, independent of time and rule. They are not current supports. The predecessor closure of \(U_m\) means a position outside this class cannot enter it as its letter evolves. Its only outgoing successor edge is \(a_m\to a_{m+1}\): every other letter in \(U_m\) reaches \(a_m\) after at least one further application of \(f\). The forward orbit of \(a_{m+1}\) cannot return to the tail symbol \(a_m\). Also \(W(p)\subseteq W(i)\) for \(1\leq p<i<\tau\).
+
+\begin{lemma}[Retention and origin]\label{lem:origin}
+For a mixed seed, suppose \(a_i\), \(1\leq i<\tau\), is absent in one orbit \(u\) at time \(e\). Then every position of \(W(i)\) in that orbit still carries a letter in \(U_{i-1}\) at time \(e\). Every position carrying \(a_i\) in the other orbit \(v\) at time \(e\) lies in \(W(i)\).
+\end{lemma}
+\begin{proof}
+Persistence implies absence in \(u\) throughout times \(0,\ldots,e\). Thus no \(a_{i-1}\to a_i\) transition occurred in \(u\) before time \(e\), and the only possible exit from \(U_{i-1}\) was unused. For the second assertion, \(a_i\) is absent from the shared seed. Consider the first acquisition of \(a_i\) by a position in \(v\) carrying that letter at time \(e\). A direct predecessor other than \(a_{i-1}\) would lie outside \(O\) because \(a_i\) is in the tail. Its departure would be identical at the same site and transition in \(u\) by Lemma~\ref{lem:causal}, contradicting absence in \(u\). The site must therefore have carried \(a_{i-1}\) before its acquisition. Predecessor closure of \(U_{i-1}\) places the initial site in \(W(i)\).
+\end{proof}
+
+\begin{lemma}[Ancestor-position capacity]\label{lem:capacity}
+Fix an SC pair and a mixed seed. If for \(1\leq i<\tau\) there is a time \(e\) and an ordering of the orbits \((u,v)\) such that \(a_i\) is absent in \(u\) and occupies two distinct neighbouring sites in \(v\), then \(w(i)\geq i+2\).
+\end{lemma}
+\begin{proof}
+Use strong induction on \(i\), allowing either ordering of the orbits and any time in the hypothesis. By Lemma~\ref{lem:origin}, the two sites of \(a_i\) in \(v\) belong to \(W(i)\). If all \(a_0,\ldots,a_{i-1}\) are present in \(v\), select one site for each. Their current letters belong to \(U_{i-1}\), hence their initial positions belong to \(W(i)\). Distinct letters and the two \(a_i\) sites yield \(i+2\) distinct sites.
+
+Otherwise let \(p<i\) be the largest index for which \(a_p\) is absent in \(v\) at time \(e\). The assumed discrepancy and Lemma~\ref{lem:causal} imply \(p\geq2\); in particular no such \(p\) exists when \(i\leq2\). There is a discrepancy on \(a_i\in D_p\), so Lemma~\ref{lem:cut} supplies a transition \(r\leq e\) at which the two departure sets of \(a_p\) differ. By persistence, \(a_p\) has been absent in \(v\) throughout this interval, so \(v\)'s departure set is empty. The nonempty departure set in \(u\) yields two neighbouring sites of \(a_p\) at time \(r-1\). With the orbit order reversed, the induction hypothesis gives \(w(p)\geq p+2\).
+
+In the \emph{single} configuration \(v\) at time \(e\), all sites of \(W(p)\) still carry letters in \(U_{p-1}\) by retention. The \(i-p-1\) letters \(a_{p+1},\ldots,a_{i-1}\) are present by maximality of \(p\). Their selected sites belong to \(W(i)\). They and the two sites of \(a_i\) are outside \(W(p)\), since their letters do not belong to \(U_{p-1}\). All selected sites are distinct. Hence
+\[
+ w(i)\geq w(p)+(i-p-1)+2\geq i+3\geq i+2.
+\]
+Only the earlier \emph{bound on a fixed set of seed positions} is transported from time \(r-1\); no support cardinalities from different configurations are added.
+\end{proof}
+
+\section{Perpetual blindness below the threshold}\label{sec:blind}
+Suppose some observation difference occurs at transition \(t\). Exchange the orbit names if necessary so that \(C_c^x(s,t)>C_c^y(s,t)\). The seed is mixed (constant seeds agree), \(t\geq k+1\) by Lemma~\ref{lem:causal}, and the supports \(I_c^x(t-1),I_c^y(t-1)\) differ because the directions at \(c\) agree. In \(x\) there are two neighbouring positions of \(c\) before transition \(t\).
+
+Take the positive walk of length \(k\) from Lemma~\ref{lem:persist} in orbit \(x\). If its letters are distinct, there are \(k+1\) distinct letters plus the additional position of \(c\) simultaneously at time \(t-1\); hence \(N\geq k+2\). If the walk repeats a letter, functionality of \(f\) forces it to traverse a complete cycle and to stay on that cycle afterwards. Since its last letter is \(c\), the cycle is exactly \(Z=\{a_\tau,\ldots,a_{\tau+L-1}\}\). At time \(t-1\) these occupy at least \(L+1\) positions. If all tail letters are present, there are also \(\tau\) distinct positions outside the cycle, giving \(N\geq\tau+L+1\geq k+2\).
+
+For the remaining case let \(i<\tau\) be the greatest missing tail index in \(x\) at time \(t-1\). Lemma~\ref{lem:causal} yields \(i\geq2\). Retention places all of \(W(i)\) in \(U_{i-1}\) in that configuration. The whole cycle with the doubled \(c\), and the \(\tau-1-i\) present later tail letters, lie outside this class, so their sites are disjoint from \(W(i)\). Therefore
+\begin{equation}\label{eq:split}
+ N\geq w(i)+L+1+(\tau-1-i)=w(i)+L+\tau-i.
+\end{equation}
+Since \(c\in D_i\), its support discrepancy at time \(t-1\) gives, by Lemma~\ref{lem:cut}, a transition \(r\leq t-1\) with different departure sets of \(a_i\). This includes \(i=\tau-1\), the cut entering the cycle. The departure set is empty in \(x\) because \(a_i\) is absent throughout that interval. Thus \(y\) has a pair of neighbouring \(a_i\) sites at \(r-1\), while \(x\) has none. Lemma~\ref{lem:capacity} gives \(w(i)\geq i+2\). Substitution into \eqref{eq:split} yields \(N\geq\tau+L+2\geq k+2\). Each possible difference therefore needs at least \(k+2\) positions, which by contraposition establishes perpetual blindness for all seeds below that scale.
+
+\paragraph{Why a simpler prefix-presence assertion fails.}
+One might try to replace the fixed-set capacity argument by the claim that the orbit with larger observed count contains every letter of the prefix leading to the observed symbol. This is false above the threshold (below it no distinction occurs, so the claim is vacuous there), including for a reflection-symmetric seed. For a small explicit counterexample to the unrestricted claim, take \(f=(1,0,0,2,3,4)\), \(a=4,c=0,k=\tau=3,L=2\), masks \texttt{LRLLLL} and \texttt{LRLLRL}, and the common seed \texttt{30115544} (letters and mask entries are indexed from 0, L means \(-1\), R means \(+1\)). The following trace, from the recorded counterexample, is directly checked by the synchronous rule:
+\begin{center}
+\begin{tabular}{c|cc|cc}
+Completed transitions \(e\)&\(s_x^e\)&\(s_y^e\)&\(C_0^x(e+1)\)&\(C_0^y(e+1)\)\\ \hline
+0&30115544&30115544&0&0\\
+1&30015443&30015434&1&1\\
+2&20115433&30115434&0&0\\
+3&20015432&30015434&1&1\\
+4&00115432&30115434&1&0\\
+5&01015432&30015434&0&1
+\end{tabular}
+\end{center}
+At \(t=6\) the larger count is in \(y\), which lacks letter \(2=a_2\). The larger-count rule changes over time. A symmetric example for the same pair is the seed \texttt{05554411144555} on \(N=14\) with reflection \(v\mapsto-v\); after five transitions the two states are \texttt{05432010143543} and \texttt{05343400134534}, and the counts at \(t=6\) are again \(0,1\), with \(2\) absent in the larger-count rule. Neither example violates the theorem, since both sizes exceed \(k+2\). They illustrate why the induction allows a missing tail letter and a reversal of the orbit ordering. The argument does not use a bound on the cumulative difference of departures.
+
+\section{A symmetric attaining experiment}\label{sec:attain}
+Let \(N\geq k+2\) and choose \(s=a_2a_0^{N-1}\), written starting at position 0. Reflection about 0 fixes the seed. The first transition produces \(a_2,a_0,a_1^{N-2}\) in \(x\) and \(a_2,a_1^{N-2},a_0\) in \(y\). All letters \(a_0,\ldots,a_k\) are distinct. The singleton \(a_2\) does not depart, and the contiguous block of \(a_1\) has \(N-3\) departures in the second transition. If the common orientation of \(a_1\) is L, the two states after two transitions are
+\[
+ x:\ a_2a_0a_1a_2^{N-3},\qquad
+ y:\ a_2a_1a_2^{N-3}a_0.
+\]
+If that orientation is R, the two states are
+\[
+ x:\ a_2a_0a_2^{N-3}a_1,\qquad
+ y:\ a_2^{N-2}a_1a_0 .
+\]
+In each case the rule whose orientation at \(a_0\) agrees with that at \(a_1\) has a contiguous cyclic \(a_2\) block of length \(N-2\). The other has a block of length \(N-3\) and a separated singleton \(a_2\). The two separating letters are \(a_0\) and \(a_1\).
+
+At each step from \(a_j\) to \(a_{j+1}\) for \(2\leq j<k\), the active arc of length \(m\) deposits a contiguous arc of length \(m-1\) of the next letter and leaves one endpoint. All other sites are quiet: the previous singleton remnants have different letters from the new letter and the possible extra singleton \(a_2\) was separated. This remains true inductively because the prefix contains no repeated letter and no outside letters are present during these steps. The new arc has no pre-existing sites with its letter. The size condition gives \(m\geq2\) in all required advances, including the smallest case with \(N=k+2\). After \(k\) transitions the two \(c=a_k\) arcs thus have lengths \(N-k\) and \(N-k-1\), with no other sites carrying \(c\). Each is a proper arc and is active, so its departure count at transition \(k+1\) is its length minus one. This yields exactly \(N-k-1\) and \(N-k-2\). The argument never needs a distinct letter after \(a_k\); a return to the cycle in the observed transition is irrelevant to a count of the old symbol.
+
+Combining this symmetric witness, causal delay and the lower bound proves Theorem~\ref{thm:main}. The witness belongs to both panels, and blindness was proved for all labelled seeds. Every positive \(N\) is covered, so the two scale minima have the claimed common value.
+
+\section{Relation to finite-state tests and prior work}\label{sec:related}
+\paragraph{A fixed-size reduction.}
+For a fixed \(N\) and a nonempty panel \(P(N)\), take a Moore machine with two initial states \(X,Y\), equal dummy output there, and states \((z,u)\) for \(z\in\{x,y\},u\in A^{V_N}\). Use \(P(N)\) as the input alphabet. From \(X\) or \(Y\) the first input \(s\) loads \((x,s)\) or \((y,s)\), respectively. Each further input advances the loaded configuration by its rule, regardless of that input. Output at \((z,u)\) is \(|M_c^{d_z}(u)|\). After a word of length \(t\geq1\) whose first letter is \(s\), its last output is exactly \(C_c^z(s,t)\). Thus visibility is inequivalence of the two start states, and \(T_P(N)\) is the shortest distinguishing-word length or infinity. This is an application of the classical experiment/separation framework \cite{M1,A5}, not a claim to have originated it. Equivalently, follow the deterministic product from each \((s,s)\); for each seed at most \(q^{2N}\) distinct pair states need comparison. The exact theorem replaces this instance-wise test by a size-independent expression in the orbit distance \(k\). The finite-state reduction itself does not imply the capacity lemma or the expression for all \(N\).
+
+\paragraph{Different observability predicates.}
+State observability in automata and Boolean networks \cite{A1,A2,A4,A5} and observability and reconstructibility of bounded cellular automata \cite{B1} address related output-separation questions. The readouts and quantifiers here are different: only two known modes with a common seed are compared. Global injectivity of output traces on the disjoint union of the two mode state spaces would imply distinction for every common seed. It fails here, even at visible sizes, because the two copies of a constant seed have equal traces. Within a single rule the sensor is also invariant under cyclic translations of a configuration. Hence reconstructing the labelled state is not the goal. Expansive automata networks \cite{A3} address node observations and worst-case separation times; our sensor is aggregated, and our time is minimized over common seeds. The size--time criteria for state sensors in \cite{B1} concern a different predicate.
+
+\paragraph{Model discrimination, size and conservation.}
+Selecting a seed to distinguish two known rules is a special case of the broader experiment-design problem \cite{A8}. Fault detection \cite{FD} can require separation from a full nominal behaviour language, not just the trajectory for the same seed. Parameterized cutoffs for token-passing systems \cite{M2} address verification over families of system sizes, but do not by their formulation establish this exact aggregate discrimination profile for the present local rule. Conservation-law techniques \cite{H1,H2} provide relevant context for the support balance and spatial summation. The count here need not be a conserved quantity: the result is equality of two readings for selected sizes and all times, combined with explicit inequality for every larger size. The crucial additional argument counts initial ancestor positions when the positive walk has entered a short cycle. Identification of cellular automata from incomplete configurations and unknown time gaps \cite{B4} is another related but differently posed problem.
+
+\paragraph{Limits of the literature comparison.}
+In the literature accessible to us, we did not identify a result establishing this exact joint scale--time threshold under the stated assumptions. Full texts of three related works \cite{A1,A2,B4} were unavailable to us; comparisons with those works are limited to verified bibliographic information and abstracts. Two further works cited for context only \cite{H1,L1} were consulted at the level of their abstracts and bibliographic records; several other comparisons rely on preprint or author-manuscript versions. In particular, we do not assert the exact switching quantifiers or additional theorems of \cite{A2}, or exclude further theoretical results in \cite{B4}. Our targeted review had incomplete coverage of bibliographic databases, versions and citation trails. These limitations leave scientific priority unresolved. They neither supply a mathematical premise for the theorem nor constitute a proof that no earlier result exists.
+
+\section{Formal verification and reproduction}\label{sec:lean}
+The formalization uses Lean 4.36.0, with \texttt{Init} and the local HSC modules, without Mathlib. The labelled ring is represented by \texttt{Fin (n+1)} (\(N=n+1\)). The \texttt{step} function reads only the old state and \texttt{readout} at positive \(t\) uses the state after \(t-1\) steps. The formal alphabet is a type with decidable equality; the literal finite-alphabet corollary is \texttt{HSC\_main\_fin}. The formal proof does not use finiteness of the alphabet; \texttt{HSC\_main\_fin} specialises the general statement to \texttt{Fin q} with the contract hypothesis \(q\geq3\), which the proof does not use. \texttt{raw\_iff\_sc} connects the shortest-path/minimal-period formulation to the certified tail--cycle representation.
+
+\begin{center}
+\begin{tabular}{p{0.38\linewidth}|p{0.52\linewidth}}
+Mathematical component & Lean declaration(s) \\ \hline
+Persistence and positive walk & \texttt{persist}, \texttt{walk\_step}, \texttt{walk\_iter}\\
+External isolation, delay and cut & \texttt{iso}, \texttt{causal\_cnt}, \texttt{cut}\\
+Presence of \(a_0,a_1\) after divergence & \texttt{l2}, \texttt{l2\_divergence}\\
+Ancestor retention and origin & \texttt{no\_entry}, \texttt{retention}, \texttt{origin}\\
+Capacity and scale bound & \texttt{B\_bound}, \texttt{main\_bound}\\
+Universal blindness & \texttt{HSC\_blind}, \texttt{HSC\_blind\_P2route}\\
+Time and attaining counts & \texttt{HSC\_causal}, \texttt{seed0\_sym}, \texttt{attain\_counts}, \texttt{HSC\_attain}\\
+Classification and minima & \texttt{HSC\_exact}, \texttt{HSC\_scale\_minima}, \texttt{HSC\_main\_raw}, \texttt{HSC\_main\_fin}
+\end{tabular}
+\end{center}
+The implementation proves the capacity bound under the weaker condition of two distinct sites, not necessarily adjacent; the analytical presentation uses only the adjacent-pair case. Its cut lemma quantifies over reached discrepancies, not a global sequence of first-discrepancy times. The main formal lower bound uses the orbit certificate and contrast; the central theorem retains the full SC assumptions. The aggregate \texttt{HSC\_main} contains the horizon classifications and minima, while the separate attain and count declarations supply the explicit witness and the two counts (in either order).
+
+The original formalization and a subsequent separately executed, non-blind audit checked the module builds and kernel replay. During preparation of manuscript v0.1, an equivalent build and check sequence compiled all eight modules and the report, and replayed all eight modules with the checker. A subsequent non-blind manuscript audit successfully ran the literal companion PowerShell instructions on native Windows. The formal payload is unchanged in v0.2; these replay results are inherited. A nonexistent-module control was rejected. The axiom report contains 60 \texttt{\#print axioms} entries: 59 depend only on subsets of \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and one depends on no axioms; no \texttt{sorryAx} was found. The forbidden-construction source scan returned no hits.
+
+The two traces in the prefix-presence counterexamples were verified by direct evaluation in an earlier separate check; they are not part of the companion Lean package. The Lean boundary checks use a different SC instance (\(q=5,\ k=4,\ \tau=3,\ L=2\)); Example 1 follows from Theorem~\ref{thm:main}. These finite checks are not the proof of the universal theorem. The Boolean term \texttt{decide} in definitions is distinct from the tactic used for closed finite checks. The accompanying source package contains pinned modules and rebuild instructions. Formal verification of cellular automata using Lean has prior work \cite{L1}; the present formalization is tied to the exact theorem above. Non-blind audit means the auditors had access to prior proofs and sources. It is not a claim of fully independent discovery or an external peer review.
+
+\section{Discussion and conclusion}
+The lower bound is a capacity constraint rather than simply a spatial light-cone bound. A positive walk can recur on the short cycle without traversing the original edited letter at the corresponding recent times. Nevertheless, a discrepancy on the cycle must have crossed every relevant tail cut. The fixed ancestor classes quantify positions that cannot be borrowed from elsewhere. Together with persistence and the explicit seed construction, this explains why neither the short-cycle length, external inflows nor common mask orientations change the exact threshold within SC.
+
+This paper establishes pair discrimination for the specified orientation contrast, labelled rings, synchronous dynamics, departure count and two seed panels. It makes no claim about the full family of local rules, activation contrasts, asymmetric seed panels, multiple contrasts, different observation channels, noisy sensors, global minimality over other model classes, or general synthesis complexity. A separate constructive direction is to use the threshold theorem to design mechanisms with prescribed feasible thresholds and machine-checkable certificates; that direction is not an additional theorem of this article.
+
+\paragraph{Data and code availability.}
+The companion package includes the versioned Lean sources, the toolchain specification, source checksums and instructions for rebuilding and checking the formalization. The article is self-contained with respect to the analytical proof; finite computation is not a hypothesis of the main result.
+
+\paragraph{Contributions and disclosure.}
+The human programme lead directed the work, selected the results and is responsible for release authorization. The companion authorship and AI disclosure documents the contributions to the analytical proof, formalization, verification and preparation of this article.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

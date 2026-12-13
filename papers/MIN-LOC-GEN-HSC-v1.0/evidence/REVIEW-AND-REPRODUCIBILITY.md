@@ -1,0 +1,7 @@
+# Review and reproducibility
+
+The article contains the analytical proof. The Lean companion formalizes the scoped result. Its finite checks, including the closed checks in `HSC/Checks.lean`, test particular instances. The manuscript also reports earlier direct evaluations of two counterexamples that are outside the Lean companion.
+
+The [reproduction guide](../REPRODUCTION/README-PUBLIC.md) gives the checked native Windows PowerShell procedure. P7 compiled the eight modules and the report and replayed the eight modules with `leanchecker` using an equivalent command sequence. The non-blind P8 review ran the literal PowerShell procedure. The record contains 9/9 successful compilation steps, 8/8 successful module replays, rejection of the nonexistent-module control and 60 axiom-report entries. Of these, 59 list only subsets of `propext`, `Classical.choice` and `Quot.sound`, and one has no dependencies. The record has zero `sorryAx` hits and 32 existing compiler warnings. It covers native Windows only and relies on Lean 4.36.0, `Init`, the checker and the toolchain binaries.
+
+The version 1.0 preparation verified the identity of the formal files and the PowerShell block and rebuilt the article PDF from the version 1.0 TeX and frozen bibliography. The Lean replay evidence is inherited from P7/P8. The earlier formal-semantic audit and manuscript reviews were non-blind. P8 and P10 share the Claude model family with the P4B-P3 formalizer. See [authorship and AI disclosure](../AUTHORSHIP-AND-AI-DISCLOSURE.md).
