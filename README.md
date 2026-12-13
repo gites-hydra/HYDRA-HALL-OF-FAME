@@ -75,3 +75,13 @@ Current publication status is recorded here and in the [publication status regis
 HYDRA Research Programme. The finite-time bound and regularized zero graph are conditional on inherited enclosures H. The companion module checks 2,858 arithmetic and structural rows on the supplied numerical projections. Scientific priority remains unresolved.
 
 [Package record](papers/HEO-LRCT-v1.0/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HEO-LRCT-v1.0) · [PDF](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEO-LRCT-v1.0/manuscript.pdf) · [Exact ZIP](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEO-LRCT-v1.0/HEO-LRCT-v1.0.zip) · [SHA-256 manifest](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEO-LRCT-v1.0/SHA256SUMS.txt)
+
+## HEO ETA951 v1.0
+
+**Local attraction and explicit intra-cluster detuning bounds for a 2+1 relative periodic orbit in an adaptive three-oscillator network**
+
+HYDRA Research Programme · human programme lead (responsible role)
+
+The article gives conditional local certificates for a specific 2+1 relative periodic orbit of a three-node adaptive Kuramoto–Sakaguchi network on a seven-dimensional section. The stored witnesses give true-centred attraction in the original metric at zero detuning and uniformly for |h| ≤ 1/20000. A supplementary witness covers |h| ≤ 107/2000000 with a smaller guaranteed radius. The full return is the square of the twisted half-return on the applicable invariant domain. The local bounds are sufficient guarantees under numerical enclosure premises E1–E5. Scientific priority, the physical meaning of the detuning scale and independent validated enclosure generation remain unresolved.
+
+[Package](papers/HEO-ETA951-v1.0/README.md) · [PDF](papers/HEO-ETA951-v1.0/MANUSCRIPT/HEO-ETA951-v1.0.pdf) · [Recorded-evidence checks](papers/HEO-ETA951-v1.0/REPRODUCTION/README.md) · [Authorship and AI disclosure](papers/HEO-ETA951-v1.0/AUTHORSHIP-AND-AI-DISCLOSURE.md)
