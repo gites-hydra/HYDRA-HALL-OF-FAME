@@ -1,0 +1,27 @@
+{
+  "title": "Local attraction and explicit intra-cluster detuning bounds for a 2+1 relative periodic orbit in an adaptive three-oscillator network",
+  "byline": "HYDRA Research Programme",
+  "responsible_role": "human programme lead",
+  "version": "1.0",
+  "language": "en",
+  "document_type": "research article",
+  "abstract": "We study a three-node adaptive Kuramoto–Sakaguchi network with directed coupling weights, no self-coupling, phase lag \\(\\pi/3\\), and fixed adaptation rate \\(1/25\\). At equal intrinsic frequencies the network admits a relative periodic orbit consisting of two in-phase oscillators and a third oscillator drifting relative to them. We give a source-bound computer-assisted local certificate for this orbit and for its persistence under a detuning of the second oscillator relative to the first, with the third intrinsic frequency kept equal to the first. The construction uses a symmetry-twisted half-return map on a seven-dimensional section, an exact rational quadratic metric, signed parameter sensitivities and a quadratic predictor. Conditional on the stated validated numerical enclosure premises, at zero detuning the half-return map contracts an invariant ball of radius \\(0.0001960784\\) about the true fixed point with constant less than \\(0.95092\\). Uniformly for \\(|h|\\le 1/20000\\), the map has a unique fixed point in a specified predictor ball and contracts a true-centred ball of radius \\(0.0000205155\\) with constant less than \\(0.944516\\). The full physical return is the square of the twisted map. A supplementary certificate covers \\(|h|\\le107/2000000\\) at a smaller positive radius. Exact rational checks, same-backend reproduction, and recorded Taylor coefficients with separately checked interval assembly support the result. The bounds are sufficient local certificates, not estimates of the actual stability boundary. No independent validation of the interval backend or claim of scientific priority is made.",
+  "keywords": [
+    "adaptive phase oscillators",
+    "partial frequency synchronization",
+    "relative periodic orbit",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Poincaré map",
+    "contraction"
+  ],
+  "doi": null,
+  "publication_date": null,
+  "release_url": null,
+  "related_manuscript": {
+    "pdf": "MANUSCRIPT/HEO-ETA951-v1.0.pdf",
+    "markdown": "MANUSCRIPT/HEO-ETA951-v1.0.md"
+  },
+  "disclosure": "AUTHORSHIP-AND-AI-DISCLOSURE.md",
+  "rights": "LICENSES.md"
+}
