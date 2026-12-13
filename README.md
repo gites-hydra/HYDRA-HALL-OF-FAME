@@ -67,3 +67,11 @@ Current publication status is recorded here and in the [publication status regis
 **RELEASED — v1.0, 13 December 2026.** The article proves the exact scale–time threshold for departure-count discrimination in the specified short-cycle class of synchronous local rules on labelled rings. It includes an analytical proof and a Lean formalization. Lean replay is documented from earlier checks, and scientific priority remains unresolved.
 
 [Package](papers/MIN-LOC-GEN-HSC-v1.0/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/MIN-LOC-GEN-HSC-v1.0) · [PDF](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/MIN-LOC-GEN-HSC-v1.0/main.pdf) · [Exact ZIP](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/MIN-LOC-GEN-HSC-v1.0/MIN-LOC-GEN-HSC-v1.0.zip) · [Release SHA-256 manifest](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/MIN-LOC-GEN-HSC-v1.0/MANIFEST.sha256) · [Lean companion](papers/MIN-LOC-GEN-HSC-v1.0/REPRODUCTION/README-PUBLIC.md)
+
+## HEO LRCT v1.0
+
+**Certified Finite-Time Receiver Compensation and Its Exact Zero-Set Geometry in an Adaptive Three-Oscillator System**
+
+HYDRA Research Programme. The finite-time bound and regularized zero graph are conditional on inherited enclosures H. The companion module checks 2,858 arithmetic and structural rows on the supplied numerical projections. Scientific priority remains unresolved.
+
+[Package record](papers/HEO-LRCT-v1.0/README.md) · [GitHub release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HEO-LRCT-v1.0) · [PDF](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEO-LRCT-v1.0/manuscript.pdf) · [Exact ZIP](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEO-LRCT-v1.0/HEO-LRCT-v1.0.zip) · [SHA-256 manifest](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEO-LRCT-v1.0/SHA256SUMS.txt)
