@@ -85,3 +85,21 @@ HYDRA Research Programme · human programme lead (responsible role)
 The article gives conditional local certificates for a specific 2+1 relative periodic orbit of a three-node adaptive Kuramoto–Sakaguchi network on a seven-dimensional section. The stored witnesses give true-centred attraction in the original metric at zero detuning and uniformly for |h| ≤ 1/20000. A supplementary witness covers |h| ≤ 107/2000000 with a smaller guaranteed radius. The full return is the square of the twisted half-return on the applicable invariant domain. The local bounds are sufficient guarantees under numerical enclosure premises E1–E5. Scientific priority, the physical meaning of the detuning scale and independent validated enclosure generation remain unresolved.
 
 [Package](papers/HEO-ETA951-v1.0/README.md) · [PDF](papers/HEO-ETA951-v1.0/MANUSCRIPT/HEO-ETA951-v1.0.pdf) · [Recorded-evidence checks](papers/HEO-ETA951-v1.0/REPRODUCTION/README.md) · [Authorship and AI disclosure](papers/HEO-ETA951-v1.0/AUTHORSHIP-AND-AI-DISCLOSURE.md)
+
+## Relative first-passage tails and spectral thresholds in a singular radial diffusion
+
+HYDRA Research Programme · Version 1.0
+
+The paper studies a radial diffusion started at its entrance, with fixed parameters and one of two targets at a time. It determines the relative accuracy window for the exponential first-passage tail, the finite correction relating the mean and principal spectral time, and the spectral threshold that governs exponential moments after the principal mode is removed. It describes separated levels, a simultaneous threshold resonance and shifts of an isolated outer level, including both signs and cancellation of the leading reflection term. The singular endpoint, gap and order of limits are part of the stated hypotheses.
+
+The companion supplement contains four checker files and two recorded data sets from the separately written implementation used in the nonblinded review. It does not contain the original research programs or reproduce all historical runs. The earlier wide-interval run was interrupted; the later narrower check does not reconstruct that record. No complete historical replay is claimed.
+
+The human programme lead framed and directed the research, determined the scope, and is responsible for decisions about research direction and release. OpenAI's Dot contributed mathematical arguments, computational checks and manuscript preparation. Claude-based reviews contributed derivations, corrections and a separately written implementation for selected checks. The review was not blinded. The reviewer used earlier results and belonged to a model family that had contributed to earlier methods on the same host. This is not external human peer review or a replay of the original programs.
+
+This work was self-funded, with intellectual contributions and time provided by the human programme lead. No external funding was received. No conflicts of interest are declared.
+
+Typography adapted from HYDRA Research Programme, *Exact geometry, spectral representation and strict convexity of a spherical Voronoi collision kernel*, version 1.0, `paper/manuscript.tex`. Heading, display and table organization were adapted. The earlier article's mathematical results are not used in this work.
+
+[GitHub Release](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/tag/HEAT-SPECTRAL-v1.0) · [PDF](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEAT-SPECTRAL-v1.0/relative-first-passage-tails-v1.0.pdf) · [Supplement ZIP](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEAT-SPECTRAL-v1.0/relative-first-passage-tails-v1.0-supplement.zip) · [SHA-256 sums](https://github.com/gites-hydra/HYDRA-HALL-OF-FAME/releases/download/HEAT-SPECTRAL-v1.0/SHA256SUMS.txt).
+
+**Licences.** MIT applies to the eligible original portions of the four checker files. CC BY 4.0 applies to the eligible original article content, documentation and rights in the two recorded datasets. Both grants are limited to rights actually held and grantable by the Human programme lead. The supplement carries the exact notices and scope. Upstream and third-party terms are unchanged; no additional rights are claimed in dependencies, fonts, cited material or mathematical facts.
